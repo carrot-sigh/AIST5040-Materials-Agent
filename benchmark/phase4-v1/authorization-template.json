@@ -1,0 +1,24 @@
+{
+  "approved": false,
+  "approved_by": "",
+  "benchmark_sha256": "1eae667802fddb10e03b8d88bc6836846cd3e0208ac6a6c2da1309b4882bd326",
+  "instructions": "Copy OUTSIDE freeze and obtain explicit owner approval. Values are suggested resource ceilings, not authorization.",
+  "methods": [
+    "random",
+    "linucb",
+    "oneshot",
+    "scalar",
+    "diagnostic",
+    "direct"
+  ],
+  "oneshot_api_limit_usd": 0.1,
+  "pair_api_limit_usd": 1.3,
+  "protocol_version": "phase4-v1",
+  "seeds": [
+    101
+  ],
+  "stages": [
+    "search",
+    "mattersim"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "approved": false,
+  "approved_by": "",
+  "benchmark_sha256": "ca102e95d6043558731ac17b936393d63f812fd3924b050b5747a10a87e424ab",
+  "instructions": "Future explicit approval required; seed101 approval does not carry forward.",
+  "methods": [
+    "diagnostic",
+    "direct",
+    "linucb",
+    "oneshot",
+    "random",
+    "scalar"
+  ],
+  "oneshot_api_limit_usd": 0.1,
+  "pair_api_limit_usd": 1.3,
+  "protocol_version": "phase4-v1.1",
+  "seeds": [
+    102
+  ],
+  "stages": [
+    "search",
+    "mattersim"
+  ]
+}

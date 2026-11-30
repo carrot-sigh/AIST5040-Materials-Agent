@@ -1,0 +1,51 @@
+{
+  "api_dispatch_caps_per_seed": {
+    "diagnostic": 15,
+    "oneshot": 5,
+    "scalar": 15,
+    "shared": 5
+  },
+  "api_estimate_note": "Eight successful first-attempt decisions at variable prompt sizes, up to 40 calls with correction. Four USD is the committed-cost ceiling, not an invoice.",
+  "basis": "24 conditioned/direct generation batches at approximately 94\u2013114 seconds for the two development samples, plus CHGNet/MatterSim screening, relaxation, EOS and API; not a wall-time or convergence guarantee.",
+  "chgnet_evaluation_slots_per_seed": 96,
+  "eos_volume_points_per_candidate": 7,
+  "estimated_api_usd_per_seed": [
+    0.03,
+    0.8
+  ],
+  "full_cohort_hard_caps": {
+    "api_usd": 20,
+    "chgnet_slots": 480,
+    "filesystem_bytes": 50000000000,
+    "generation_slots": 1920,
+    "mattersim_slots": 480,
+    "wall_hours": 10
+  },
+  "generation_slots_per_seed": 384,
+  "limits_per_seed": {
+    "api_limit_usd": {
+      "diagnostic": 1.5,
+      "oneshot": 0.5,
+      "scalar": 1.5,
+      "shared": 0.5
+    },
+    "disk_free_margin_bytes": 5000000000,
+    "gpu_index": 0,
+    "gpu_max_initial_used_mib": 512,
+    "gpu_min_total_mib": 24000,
+    "max_worker_recovery_attempts": 1,
+    "minimum_host_available_ram_bytes": 18000000000,
+    "process_tree_rss_bytes": 16000000000,
+    "seed_filesystem_delta_bytes": 10000000000,
+    "startup_seconds": 180,
+    "stop_seconds": 10,
+    "wall_seconds_per_seed": 7200,
+    "watchdog_seconds": 30
+  },
+  "mattersim_evaluation_slots_per_seed_max": 96,
+  "one_gpu_sequential_workers": true,
+  "wall_seconds_estimate_per_seed": [
+    3200,
+    5000
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "claim": "No local experiment seed-field matches",
+  "external_or_deleted_history_available": false,
+  "matches": [],
+  "scope": "available local results/configs JSON exact seed/generation_seed/policy_seed fields; files >3MB and reference-energy caches skipped"
+}

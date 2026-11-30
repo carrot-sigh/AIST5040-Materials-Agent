@@ -1,0 +1,802 @@
+{
+  "dirty_tree_is_intentional": true,
+  "files": [
+    {
+      "bytes": 1503,
+      "path": "src/aist5040_materials_agent.egg-info/SOURCES.txt",
+      "sha256": "1ff9b23e39e00ebc3770d09ae48c010bc9b432822b89b09ece956d798e696cf8"
+    },
+    {
+      "bytes": 1,
+      "path": "src/aist5040_materials_agent.egg-info/dependency_links.txt",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "bytes": 163,
+      "path": "src/aist5040_materials_agent.egg-info/entry_points.txt",
+      "sha256": "634fff2a4bac66c26181ca0130af5892076cc404ff2872827cee00b59e553311"
+    },
+    {
+      "bytes": 57,
+      "path": "src/aist5040_materials_agent.egg-info/requires.txt",
+      "sha256": "5594c446a6d1cc70324a37c0c1cf8600d80f84311ac09c00b15298561c074898"
+    },
+    {
+      "bytes": 16,
+      "path": "src/aist5040_materials_agent.egg-info/top_level.txt",
+      "sha256": "7d1f740c63a8ca65708c7e3f71b2078717e78b60349913b842adaaa6cc2561fe"
+    },
+    {
+      "bytes": 0,
+      "path": "src/materials_agent/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "src/materials_agent/agent/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "src/materials_agent/agent/agent.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 5130,
+      "path": "src/materials_agent/agent/artifacts.py",
+      "sha256": "59f5975d7ec59ae2b5c7763502d0b7e08d072de1a7d1cc49f6ebf72362b6eddc"
+    },
+    {
+      "bytes": 757,
+      "path": "src/materials_agent/agent/budget.py",
+      "sha256": "a63961388ee0f15fc1012fe74a07100dbb810c4d9f3b602ab66d1bcc3ed8d206"
+    },
+    {
+      "bytes": 4867,
+      "path": "src/materials_agent/agent/chemical_system_planner.py",
+      "sha256": "8ce23a14430ef708d3f2e6ac69983e7cddf5be9e027f9c44d049f84b7e22a815"
+    },
+    {
+      "bytes": 1249,
+      "path": "src/materials_agent/agent/memory.py",
+      "sha256": "1ac9af969d4f184ebd5f18f6208be85e215cfda89edb369ec37e01feae3ee25e"
+    },
+    {
+      "bytes": 905,
+      "path": "src/materials_agent/agent/mock_evaluator.py",
+      "sha256": "9d8e298b44da90ee13f6055b5b8a5370737e0c0cb12d8b521c32cf799a63db2b"
+    },
+    {
+      "bytes": 6675,
+      "path": "src/materials_agent/agent/mock_experiment.py",
+      "sha256": "f1fdd1c1b136c306908a79237835317c38a81146e30266dfbd1b9f43118e508d"
+    },
+    {
+      "bytes": 1554,
+      "path": "src/materials_agent/agent/mock_planner.py",
+      "sha256": "88898a17131fcc5007226f5338cccd0e2e3a8caf8e7b4dd3f83062031bf9d8f9"
+    },
+    {
+      "bytes": 6810,
+      "path": "src/materials_agent/agent/openai_experiment.py",
+      "sha256": "d7296661e6bb9f65bfa0e639c6ff3fb06cc901c63e268bd17546df6c6750f26b"
+    },
+    {
+      "bytes": 13310,
+      "path": "src/materials_agent/agent/openai_planner.py",
+      "sha256": "2a5b184a96828bc20bd35f435d84317fb022a50e5daee1db6fd941a557b5406b"
+    },
+    {
+      "bytes": 2259,
+      "path": "src/materials_agent/agent/openai_planner_v2.py",
+      "sha256": "015839934b218dd7d98de2f0003d1f77550edd5044a944ad023ee5d14c5f67d0"
+    },
+    {
+      "bytes": 6493,
+      "path": "src/materials_agent/agent/openai_v2_experiment.py",
+      "sha256": "c604434bbf99e80d4a381e6e5fe38b44f4a7be9e9466aeaec853f0f9ea9bf7f8"
+    },
+    {
+      "bytes": 330,
+      "path": "src/materials_agent/agent/planner.py",
+      "sha256": "e89bad5c2fadd4813cc5a82669e46d886d7a293d08526f69a3ab04a0d1fd29ae"
+    },
+    {
+      "bytes": 3600,
+      "path": "src/materials_agent/agent/prompts.py",
+      "sha256": "ceb1d2b32df82f0c3d28fef7755c427b415aef8272f6173990042316b1d082d6"
+    },
+    {
+      "bytes": 4147,
+      "path": "src/materials_agent/agent/prompts_v2.py",
+      "sha256": "93d9760257fdfd11b38ee04e9c08d704d5b031789bfc46099fb325b9a9794991"
+    },
+    {
+      "bytes": 2090,
+      "path": "src/materials_agent/agent/prompts_v3.py",
+      "sha256": "a3f958da747cec024c2131a7246555123ed0f05e9d1abdf2575f6c9e88d16bbe"
+    },
+    {
+      "bytes": 9259,
+      "path": "src/materials_agent/agent/runtime.py",
+      "sha256": "bc346cc7a4da4e4d84e121184df8d26126f088cf5765d1e7135bfbe0700d4e74"
+    },
+    {
+      "bytes": 0,
+      "path": "src/materials_agent/baselines/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3138,
+      "path": "src/materials_agent/baselines/experiment.py",
+      "sha256": "75daced1b79f75617268cb3732f0a72702388766e9deae0c291bd4d54feeed6c"
+    },
+    {
+      "bytes": 17207,
+      "path": "src/materials_agent/baselines/fixed_screening.py",
+      "sha256": "e497ffbb1b70c13e12cc7772cd56b8dda3787e7f2c6f8f9e01c8f50410f8ffdb"
+    },
+    {
+      "bytes": 4577,
+      "path": "src/materials_agent/baselines/heuristic_search.py",
+      "sha256": "54181e7bc64775f8350f3b17c473ace02eb7a2b9b825b533cc5cda0ea3a82853"
+    },
+    {
+      "bytes": 980,
+      "path": "src/materials_agent/baselines/random_search.py",
+      "sha256": "8384c4179c20b44b5aebfb77535d6a24ab04435418f814e65644f5ac54b96b78"
+    },
+    {
+      "bytes": 12253,
+      "path": "src/materials_agent/contracts.py",
+      "sha256": "e07ff1039942eeeeddae81b12773a05e7c1d73135f8f747d11357dacef82981f"
+    },
+    {
+      "bytes": 0,
+      "path": "src/materials_agent/evaluation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1864,
+      "path": "src/materials_agent/evaluation/chgnet_evaluator.py",
+      "sha256": "24812cab579ee4a00c7e6b6d070e635a280f827acfca1ac78b61629dea2d3604"
+    },
+    {
+      "bytes": 13968,
+      "path": "src/materials_agent/evaluation/evaluator.py",
+      "sha256": "8ddfe710519c70d9f9f295d0748c609312d18d56dbda4ea14aba25031f4c5249"
+    },
+    {
+      "bytes": 3050,
+      "path": "src/materials_agent/evaluation/mattersim_backend.py",
+      "sha256": "20bd6ff1ebae1dfd714ab1cc35e618c8524609efaea93bc285149d7de1783e73"
+    },
+    {
+      "bytes": 668,
+      "path": "src/materials_agent/evaluation/metrics.py",
+      "sha256": "af6a4a612ad3809c0bb7a49453ce9b21ace45b7a3fe7a8f0d528a5a99f6d9707"
+    },
+    {
+      "bytes": 4992,
+      "path": "src/materials_agent/evaluation/reference_loader.py",
+      "sha256": "1b1734dbeab679633b98c9175a0bec57a9bf3f79a49091081389bf39c11818a8"
+    },
+    {
+      "bytes": 78,
+      "path": "src/materials_agent/evaluation/v3/__init__.py",
+      "sha256": "0109ba533b48246a886ce04703a78b74b8f735ab4ff0b8147871c3b53f28eae7"
+    },
+    {
+      "bytes": 9127,
+      "path": "src/materials_agent/evaluation/v3/action_pool_pilot.py",
+      "sha256": "9e5e137a79e42600a5ab8066129bb0069f01405d9750fb33a0d6912d42bff2b9"
+    },
+    {
+      "bytes": 12578,
+      "path": "src/materials_agent/evaluation/v3/benchmark.py",
+      "sha256": "19053cd71659eb524a6012ba935a1de0c81eef66f5b82361dafdf30fb951e20f"
+    },
+    {
+      "bytes": 4914,
+      "path": "src/materials_agent/evaluation/v3/calibrate.py",
+      "sha256": "5b15822a88b8401542e6faf702cee9e08147e509120482381ce234de19f61e48"
+    },
+    {
+      "bytes": 12904,
+      "path": "src/materials_agent/evaluation/v3/chemical_search_report.py",
+      "sha256": "841655e1bb1a9d968259a85ba9a9182c1bc6b0aa0d47f672211ca90a5c3c4491"
+    },
+    {
+      "bytes": 1360,
+      "path": "src/materials_agent/evaluation/v3/cli.py",
+      "sha256": "0f57a4939780a0a11dbc727ce9b52590455718dd7a14ed74044dc65694541e60"
+    },
+    {
+      "bytes": 3285,
+      "path": "src/materials_agent/evaluation/v3/constraints.py",
+      "sha256": "07b89c4d5203876eafb3bb2d595bf3f3fd6fb9b583753c8649e78cc8c758d66e"
+    },
+    {
+      "bytes": 5003,
+      "path": "src/materials_agent/evaluation/v3/diagnostic_feedback.py",
+      "sha256": "90683cdca15daf1ae4f40565e71a0d78d7301758e9faa849c9f258b6963b4c56"
+    },
+    {
+      "bytes": 26829,
+      "path": "src/materials_agent/evaluation/v3/discovery_pilot.py",
+      "sha256": "6d4ddec5bc09a08cd58208daa4787d6fb2d93288cdd068be6ff3818a7a60087a"
+    },
+    {
+      "bytes": 8347,
+      "path": "src/materials_agent/evaluation/v3/eos.py",
+      "sha256": "f6d934ee0756dd98b0b6dfed22ff4777e849db32609637a4802d1cd292dfe315"
+    },
+    {
+      "bytes": 6700,
+      "path": "src/materials_agent/evaluation/v3/local_hull.py",
+      "sha256": "f5265aba5b858f6681788332f113ffc5012a5550772d4530b08d48b4c410053f"
+    },
+    {
+      "bytes": 4702,
+      "path": "src/materials_agent/evaluation/v3/local_reference.py",
+      "sha256": "88a8d156a2515b491373e37bd611d99f14af001f8ca2493a6a90f2d7e8e32b2f"
+    },
+    {
+      "bytes": 12121,
+      "path": "src/materials_agent/evaluation/v3/paired_search.py",
+      "sha256": "419259ffca9139f9afac3b420400a5a20567cd3f00e81efa984f934754539762"
+    },
+    {
+      "bytes": 11889,
+      "path": "src/materials_agent/evaluation/v3/phase21_report.py",
+      "sha256": "9ccd7296aafe3fff01dd66854302087dcb31d0ef0914b1b6a363b94882890c60"
+    },
+    {
+      "bytes": 17175,
+      "path": "src/materials_agent/evaluation/v3/pilot_v31.py",
+      "sha256": "750202e090bfc13e8026a0b658327db02a832a43c9f64c91cbdf34a7c8f337d5"
+    },
+    {
+      "bytes": 5668,
+      "path": "src/materials_agent/evaluation/v3/reference_cache.py",
+      "sha256": "4fbe0855e1f98c50d2320c17a04812da1b7982a6d21d9f42211b5a5aa9d4c279"
+    },
+    {
+      "bytes": 18856,
+      "path": "src/materials_agent/evaluation/v3/remediation_pilot.py",
+      "sha256": "f258df56013a4001c70ae1ffdf219cb0f31d36aa1139ccf64918aeb2188f86f0"
+    },
+    {
+      "bytes": 4914,
+      "path": "src/materials_agent/evaluation/v3/search_reward.py",
+      "sha256": "b7a9a1c8f962d66ced54fb0dacc25e77a2897deb9a362b987212da71f9f4fdb7"
+    },
+    {
+      "bytes": 87,
+      "path": "src/materials_agent/search/__init__.py",
+      "sha256": "efd773c8d03069ee8fed4e5e193a880f9b4a873fe98f421edb8abcad92c20dc3"
+    },
+    {
+      "bytes": 8085,
+      "path": "src/materials_agent/search/api_reliability.py",
+      "sha256": "4cd2d3277f285fa231237db8ac653979bbade96e50e363ea6eda21aa5d6ae22d"
+    },
+    {
+      "bytes": 4618,
+      "path": "src/materials_agent/search/authorized_client.py",
+      "sha256": "5624b60624b0a73cd25777f31eaaf35d2ea97b41a8a802bef63d84a65839eae5"
+    },
+    {
+      "bytes": 6215,
+      "path": "src/materials_agent/search/authorized_validation.py",
+      "sha256": "e2fcd90619202798854bae0db81afcb43b5143eb126aba836d852a38a767cc58"
+    },
+    {
+      "bytes": 13120,
+      "path": "src/materials_agent/search/baseline_experiment.py",
+      "sha256": "b6151fb371a6406b98a0810dcae0f0e19742c70c6511a6ed2554cea56c9bc4fa"
+    },
+    {
+      "bytes": 4994,
+      "path": "src/materials_agent/search/baseline_policies.py",
+      "sha256": "7014863267f003d02739309b6385e6cce2d236f817ab972b58252e47c26a0ca6"
+    },
+    {
+      "bytes": 3500,
+      "path": "src/materials_agent/search/clean_experiment.py",
+      "sha256": "31ff0948a312645be8b473c1153eebff5c31208b659909928188be0adf7b7fb8"
+    },
+    {
+      "bytes": 5183,
+      "path": "src/materials_agent/search/experiment.py",
+      "sha256": "bcbd4135ec88b87c5b5f53465d10da701861bd1139a250b72fb4ca85dba50d35"
+    },
+    {
+      "bytes": 9408,
+      "path": "src/materials_agent/search/grounded_planner.py",
+      "sha256": "6486e80a61c5db1c90abe3e5fb5ac45058edac8d6dfb5d0591ebf7c9c49758d9"
+    },
+    {
+      "bytes": 2585,
+      "path": "src/materials_agent/search/journal.py",
+      "sha256": "cee8567ade61b4b47261a4c4ecd46871c3f5832f55b62aa8aa7de79c36720658"
+    },
+    {
+      "bytes": 10812,
+      "path": "src/materials_agent/search/physics.py",
+      "sha256": "5d8a159a5bfb7da39c9f8a2403423fe4d8703484cd97e7423a71b0f58fdf9538"
+    },
+    {
+      "bytes": 1980,
+      "path": "src/materials_agent/search/policies.py",
+      "sha256": "1dbb0953da8331db57af524ad5202121d9823ac8cc2f3adc8559cd3cdb524019"
+    },
+    {
+      "bytes": 2989,
+      "path": "src/materials_agent/search/registry.py",
+      "sha256": "253a17fd2a2434bf18664fd4a180534ca77bfb890f1ec4960ab5c638b02986f9"
+    },
+    {
+      "bytes": 14554,
+      "path": "src/materials_agent/search/report.py",
+      "sha256": "1fafd94546f83cb00761394e535242638d04eeb2d5bdf47828bc0d35c1765dfa"
+    },
+    {
+      "bytes": 14539,
+      "path": "src/materials_agent/search/runtime.py",
+      "sha256": "37a31dfbad3975a5693fcf446a2cc17829a099f920c1faaa303bbc00c60623c5"
+    },
+    {
+      "bytes": 1609,
+      "path": "src/materials_agent/structure_features.py",
+      "sha256": "d30ee1d8c788d78eed366d2337186bf55208345e1267931bf8bd254bbba00ddc"
+    },
+    {
+      "bytes": 0,
+      "path": "src/materials_agent/tools/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 4146,
+      "path": "src/materials_agent/tools/chgnet.py",
+      "sha256": "097c48b86b2af48266c3689fe954bbccb8141bc69253f5348049b45f42dc58f8"
+    },
+    {
+      "bytes": 957,
+      "path": "src/materials_agent/tools/mattergen.py",
+      "sha256": "650e37a4a7106f54f5811275b4de9ba4bd9573321ac23472f46ded7cb366ba8b"
+    },
+    {
+      "bytes": 6520,
+      "path": "src/materials_agent/tools/mattergen_conditioned.py",
+      "sha256": "b20ed1b0399faf66d595555dddd85d378b22f7d29a79502147000d9fc946a841"
+    },
+    {
+      "bytes": 2364,
+      "path": "scripts/audit_phase32.py",
+      "sha256": "4de465c686c152f7d721f6898cae40329599a7a3a153381711a413aadbc3247a"
+    },
+    {
+      "bytes": 1455,
+      "path": "scripts/gpu_smoke_test.py",
+      "sha256": "7770129649717a0a879b664e39ac0b9b300c1fe0bcea54827ec19bf1b1b20ce6"
+    },
+    {
+      "bytes": 1482,
+      "path": "scripts/materials_smoke_test.py",
+      "sha256": "32fb84a13739b598315eb8c7461516221c51046ca5e44e5f88693a4ad972cb10"
+    },
+    {
+      "bytes": 11724,
+      "path": "scripts/phase4_analyze.py",
+      "sha256": "886d48b5f0b199ce931fbe588504a46e316442cd60f336140fc90346d84557ba"
+    },
+    {
+      "bytes": 7061,
+      "path": "scripts/phase4_evidence.py",
+      "sha256": "4799671719a4ce094e419bdd73ba990b651107a3f8cf71c962059039e17ab1f0"
+    },
+    {
+      "bytes": 18284,
+      "path": "scripts/phase4_execute.py",
+      "sha256": "eb9f516c100310216516dc8c33ebd87710ea33cfacc530999d4662040b0bea93"
+    },
+    {
+      "bytes": 27574,
+      "path": "scripts/phase4_freeze.py",
+      "sha256": "8554bb8e382844f4550ba28b6112e5675bfb8a240d340a863cb07d8b190975ba"
+    },
+    {
+      "bytes": 581,
+      "path": "scripts/setup_mattergen.sh",
+      "sha256": "e8c75eaf745eb2e16dfdf10a5880a6aa3dc17eef5800521a19286f94ba66b5ae"
+    },
+    {
+      "bytes": 9651,
+      "path": "scripts/validate_mattersim_reference.py",
+      "sha256": "e090642da0ffe46fc1167c7a15ba0c9d8b533069af3177bbcfe06b696f1fbb66"
+    },
+    {
+      "bytes": 1490,
+      "path": "scripts/verify_phase32_resume.py",
+      "sha256": "64adf1953e635ea498f1189166413d3f92ca156e19a867458299db6c3bdb412e"
+    },
+    {
+      "bytes": 14540,
+      "path": "tests/test_agent_runtime.py",
+      "sha256": "8b394a23ac2184bce2d801e0dfa11062280d3c9eb2e55248de1288671992a83e"
+    },
+    {
+      "bytes": 5301,
+      "path": "tests/test_baselines.py",
+      "sha256": "250b89e99211c27d8c6bacb3cb37f873974bff6ea86dd4afc4b18e92c8d68a19"
+    },
+    {
+      "bytes": 7720,
+      "path": "tests/test_benchmark.py",
+      "sha256": "14afea6807d0b0ac67f79a2fbb26e85b07f961591e95287873cc1bba79d39393"
+    },
+    {
+      "bytes": 3977,
+      "path": "tests/test_benchmark_v3.py",
+      "sha256": "dbb10e8b727c5d5cc3dd08e870030b701f1123a6f67e0509ba845249941b8591"
+    },
+    {
+      "bytes": 10076,
+      "path": "tests/test_chemical_search_v3.py",
+      "sha256": "df5f9fb78d9f99af8b2fba02376e7b0c9109d43dc2addfa88bd64c81d42df544"
+    },
+    {
+      "bytes": 5564,
+      "path": "tests/test_contracts.py",
+      "sha256": "5f9cee559ab99350548ebc7cbda78b3ce68badcb3aaabff6d5dbd86a485c2b50"
+    },
+    {
+      "bytes": 5136,
+      "path": "tests/test_fixed_screening.py",
+      "sha256": "e4820d2cf156b690ff7066fa3eaf00d29fbb4317b4c5ffbdce7b90b89cad49b7"
+    },
+    {
+      "bytes": 11147,
+      "path": "tests/test_local_hull_v31.py",
+      "sha256": "2ef18fb3841fef9997efbe02d74526a5bab8d6d1b5fb1624e88392b658f17433"
+    },
+    {
+      "bytes": 11619,
+      "path": "tests/test_mattergen_integration.py",
+      "sha256": "9d5fe3af0e1e1abca855885d2eb79f20786660efff6f5771c0facace41e5b0ce"
+    },
+    {
+      "bytes": 12665,
+      "path": "tests/test_multiround_search.py",
+      "sha256": "009933ca8ffcc915e95492fbd6478f3779e6a9d900626666fb5c7b04e4b910fd"
+    },
+    {
+      "bytes": 11887,
+      "path": "tests/test_openai_planner.py",
+      "sha256": "a45e6d981dcb78bb300d96c157d176798cea61a2cb7ce6d9c0ecd9bab1d57e93"
+    },
+    {
+      "bytes": 8174,
+      "path": "tests/test_openai_planner_v2.py",
+      "sha256": "0a362bcd32938883a9f15a4fbf2a29409871daca4649af28cb3f71f3eac79946"
+    },
+    {
+      "bytes": 8063,
+      "path": "tests/test_phase21_remediation.py",
+      "sha256": "85bec36642335ccfb650cca4640ca44540f8bbb4db0e181b35cb59e3d604e4c0"
+    },
+    {
+      "bytes": 10257,
+      "path": "tests/test_phase32_baselines.py",
+      "sha256": "13a98b73f5faed39473aa1c4f67823a75ce31d1a9fd0081d162e238bd561089d"
+    },
+    {
+      "bytes": 3830,
+      "path": "tests/test_phase33_integration.py",
+      "sha256": "aa9c7aad31cc37396e0c12e4dc991135283eed9638750739a642ccaae2d88056"
+    },
+    {
+      "bytes": 3497,
+      "path": "tests/test_phase33r_authorization.py",
+      "sha256": "06e6ea6805136065867f403db9953356da0ee0a789d4bc6e6ec3208f7b5ce4a5"
+    },
+    {
+      "bytes": 11303,
+      "path": "tests/test_phase4_freeze.py",
+      "sha256": "9857eae76c3c8220f02955b7631d9ec530303be016708f642d7472dd2c15e0a0"
+    },
+    {
+      "bytes": 8225,
+      "path": "tests/test_reference_loader.py",
+      "sha256": "ffd859575b21f2928e7eb25cd3e72e34e7ed2078f3713fd59ce555fe67353476"
+    },
+    {
+      "bytes": 13786,
+      "path": "configs/benchmark-freeze-proposal-phase33.json",
+      "sha256": "686b6974d40e606779a3ffdfcde15341638b15a118bb3a95ce47768011d4734c"
+    },
+    {
+      "bytes": 19732,
+      "path": "configs/benchmark-phase21-elements-reviewed-proposal.json",
+      "sha256": "84173f3fbb5f7249a59e17fa7b544ae40be7cc07601dc459283c31eb53074c04"
+    },
+    {
+      "bytes": 1939,
+      "path": "configs/benchmark-v31-elements-proposed.json",
+      "sha256": "f04e55bce0d392dca1f05e24b42b751401a11f16fa38e2fc60ea071a2421fea9"
+    },
+    {
+      "bytes": 280,
+      "path": "configs/blackwell-overrides.txt",
+      "sha256": "fcc3cf744a7066284d03f20c217e5edf0fccce31d359c550076fdeb57ffb22c0"
+    },
+    {
+      "bytes": 273,
+      "path": "configs/default.json",
+      "sha256": "dfd97a815ebc3ebc6da249f23533c0ab353c46dcb2a7d317e3939ddbf01cf430"
+    },
+    {
+      "bytes": 81232,
+      "path": "configs/development-action-pool-v3.json",
+      "sha256": "4c808c411c6dff958a755fc61387b262b804674b49e47a260d6b9a9b714b3bef"
+    },
+    {
+      "bytes": 2044,
+      "path": "configs/exp002-high-k-pilot.json",
+      "sha256": "cab306610e35aefeb76fe1c66d319d113aabc58e26382fd9f509eff9feb5c181"
+    },
+    {
+      "bytes": 2216,
+      "path": "configs/exp003-high-k-pilot.json",
+      "sha256": "c777f1b3fd96b38b67cc6c4938c5a3cc57b358287070a9052d1feb12ef337c5c"
+    },
+    {
+      "bytes": 2259,
+      "path": "configs/exp004-high-k-pilot.json",
+      "sha256": "301133e1aea44c08867d92a72c9814fbb65a95fce726a2313562f058b3057927"
+    },
+    {
+      "bytes": 2258,
+      "path": "configs/exp005-high-k-pilot.json",
+      "sha256": "890a4c6d0c976a9ad589b40f89ded00753c1ec5e761b3d158b9549346cc12ae7"
+    },
+    {
+      "bytes": 3076,
+      "path": "configs/exp006-multiround.json",
+      "sha256": "aa38d9bd2584a5c451c4cc086bebfb51bcfd124aed29f500fa3fd22399673e41"
+    },
+    {
+      "bytes": 3346,
+      "path": "configs/exp006b-clean-paired.json",
+      "sha256": "f3744ae32826923b5f0572b53ab91139670dda3c4c058251786902a764d29699"
+    },
+    {
+      "bytes": 1523,
+      "path": "configs/fixed_v0.json",
+      "sha256": "dc5a3e702303bd10169c7eed5b5d185330f835ceeaa1d0e56609c93191a7891d"
+    },
+    {
+      "bytes": 5212,
+      "path": "configs/mattergen-environment.freeze.txt",
+      "sha256": "cb7376391fe7c477be8db1ebc81320f33f0c6dd48a016a9ded715c6d2dffdeca"
+    },
+    {
+      "bytes": 6332,
+      "path": "docs/agent-phase1.md",
+      "sha256": "6fc4375920b6bf094f2111dd9f5f4b783d43eb5c8d7b54c5e3e321691ba2ccec"
+    },
+    {
+      "bytes": 18068,
+      "path": "docs/baselines-benchmark.md",
+      "sha256": "8ff73fe0b3568cf5e3876dd6ebf323cf948bdb7aa692f545f87ac836fbb90de1"
+    },
+    {
+      "bytes": 9750,
+      "path": "docs/benchmark-v3-progress.md",
+      "sha256": "de2c1f94a279ea53fa53a9538320837a70d46983476a6df25f2e0a9ad9e029db"
+    },
+    {
+      "bytes": 15289,
+      "path": "docs/benchmark-v31-progress.md",
+      "sha256": "f62bb54fd63a337899309ceeba370eae2b95c87065867cae0f5dd38828c70934"
+    },
+    {
+      "bytes": 20024,
+      "path": "docs/exp002-high-k-pilot.md",
+      "sha256": "ce8900f7554f0d21ebfe6232a86d7bc099753930e3bd9a3e705178ba3176a52e"
+    },
+    {
+      "bytes": 2568,
+      "path": "docs/experiment-log.md",
+      "sha256": "51f4b4f765b2e696ce3767b1efb3cf1998db4c5584c4096b003d86b5f2420dd1"
+    },
+    {
+      "bytes": 7817,
+      "path": "docs/fixed-screening.md",
+      "sha256": "9517dbcb6ca658631951d5fe7c916b45fbda9e84b73b501d6b63f55799321bd1"
+    },
+    {
+      "bytes": 7306,
+      "path": "docs/gpt-v2-development-diagnostic.md",
+      "sha256": "201f2bd2aff430957cad4759d0742860331bc574d92ef983b2d311cda899b40e"
+    },
+    {
+      "bytes": 13757,
+      "path": "docs/interfaces.md",
+      "sha256": "3b2ffef8cc7ad4ca251f894372ad405ac254447c9e56cbdb8f9abf6b47e8467f"
+    },
+    {
+      "bytes": 4593,
+      "path": "docs/openai-planner.md",
+      "sha256": "3948453af400814df8ce293707e45a2d18440379881714eb46d2ce502b4757cc"
+    },
+    {
+      "bytes": 19895,
+      "path": "docs/phase21-bounded-remediation.md",
+      "sha256": "d00ffb7b91569d36d1612937f0c76bcdeb0a9de787358e4fc2f98117885f22cc"
+    },
+    {
+      "bytes": 7966,
+      "path": "docs/phase22-v3-evaluation-protocol.md",
+      "sha256": "95a4fb94c18702389a38fde3bbb884e3ea2aef80c46b52cdc162ab38f4aeb162"
+    },
+    {
+      "bytes": 19480,
+      "path": "docs/phase22-v3-progress.md",
+      "sha256": "2664d701617337ef7bb8e1d0b373353dba8efac8b7e073ef17bb68e43cc6c2c7"
+    },
+    {
+      "bytes": 6212,
+      "path": "docs/phase31-multiround-protocol.md",
+      "sha256": "a93962a50777f990ebd0481c82687c80def5d60e5a8ae3696a36498b825027eb"
+    },
+    {
+      "bytes": 14686,
+      "path": "docs/phase31-progress.md",
+      "sha256": "f38383b83e4f593003ebbccf4d9968c42ae1bdbc5145e1c26f57a318399ac929"
+    },
+    {
+      "bytes": 13433,
+      "path": "docs/phase31-recovery.md",
+      "sha256": "80f9268410eb455b84312b3fb49e8cc16a5ccefff09d9b6942e31edfedadb405"
+    },
+    {
+      "bytes": 6178,
+      "path": "docs/phase32-api-reliability.md",
+      "sha256": "3253c75efc04c3b281e51649ed281a9a89269a8987ea13a837ae3d16c4c63109"
+    },
+    {
+      "bytes": 14595,
+      "path": "docs/phase32-progress.md",
+      "sha256": "77373d61c6be8e1bd61b57b6f48f241ea3c10f5e050a362982b97ebba5168a74"
+    },
+    {
+      "bytes": 9498,
+      "path": "docs/phase33-progress.md",
+      "sha256": "1f89356a883045530941b920bb8ae7adb89b2836aa345008ec23f9cb212cfe2e"
+    },
+    {
+      "bytes": 12696,
+      "path": "docs/phase33r-progress.md",
+      "sha256": "c3873180398b7f9edfe73499319bd675da67ac74d14849864c596fb7eb898a4e"
+    },
+    {
+      "bytes": 9202,
+      "path": "docs/phase3c-reference-validation.md",
+      "sha256": "271c5244710046ea60219797bd5a6779f7c667abb14e271f0e94691dac4b9cfe"
+    },
+    {
+      "bytes": 13175,
+      "path": "docs/phase3d-comparison.md",
+      "sha256": "efa8dc5f2c03879e15a088da9a46398cf3705c63173e4c365007903bf23c2981"
+    },
+    {
+      "bytes": 7639,
+      "path": "docs/phase3d-gpt-classical-rounds.md",
+      "sha256": "09facdfc42f4124c1ba77c19859a57e0f80643dcb1e923f2947351d36d5e1d66"
+    },
+    {
+      "bytes": 9069,
+      "path": "docs/phase3d-gpt-matched.md",
+      "sha256": "c2dfd587e16b39944919deaacb1075facea5637ff1df4561cccb9bba98f2853c"
+    },
+    {
+      "bytes": 1500,
+      "path": "docs/smoke-test.md",
+      "sha256": "dd351b119d563eb692d604b083afc525b047066edfd2c81df750d0182a2c9dd5"
+    },
+    {
+      "bytes": 641,
+      "path": "pyproject.toml",
+      "sha256": "890f03b140921f7b70ae5a2f3511233921d574b5b4751903b9c43d075a8e9b5a"
+    },
+    {
+      "bytes": 3752,
+      "path": "README.md",
+      "sha256": "29a74bc46e950a489b69e77101d4b542836c5aef1d8dedbc43ef8df58805ba86"
+    }
+  ],
+  "git": {
+    "mattergen": {
+      "head": "92423660a8bd70e83679086e88f88596d484dc16",
+      "status": [
+        "?? mattergen.egg-info/"
+      ]
+    },
+    "project": {
+      "head": "7dfd4e8e63310a34ec97735a14bc8716b39cd0b0",
+      "status": [
+        " M docs/agent-phase1.md",
+        " M docs/interfaces.md",
+        " M pyproject.toml",
+        " M src/materials_agent/agent/budget.py",
+        " M src/materials_agent/agent/openai_planner.py",
+        " M src/materials_agent/baselines/heuristic_search.py",
+        " M src/materials_agent/baselines/random_search.py",
+        " M src/materials_agent/evaluation/evaluator.py",
+        " M src/materials_agent/evaluation/metrics.py",
+        " M tests/test_agent_runtime.py",
+        "?? benchmark/",
+        "?? configs/benchmark-freeze-proposal-phase33.json",
+        "?? configs/benchmark-phase21-elements-reviewed-proposal.json",
+        "?? configs/benchmark-v31-elements-proposed.json",
+        "?? configs/development-action-pool-v3.json",
+        "?? configs/exp002-high-k-pilot.json",
+        "?? configs/exp003-high-k-pilot.json",
+        "?? configs/exp004-high-k-pilot.json",
+        "?? configs/exp005-high-k-pilot.json",
+        "?? configs/exp006-multiround.json",
+        "?? configs/exp006b-clean-paired.json",
+        "?? docs/baselines-benchmark.md",
+        "?? docs/benchmark-v3-progress.md",
+        "?? docs/benchmark-v31-progress.md",
+        "?? docs/exp002-high-k-pilot.md",
+        "?? docs/gpt-v2-development-diagnostic.md",
+        "?? docs/phase21-bounded-remediation.md",
+        "?? docs/phase22-v3-evaluation-protocol.md",
+        "?? docs/phase22-v3-progress.md",
+        "?? docs/phase31-multiround-protocol.md",
+        "?? docs/phase31-progress.md",
+        "?? docs/phase31-recovery.md",
+        "?? docs/phase32-api-reliability.md",
+        "?? docs/phase32-progress.md",
+        "?? docs/phase33-progress.md",
+        "?? docs/phase33r-progress.md",
+        "?? docs/phase3c-reference-validation.md",
+        "?? docs/phase3d-comparison.md",
+        "?? docs/phase3d-gpt-classical-rounds.md",
+        "?? docs/phase3d-gpt-matched.md",
+        "?? scripts/audit_phase32.py",
+        "?? scripts/phase4_evidence.py",
+        "?? scripts/validate_mattersim_reference.py",
+        "?? scripts/verify_phase32_resume.py",
+        "?? src/materials_agent/agent/chemical_system_planner.py",
+        "?? src/materials_agent/agent/openai_planner_v2.py",
+        "?? src/materials_agent/agent/openai_v2_experiment.py",
+        "?? src/materials_agent/agent/prompts_v2.py",
+        "?? src/materials_agent/agent/prompts_v3.py",
+        "?? src/materials_agent/baselines/experiment.py",
+        "?? src/materials_agent/evaluation/mattersim_backend.py",
+        "?? src/materials_agent/evaluation/reference_loader.py",
+        "?? src/materials_agent/evaluation/v3/",
+        "?? src/materials_agent/search/",
+        "?? src/materials_agent/tools/mattergen_conditioned.py",
+        "?? tests/test_baselines.py",
+        "?? tests/test_benchmark.py",
+        "?? tests/test_benchmark_v3.py",
+        "?? tests/test_chemical_search_v3.py",
+        "?? tests/test_local_hull_v31.py",
+        "?? tests/test_mattergen_integration.py",
+        "?? tests/test_multiround_search.py",
+        "?? tests/test_openai_planner_v2.py",
+        "?? tests/test_phase21_remediation.py",
+        "?? tests/test_phase32_baselines.py",
+        "?? tests/test_phase33_integration.py",
+        "?? tests/test_phase33r_authorization.py",
+        "?? tests/test_reference_loader.py"
+      ]
+    }
+  },
+  "identity": "content hashes, not HEAD alone; no commit/push"
+}

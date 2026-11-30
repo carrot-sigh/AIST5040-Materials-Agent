@@ -1,0 +1,63 @@
+{
+  "version": "phase4-warning-audit-1",
+  "source_log": "results/phase33r_20261129/cpu_tests_final.log",
+  "historical_tests_passed": 186,
+  "historical_warning_count": 30,
+  "repeated_historical_test_suite": false,
+  "categories": [
+    {
+      "count": 13,
+      "origin": "matplotlib _fontconfig_pattern.py / _mathtext.py",
+      "category": "PyparsingDeprecationWarning",
+      "messages": {"parseString": 6, "resetCache": 6, "enablePackrat": 1},
+      "assessment": "Deprecated plotting-parser aliases remain functional in the pinned environment. No energy, hull, matching, reward, or EOS result is involved.",
+      "dependency_compatibility": "Non-blocking deprecation; do not upgrade the frozen environment merely to silence it.",
+      "action": "document; no refactor"
+    },
+    {
+      "count": 10,
+      "origin": "uncertainties/core.py:1024",
+      "category": "UserWarning",
+      "message": "Using UFloat objects with std_dev==0 may give unexpected results.",
+      "tests": {"test_local_hull_v31.py": 2, "test_reference_loader.py": 8},
+      "assessment": "Exact/zero-uncertainty DFT metadata in synthetic ComputedStructureEntry fixtures. Tests check metadata preservation and hull arithmetic. Formal ML hulls use finite raw calculator total-energy floats, not UFloat uncertainty propagation or confidence intervals.",
+      "numerical_reliability": "No indicated error in the formal raw-energy pathway. Do not interpret fixture uncertainty metadata as calibrated model uncertainty.",
+      "action": "document; preserve metadata and existing code"
+    },
+    {
+      "count": 5,
+      "origin": "pymatgen/io/cif.py:1304",
+      "category": "UserWarning",
+      "message": "6 fractional coordinates rounded to ideal values to avoid finite precision issues",
+      "assessment": "Synthetic integration crystal uses i/3 coordinates, serialized to finite-precision CIF. Standard parser rationalization; stable candidate IDs/hash preservation and structure contracts are tested. This is not five failed physical relaxations.",
+      "scientific_correctness": "Non-blocking for these fixtures. Preserve original CIF bytes and parser warnings; model-specific structure matching is applied to parsed/relaxed structures under the same pinned parser.",
+      "action": "document; do not change parsing or matching tolerances"
+    },
+    {
+      "count": 1,
+      "origin": "pymatgen/io/vasp/sets.py:757",
+      "category": "BadInputSetWarning",
+      "message": "Likely metal with ISMEAR=-5",
+      "assessment": "test_official_energy_capability_parity constructs synthetic VasprunLike entries for correction-scheme parity. No VASP job is submitted. Formal CHGNet/MatterSim evaluations do not execute VASP or use this smearing setting.",
+      "action": "document; not a formal DFT input recommendation"
+    },
+    {
+      "count": 1,
+      "origin": "mattergen/evaluation/utils/metrics_structure_summary.py:40",
+      "category": "UserWarning",
+      "message": "No original structure found, cannot compute RMSD metric",
+      "assessment": "Synthetic legacy official-energy parity fixture omits the optional original structure. RMSD is not a formal endpoint. Formal pipelines preserve and hash each original candidate CIF and independently evaluate it with both models.",
+      "action": "document; optional legacy metric remains undefined"
+    }
+  ],
+  "sum_of_category_counts": 30,
+  "blocking_scientific_or_numerical_warning_identified": false,
+  "blocking_dependency_incompatibility_identified": false,
+  "pinned_compatibility": {
+    "python": "3.10",
+    "mattersim_installed_requires_python": ">=3.9",
+    "chgnet_installed_requires_python": ">=3.10",
+    "pymatgen_installed_requires_python": ">=3.10,<3.13",
+    "current_mattersim_card_note": "Current main-branch card says Python>=3.12; installed/pinned MatterSim 1.1.2 metadata allows >=3.9 and successful real integration used this exact environment. Do not confuse current main documentation with installed release requirements."
+  }
+}

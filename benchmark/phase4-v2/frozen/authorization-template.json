@@ -1,0 +1,20 @@
+{
+  "approved": false,
+  "approved_by": null,
+  "limits_sha256": null,
+  "methods": [
+    "random",
+    "linucb",
+    "oneshot",
+    "scalar",
+    "diagnostic",
+    "direct"
+  ],
+  "protocol_version": "phase4-v2",
+  "seal_sha256": null,
+  "seed": 103,
+  "stages": [
+    "search",
+    "mattersim"
+  ]
+}

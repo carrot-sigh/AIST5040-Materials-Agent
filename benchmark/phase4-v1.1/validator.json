@@ -1,0 +1,25 @@
+{
+  "ambiguity": "blocking review issue; no runtime human substitution",
+  "diff": {
+    "path": "benchmark/phase4-v1.1/validator.diff",
+    "sha256": "fa5b488fc0cd0760bf63db1208014f960c1bc5ac1b8dafa0bd59fe6d28b94b32"
+  },
+  "entrypoint": "materials_agent.search.grounded_planner_v11.validate_grounded",
+  "files": [
+    {
+      "path": "src/materials_agent/search/grounded_planner_v11.py",
+      "sha256": "31e3a816f61eb4bdc011ecbc2a554f7fa52471b6cd17f93197806da2259984f0"
+    },
+    {
+      "path": "src/materials_agent/search/semantic_polarity_v11.py",
+      "sha256": "f27226fbe17c73c57cd20b20ef7c91da04fa32d7df9ab5847fae49377e18d3cc"
+    }
+  ],
+  "limitations": "bounded English lexical/scope guard, not a general NLP semantic verifier; separate factual/causal claim audit remains required",
+  "parent_validator": {
+    "path": "src/materials_agent/search/grounded_planner.py",
+    "sha256": "6486e80a61c5db1c90abe3e5fb5ac45058edac8d6dfb5d0591ebf7c9c49758d9"
+  },
+  "prompts_schema_and_planning_method_unchanged": true,
+  "version": "scientific-polarity-1.1"
+}

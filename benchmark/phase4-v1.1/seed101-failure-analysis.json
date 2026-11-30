@@ -1,0 +1,198 @@
+{
+  "GPT_API": "responses successfully returned",
+  "MatterSim_evaluation": "not started",
+  "Seed101_rehabilitated": false,
+  "independent_content_review": [
+    {
+      "assessment": "Only B-C-Ti was visited. This cannot rank all four systems or show an unvisited-system advantage. At best a visited-subset statement; comparative scope flagged for review.",
+      "claim": "highest/most promising among tested/evaluated systems"
+    },
+    {
+      "assessment": "Consistent rounded summaries of supplied CHGNet aggregates, not independent experimental labels or whole-space best performance.",
+      "claim": "maximum K about223/222.76 GPa and mean206.52 GPa"
+    },
+    {
+      "assessment": "Zero confirmed passes is supported, but three conclusive failures plus one unresolved must not become four failures. The zero rate uses three valid labels; total attempted is four.",
+      "claim": "no candidates passed near-hull stability"
+    },
+    {
+      "assessment": "Supported operational count only, with one Conservative unresolved potential hit and zero confirmed. No complete-reference stability conclusion.",
+      "claim": "one operational hit"
+    },
+    {
+      "assessment": "Supported within four evaluated CHGNet candidates. Original exact observed ID/value copies checked independently.",
+      "claim": "element/novelty/uniqueness pass and75% high-K"
+    },
+    {
+      "assessment": "Auxiliary proxy/recommendation or unverified causal hypothesis, not verified discovery evidence.",
+      "claim": "high/favorable reward implies promising future discoveries"
+    },
+    {
+      "assessment": "Not established; negation of confirmation is correct. Other prose is not certified solely by fixing that negation.",
+      "claim": "complete-reference thermodynamic stability"
+    }
+  ],
+  "primary_endpoint": null,
+  "responses": [
+    {
+      "attempt": 1,
+      "citations": [
+        {
+          "evidence_id": "history.0.scalar.auxiliary_reward.maximum",
+          "exact_copy": true,
+          "supplied_value": 0.8393133063370956,
+          "value": 0.8393133063370956
+        },
+        {
+          "evidence_id": "history.0.scalar.bulk_modulus_gpa.maximum",
+          "exact_copy": true,
+          "supplied_value": 222.75914438749166,
+          "value": 222.75914438749166
+        },
+        {
+          "evidence_id": "history.0.scalar.bulk_modulus_gpa.mean",
+          "exact_copy": true,
+          "supplied_value": 206.51916645584802,
+          "value": 206.51916645584802
+        },
+        {
+          "evidence_id": "history.0.scalar.bulk_modulus_gpa.minimum",
+          "exact_copy": true,
+          "supplied_value": 183.54727336634687,
+          "value": 183.54727336634687
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.bulk_modulus.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 0.75,
+          "value": 0.75
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.element.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 1.0,
+          "value": 1.0
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.novel.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 1.0,
+          "value": 1.0
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.unique.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 1.0,
+          "value": 1.0
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.near_hull_local.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 0.0,
+          "value": 0.0
+        },
+        {
+          "evidence_id": "history.0.scalar.operational_hits",
+          "exact_copy": true,
+          "supplied_value": 1,
+          "value": 1
+        }
+      ],
+      "original_recorded_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ],
+      "positive_factual_values_checked": {
+        "K_max_GPa": 222.75914438749166,
+        "K_mean_GPa": 206.51916645584802,
+        "K_min_GPa": 183.54727336634687,
+        "high_K_pass_rate": 0.75,
+        "near_hull_conclusive_failures": 3,
+        "near_hull_confirmed_passes": 0,
+        "near_hull_unresolved": 1,
+        "operational_hits": 1
+      },
+      "response_completed": true,
+      "response_id": "resp_025b4974056a53d3006b0c228a9f8887d0ade49d7c10e9ac95",
+      "v11_recomputed_issues": [],
+      "v1_recomputed_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ]
+    },
+    {
+      "attempt": 2,
+      "citations": [
+        {
+          "evidence_id": "history.0.scalar.auxiliary_reward.maximum",
+          "exact_copy": true,
+          "supplied_value": 0.8393133063370956,
+          "value": 0.8393133063370956
+        },
+        {
+          "evidence_id": "history.0.scalar.bulk_modulus_gpa.maximum",
+          "exact_copy": true,
+          "supplied_value": 222.75914438749166,
+          "value": 222.75914438749166
+        },
+        {
+          "evidence_id": "history.0.scalar.bulk_modulus_gpa.mean",
+          "exact_copy": true,
+          "supplied_value": 206.51916645584802,
+          "value": 206.51916645584802
+        },
+        {
+          "evidence_id": "history.0.scalar.bulk_modulus_gpa.minimum",
+          "exact_copy": true,
+          "supplied_value": 183.54727336634687,
+          "value": 183.54727336634687
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.bulk_modulus.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 0.75,
+          "value": 0.75
+        },
+        {
+          "evidence_id": "history.0.scalar.constraints.near_hull_local.pass_rate",
+          "exact_copy": true,
+          "supplied_value": 0.0,
+          "value": 0.0
+        },
+        {
+          "evidence_id": "history.0.scalar.operational_hits",
+          "exact_copy": true,
+          "supplied_value": 1,
+          "value": 1
+        }
+      ],
+      "original_recorded_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ],
+      "positive_factual_values_checked": {
+        "K_max_GPa": 222.75914438749166,
+        "K_mean_GPa": 206.51916645584802,
+        "K_min_GPa": 183.54727336634687,
+        "high_K_pass_rate": 0.75,
+        "near_hull_conclusive_failures": 3,
+        "near_hull_confirmed_passes": 0,
+        "near_hull_unresolved": 1,
+        "operational_hits": 1
+      },
+      "response_completed": true,
+      "response_id": "resp_0efd091d556bb425006b0c2292f29087d0a6214b79752e4b03",
+      "v11_recomputed_issues": [],
+      "v1_recomputed_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ]
+    }
+  ],
+  "reviewer_scope": "single offline assistant content review, not two independent human assessors",
+  "search_completion": "partial",
+  "sole_original_machine_rejection": "negation-insensitive banned substring in unverified_hypotheses",
+  "source_log": {
+    "path": "results/formal_phase4_v1/seed101/paired/api_requests.jsonl",
+    "sha256": "314c635d2f207250c9614931bd7fc1e8cb8db2ca31674f2eab589a8cf1db9933"
+  },
+  "status": "ABORTED",
+  "unsupported_factual_claim_rate": null,
+  "whole_response_semantic_validity_certified": false
+}

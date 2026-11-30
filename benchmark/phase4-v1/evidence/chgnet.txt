@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>CHGNet</title>
+    <meta name="author" content="Deng et al." />
+
+    <meta name="og:card" content="summary" />
+    <meta name="twitter:site" content="@jrib_" />
+    <meta name="twitter:creator" content="@jrib_" />
+    <meta
+      name="description"
+      content="Universal Neural Network Potential for Charge-informed Atomistic Modeling"
+    />
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="/chgnet-logo.png" />
+    <meta property="og:url" content="https://CederGroupHub.github.io/chgnet" />
+    <meta property="twitter:site_name" content="chgnet" />
+
+    <script
+      defer
+      data-domain="chgnet.lbl.gov"
+      src="https://plausible.io/js/script.js"
+    ></script>
+
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/prism-vsc-dark-plus.css" />
+    <!-- <script src="https://cdn.plot.ly/plotly-2.14.0.min.js"></script> -->
+
+    <link href="./_app/immutable/entry/start.BMGJCiRY.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/UpYKIHFB.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CIaa76OO.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/Bxrv6-dL.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.DQ2L6m1t.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BbozIbec.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BvKsnW3a.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/vDNJZ_Ul.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CWj6FrbW.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BFvV1dmB.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/0.r7xvOs1B.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/1g5XBeqT.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DKKHMkA7.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C0Z8XLw-.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CN_lT8UP.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/DbuYkmrk.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/By6tb-ef.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/2.D1SBPqdj.js" rel="modulepreload">
+		
+		<link href="./_app/immutable/assets/0.DLcud_d7.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/2.n7rdOdHv.css" rel="stylesheet">
+  </head>
+
+  <body data-sveltekit-prefetch>
+    <svg style="display: none">
+      <!-- https://primer.style/octicons/link-16 -->
+      <symbol id="octicon-link" fill="currentColor">
+        <path
+          d="M7.775 3.275a.75.75 0 0 0 1.06 1.06l1.25-1.25a2 2 0 1 1 2.83 2.83l-2.5 2.5a2 2 0 0 1-2.83 0 .75.75 0 0 0-1.06 1.06 3.5 3.5 0 0 0 4.95 0l2.5-2.5a3.5 3.5 0 0 0-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 0 1 0-2.83l2.5-2.5a2 2 0 0 1 2.83 0 .75.75 0 0 0 1.06-1.06 3.5 3.5 0 0 0-4.95 0l-2.5 2.5a3.5 3.5 0 0 0 4.95 4.95l1.25-1.25a.75.75 0 0 0-1.06-1.06l-1.25 1.25a2 2 0 0 1-2.83 0z"
+        />
+      </symbol>
+    </svg>
+
+    <div><!--[--><!--[--><!--[--><!--[!--><!--]--><!----> <!--[!--><!--]--><!----> <aside class="toc svelte-1iiafwh mobile" aria-hidden="false"><!--[--><button aria-label="Open table of contents" class="svelte-1iiafwh"><!--[--><svg width="1em" viewBox="0 0 20 20" fill="currentColor"><path d="M3 5a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1zm0 5a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1zm0 5a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1z"></path></svg><!--]--></button><!--]--> <!--[!--><!--]--></aside><!----> <!--[!--><!--]--> <a href="https://github.com/CederGroupHub/chgnet" target="_self" title="View code on GitHub" aria-label="View code on GitHub" class="top-right svelte-2i0p7v"><svg viewBox="0 0 250 250" aria-hidden="true" class="svelte-2i0p7v"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z" class="svelte-2i0p7v"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm svelte-2i0p7v"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body svelte-2i0p7v"></path></svg></a><!----> <!--[--><!--[--><main><h1 align="center">CHGNet</h1> <h4 align="center"><p><a href="https://github.com/CederGroupHub/chgnet/actions/workflows/test.yml" rel="nofollow"><img src="https://github.com/CederGroupHub/chgnet/actions/workflows/test.yml/badge.svg" alt="Tests"/></a> <a href="https://app.codacy.com/gh/CederGroupHub/chgnet/dashboard?utm_source=gh&amp;utm_medium=referral&amp;utm_content=&amp;utm_campaign=Badge_coverage" rel="nofollow"><img src="https://app.codacy.com/project/badge/Coverage/e3bdcea0382a495d96408e4f84408e85" alt="Codacy Badge"/></a> <a href="https://arxiv.org/abs/2302.14231" rel="nofollow"><img src="https://img.shields.io/badge/arXiv-2302.14231-blue?logo=arxiv&amp;logoColor=white" alt="arXiv"/></a> <img src="https://img.shields.io/github/repo-size/CederGroupHub/chgnet?logo=github&amp;logoColor=white&amp;label=Repo%20Size" alt="GitHub repo size"/> <a href="https://pypi.org/project/chgnet?logo=pypi&amp;logoColor=white" rel="nofollow"><img src="https://img.shields.io/pypi/v/chgnet?logo=pypi&amp;logoColor=white" alt="PyPI"/></a> <a href="https://chgnet.lbl.gov" rel="nofollow"><img src="https://img.shields.io/badge/API-Docs-blue?logo=readthedocs&amp;logoColor=white" alt="Docs"/></a> <a href="https://python.org/downloads" rel="nofollow"><img src="https://img.shields.io/badge/Python-3.10+-blue.svg?logo=python&amp;logoColor=white" alt="Requires Python 3.10+"/></a></p></h4> <p>A pretrained universal neural network potential for <strong>charge</strong>-informed atomistic modeling (<a href="https://nature.com/articles/s42256-023-00716-3" rel="nofollow">see publication</a>) <img src="https://raw.github.com/CederGroupHub/chgnet/main/site/static/chgnet-logo.png" alt="Logo"/> <strong>C</strong>rystal <strong>H</strong>amiltonian <strong>G</strong>raph neural <strong>Net</strong>work is pretrained on the GGA/GGA+U static and relaxation trajectories from Materials Project,
+a comprehensive dataset consisting of more than 1.5 Million structures from 146k compounds spanning the whole periodic table.</p> <p>CHGNet highlights its ability to study electron interactions and charge distribution
+in atomistic modeling with near DFT accuracy. The charge inference is realized by regularizing the atom features with
+DFT magnetic moments, which carry rich information about both local ionic environments and charge distribution.</p> <p>Pretrained CHGNet achieves excellent performance on materials stability prediction from unrelaxed structures according to <a href="https://matbench-discovery.materialsproject.org" rel="nofollow">Matbench Discovery</a> [<a href="https://github.com/janosh/matbench-discovery" rel="nofollow">repo</a>].</p> <!--[--><!--]--> <h2 id="example-notebooks">Example notebooks<a aria-hidden="true" tabindex="-1" href="#example-notebooks"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <table><thead><tr><th>Notebooks</th><th>Google Colab</th><th>Descriptions</th></tr></thead><tbody><tr><td><a href="https://github.com/CederGroupHub/chgnet/blob/main/examples/basics.ipynb" rel="nofollow">CHGNet Basics</a></td><td><a href="https://colab.research.google.com/github/CederGroupHub/chgnet/blob/main/examples/basics.ipynb" rel="nofollow"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Google Colab"/></a></td><td>Examples for loading pre-trained CHGNet, predicting energy, force, stress, magmom as well as running structure optimization and MD.</td></tr><tr><td><a href="https://github.com/CederGroupHub/chgnet/blob/main/examples/fine_tuning.ipynb" rel="nofollow">Tuning CHGNet</a></td><td><a href="https://colab.research.google.com/github/CederGroupHub/chgnet/blob/main/examples/fine_tuning.ipynb" rel="nofollow"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Google Colab"/></a></td><td>Examples of fine tuning the pretrained CHGNet to your system of interest.</td></tr><tr><td><a href="https://github.com/CederGroupHub/chgnet/blob/main/examples/crystaltoolkit_relax_viewer.ipynb" rel="nofollow">Visualize Relaxation</a></td><td><a href="https://colab.research.google.com/github/CederGroupHub/chgnet/blob/main/examples/crystaltoolkit_relax_viewer.ipynb" rel="nofollow"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Google Colab"/></a></td><td>Crystal Toolkit app that visualizes convergence of atom positions, energies and forces of a structure during CHGNet relaxation.</td></tr><tr><td><a href="https://github.com/JaGeo/TutorialAtomate2Forcefields/blob/main/atomate2_workflow_tutorial/phonon.ipynb" rel="nofollow">Phonon DOS + Bands</a></td><td><a href="https://colab.research.google.com/github/JaGeo/TutorialAtomate2Forcefields/blob/main/atomate2_workflow_tutorial/phonon.ipynb" rel="nofollow"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Google Colab"/></a></td><td>Use CHGNet with the <a href="https://github.com/materialsproject/atomate2/blob/3764841109840ccc4d1fec6a84af43f244641021/src/atomate2/forcefields/flows/phonons.py#L33" rel="nofollow"><code>atomate2</code> phonon workflow</a> based on finite displacements as implemented in Phonopy to calculate phonon density of states and band structure for <code>Si</code> (<a href="https://legacy.materialsproject.org/materials/mp-149/#phonon-dispersion" rel="nofollow">mp-149</a>).</td></tr><tr><td><a href="https://github.com/JaGeo/TutorialAtomate2Forcefields/blob/main/atomate2_workflow_tutorial/elastic.ipynb" rel="nofollow">Elastic tensor + bulk/shear modulus</a></td><td><a href="https://colab.research.google.com/github/JaGeo/TutorialAtomate2Forcefields/blob/main/atomate2_workflow_tutorial/elastic.ipynb" rel="nofollow"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Google Colab"/></a></td><td>Use CHGNet with the <a href="https://github.com/materialsproject/atomate2/blob/3764841109840ccc4d1fec6a84af43f244641021/src/atomate2/forcefields/flows/elastic.py#L17" rel="nofollow"><code>atomate2</code> elastic workflow</a> based on a stress-strain approach to calculate elastic tensor and derived bulk and shear modulus for <code>Si</code> (<a href="https://legacy.materialsproject.org/materials/mp-149/#elastic-tensor" rel="nofollow">mp-149</a>).</td></tr></tbody></table> <h2 id="installation">Installation<a aria-hidden="true" tabindex="-1" href="#installation"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <pre class="language-sh"><!----><code class="language-sh">pip install chgnet</code><!----></pre> <p>if PyPI installation fails or you need the latest <code>main</code> branch commits, you can install from source:</p> <pre class="language-sh"><!----><code class="language-sh">pip install git+https://github.com/CederGroupHub/chgnet</code><!----></pre> <h2 id="tutorials-and-docs">Tutorials and Docs<a aria-hidden="true" tabindex="-1" href="#tutorials-and-docs"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <p><a href="https://youtu.be/Lm148F_1Dn4" rel="nofollow"><img src="https://github.com/CederGroupHub/chgnet/assets/30958850/49fe7d89-bf47-4ea0-aca6-f9014d2f41b8" alt="2023-11-02-sciML-webinar"/></a></p> <p>See the <a href="https://youtu.be/Lm148F_1Dn4" rel="nofollow">sciML webinar tutorial</a> on 2023-11-02 and <a href="https://cedergrouphub.github.io/chgnet/api" rel="nofollow">API docs</a>.</p> <h2 id="usage">Usage<a aria-hidden="true" tabindex="-1" href="#usage"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <h3 id="available-pretrained-models">Available Pretrained Models<a aria-hidden="true" tabindex="-1" href="#available-pretrained-models"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h3> <p>CHGNet provides several pretrained models for different use cases:</p> <pre class="language-python"><!----><code class="language-python"><span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>model<span class="token punctuation">.</span>model <span class="token keyword">import</span> CHGNet
+
+<span class="token comment"># Load the latest CHGNet model (default: 0.3.0)</span>
+chgnet <span class="token operator">=</span> CHGNet<span class="token punctuation">.</span>load<span class="token punctuation">(</span><span class="token punctuation">)</span>
+<span class="token comment"># Load specific CHGNet versions</span>
+chgnet <span class="token operator">=</span> CHGNet<span class="token punctuation">.</span>load<span class="token punctuation">(</span>model_name<span class="token operator">=</span><span class="token string">'r2scan'</span><span class="token punctuation">)</span></code><!----></pre> <p><strong>Model Details:</strong></p> <ul><li><code>'0.3.0'</code> (default): MPtrj-pretrained CHGNet</li> <li><code>'0.2.0'</code> : Deprecated MPtrj version for backward compatibility with NMI paper</li> <li><code>'r2scan'</code> : R2SCAN level model transfer learned from MP-R2SCAN dataset</li></ul> <p>Besides these checkpoints, we also have new CHGNet implementation and checkpoints based on the <a href="https://matpes.ai/" rel="nofollow">MatPES</a> dataset available in the <a href="https://github.com/materialsvirtuallab/matgl" rel="nofollow">MatGL</a> repo. The MatPES trained model are expected to be significantly better than MPtrj trained models in non-ground-state calculations like Molecular Dynamics.</p> <h3 id="direct-inference-static-calculation">Direct Inference (Static Calculation)<a aria-hidden="true" tabindex="-1" href="#direct-inference-static-calculation"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h3> <p>Pretrained <code>CHGNet</code> can predict the energy (eV/atom), force (eV/A), stress (GPa) and
+magmom ($\mu_B$) of a given structure.</p> <pre class="language-python"><!----><code class="language-python"><span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>model<span class="token punctuation">.</span>model <span class="token keyword">import</span> CHGNet
+<span class="token keyword">from</span> pymatgen<span class="token punctuation">.</span>core <span class="token keyword">import</span> Structure
+
+chgnet <span class="token operator">=</span> CHGNet<span class="token punctuation">.</span>load<span class="token punctuation">(</span><span class="token punctuation">)</span>
+structure <span class="token operator">=</span> Structure<span class="token punctuation">.</span>from_file<span class="token punctuation">(</span><span class="token string">'examples/mp-18767-LiMnO2.cif'</span><span class="token punctuation">)</span>
+prediction <span class="token operator">=</span> chgnet<span class="token punctuation">.</span>predict_structure<span class="token punctuation">(</span>structure<span class="token punctuation">)</span>
+
+<span class="token keyword">for</span> key<span class="token punctuation">,</span> unit <span class="token keyword">in</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">(</span><span class="token string">"energy"</span><span class="token punctuation">,</span> <span class="token string">"eV/atom"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+    <span class="token punctuation">(</span><span class="token string">"forces"</span><span class="token punctuation">,</span> <span class="token string">"eV/A"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+    <span class="token punctuation">(</span><span class="token string">"stress"</span><span class="token punctuation">,</span> <span class="token string">"GPa"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+    <span class="token punctuation">(</span><span class="token string">"magmom"</span><span class="token punctuation">,</span> <span class="token string">"mu_B"</span><span class="token punctuation">)</span><span class="token punctuation">,</span>
+<span class="token punctuation">]</span><span class="token punctuation">:</span>
+    <span class="token keyword">print</span><span class="token punctuation">(</span><span class="token string-interpolation"><span class="token string">f"CHGNet-predicted </span><span class="token interpolation"><span class="token punctuation">&#123;</span>key<span class="token punctuation">&#125;</span></span><span class="token string"> (</span><span class="token interpolation"><span class="token punctuation">&#123;</span>unit<span class="token punctuation">&#125;</span></span><span class="token string">):&#92;n</span><span class="token interpolation"><span class="token punctuation">&#123;</span>prediction<span class="token punctuation">[</span>key<span class="token punctuation">[</span><span class="token number">0</span><span class="token punctuation">]</span><span class="token punctuation">]</span><span class="token punctuation">&#125;</span></span><span class="token string">&#92;n"</span></span><span class="token punctuation">)</span></code><!----></pre> <h3 id="molecular-dynamics">Molecular Dynamics<a aria-hidden="true" tabindex="-1" href="#molecular-dynamics"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h3> <p>Charge-informed molecular dynamics can be simulated with pretrained <code>CHGNet</code> through <code>ASE</code> python interface (see below),
+or through <a href="https://github.com/advancesoftcorp/lammps/tree/based-on-lammps_2Aug2023/src/ML-CHGNET" rel="nofollow">LAMMPS</a>.</p> <pre class="language-python"><!----><code class="language-python"><span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>model<span class="token punctuation">.</span>model <span class="token keyword">import</span> CHGNet
+<span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>model<span class="token punctuation">.</span>dynamics <span class="token keyword">import</span> MolecularDynamics
+<span class="token keyword">from</span> pymatgen<span class="token punctuation">.</span>core <span class="token keyword">import</span> Structure
+<span class="token keyword">import</span> warnings
+warnings<span class="token punctuation">.</span>filterwarnings<span class="token punctuation">(</span><span class="token string">"ignore"</span><span class="token punctuation">,</span> module<span class="token operator">=</span><span class="token string">"pymatgen"</span><span class="token punctuation">)</span>
+warnings<span class="token punctuation">.</span>filterwarnings<span class="token punctuation">(</span><span class="token string">"ignore"</span><span class="token punctuation">,</span> module<span class="token operator">=</span><span class="token string">"ase"</span><span class="token punctuation">)</span>
+
+structure <span class="token operator">=</span> Structure<span class="token punctuation">.</span>from_file<span class="token punctuation">(</span><span class="token string">"examples/mp-18767-LiMnO2.cif"</span><span class="token punctuation">)</span>
+chgnet <span class="token operator">=</span> CHGNet<span class="token punctuation">.</span>load<span class="token punctuation">(</span><span class="token punctuation">)</span>
+
+md <span class="token operator">=</span> MolecularDynamics<span class="token punctuation">(</span>
+    atoms<span class="token operator">=</span>structure<span class="token punctuation">,</span>
+    model<span class="token operator">=</span>chgnet<span class="token punctuation">,</span>
+    ensemble<span class="token operator">=</span><span class="token string">"nvt"</span><span class="token punctuation">,</span>
+    temperature<span class="token operator">=</span><span class="token number">1000</span><span class="token punctuation">,</span>  <span class="token comment"># in K</span>
+    timestep<span class="token operator">=</span><span class="token number">2</span><span class="token punctuation">,</span>  <span class="token comment"># in femto-seconds</span>
+    trajectory<span class="token operator">=</span><span class="token string">"md_out.traj"</span><span class="token punctuation">,</span>
+    logfile<span class="token operator">=</span><span class="token string">"md_out.log"</span><span class="token punctuation">,</span>
+    loginterval<span class="token operator">=</span><span class="token number">100</span><span class="token punctuation">,</span>
+<span class="token punctuation">)</span>
+md<span class="token punctuation">.</span>run<span class="token punctuation">(</span><span class="token number">50</span><span class="token punctuation">)</span>  <span class="token comment"># run a 0.1 ps MD simulation</span></code><!----></pre> <p>The MD defaults to CUDA if available, to manually set device to cpu or mps: <code>MolecularDynamics(use_device='cpu')</code>.</p> <p>MD outputs are saved to the ASE trajectory file, to visualize the MD trajectory
+and magnetic moments after the MD run:</p> <pre class="language-python"><!----><code class="language-python"><span class="token keyword">from</span> ase<span class="token punctuation">.</span>io<span class="token punctuation">.</span>trajectory <span class="token keyword">import</span> Trajectory
+<span class="token keyword">from</span> pymatgen<span class="token punctuation">.</span>io<span class="token punctuation">.</span>ase <span class="token keyword">import</span> AseAtomsAdaptor
+<span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>utils <span class="token keyword">import</span> solve_charge_by_mag
+
+traj <span class="token operator">=</span> Trajectory<span class="token punctuation">(</span><span class="token string">"md_out.traj"</span><span class="token punctuation">)</span>
+mag <span class="token operator">=</span> traj<span class="token punctuation">[</span><span class="token operator">-</span><span class="token number">1</span><span class="token punctuation">]</span><span class="token punctuation">.</span>get_magnetic_moments<span class="token punctuation">(</span><span class="token punctuation">)</span>
+
+<span class="token comment"># get the non-charge-decorated structure</span>
+structure <span class="token operator">=</span> AseAtomsAdaptor<span class="token punctuation">.</span>get_structure<span class="token punctuation">(</span>traj<span class="token punctuation">[</span><span class="token operator">-</span><span class="token number">1</span><span class="token punctuation">]</span><span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span>structure<span class="token punctuation">)</span>
+
+<span class="token comment"># get the charge-decorated structure</span>
+struct_with_chg <span class="token operator">=</span> solve_charge_by_mag<span class="token punctuation">(</span>structure<span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span>struct_with_chg<span class="token punctuation">)</span></code><!----></pre> <p>To manipulate the MD trajectory, convert to other data formats, calculate mean square displacement, etc,
+please refer to <a href="https://wiki.fysik.dtu.dk/ase/ase/io/trajectory.html" rel="nofollow">ASE trajectory documentation</a>.</p> <h3 id="structure-optimization">Structure Optimization<a aria-hidden="true" tabindex="-1" href="#structure-optimization"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h3> <p><code>CHGNet</code> can perform fast structure optimization and provide site-wise magnetic moments. This makes it ideal for pre-relaxation and <code>MAGMOM</code> initialization in spin-polarized DFT.</p> <pre class="language-python"><!----><code class="language-python"><span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>model <span class="token keyword">import</span> StructOptimizer
+
+relaxer <span class="token operator">=</span> StructOptimizer<span class="token punctuation">(</span><span class="token punctuation">)</span>
+result <span class="token operator">=</span> relaxer<span class="token punctuation">.</span>relax<span class="token punctuation">(</span>structure<span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span><span class="token string">"CHGNet relaxed structure"</span><span class="token punctuation">,</span> result<span class="token punctuation">[</span><span class="token string">"final_structure"</span><span class="token punctuation">]</span><span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span><span class="token string">"relaxed total energy in eV:"</span><span class="token punctuation">,</span> result<span class="token punctuation">[</span><span class="token string">'trajectory'</span><span class="token punctuation">]</span><span class="token punctuation">.</span>energies<span class="token punctuation">[</span><span class="token operator">-</span><span class="token number">1</span><span class="token punctuation">]</span><span class="token punctuation">)</span></code><!----></pre> <h3 id="available-weights">Available Weights<a aria-hidden="true" tabindex="-1" href="#available-weights"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h3> <p>CHGNet 0.3.0 is released with new pretrained weights! (release date: 10/22/23)</p> <p><code>CHGNet.load()</code> now loads <code>0.3.0</code> by default,
+previous <code>0.2.0</code> version can be loaded with <code>CHGNet.load('0.2.0')</code></p> <ul><li><a href="https://github.com/CederGroupHub/chgnet/blob/main/chgnet/pretrained/0.3.0/README.md" rel="nofollow">CHGNet_0.3.0</a></li> <li><a href="https://github.com/CederGroupHub/chgnet/blob/main/chgnet/pretrained/0.2.0/README.md" rel="nofollow">CHGNet_0.2.0</a></li></ul> <h3 id="model-training--fine-tune">Model Training / Fine-tune<a aria-hidden="true" tabindex="-1" href="#model-training--fine-tune"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h3> <p>Fine-tuning will help achieve better accuracy if a high-precision study is desired. To train/tune a <code>CHGNet</code>, you need to define your data in a
+pytorch <code>Dataset</code> object. The example datasets are provided in <code>data/dataset.py</code></p> <pre class="language-python"><!----><code class="language-python"><span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>data<span class="token punctuation">.</span>dataset <span class="token keyword">import</span> StructureData<span class="token punctuation">,</span> get_train_val_test_loader
+<span class="token keyword">from</span> chgnet<span class="token punctuation">.</span>trainer <span class="token keyword">import</span> Trainer
+
+dataset <span class="token operator">=</span> StructureData<span class="token punctuation">(</span>
+    structures<span class="token operator">=</span>list_of_structures<span class="token punctuation">,</span>
+    energies<span class="token operator">=</span>list_of_energies<span class="token punctuation">,</span>
+    forces<span class="token operator">=</span>list_of_forces<span class="token punctuation">,</span>
+    stresses<span class="token operator">=</span>list_of_stresses<span class="token punctuation">,</span>
+    magmoms<span class="token operator">=</span>list_of_magmoms<span class="token punctuation">,</span>
+<span class="token punctuation">)</span>
+train_loader<span class="token punctuation">,</span> val_loader<span class="token punctuation">,</span> test_loader <span class="token operator">=</span> get_train_val_test_loader<span class="token punctuation">(</span>
+    dataset<span class="token punctuation">,</span> batch_size<span class="token operator">=</span><span class="token number">32</span><span class="token punctuation">,</span> train_ratio<span class="token operator">=</span><span class="token number">0.9</span><span class="token punctuation">,</span> val_ratio<span class="token operator">=</span><span class="token number">0.05</span>
+<span class="token punctuation">)</span>
+trainer <span class="token operator">=</span> Trainer<span class="token punctuation">(</span>
+    model<span class="token operator">=</span>chgnet<span class="token punctuation">,</span>
+    targets<span class="token operator">=</span><span class="token string">"efsm"</span><span class="token punctuation">,</span>
+    optimizer<span class="token operator">=</span><span class="token string">"Adam"</span><span class="token punctuation">,</span>
+    criterion<span class="token operator">=</span><span class="token string">"MSE"</span><span class="token punctuation">,</span>
+    learning_rate<span class="token operator">=</span><span class="token number">1e-2</span><span class="token punctuation">,</span>
+    epochs<span class="token operator">=</span><span class="token number">50</span><span class="token punctuation">,</span>
+    use_device<span class="token operator">=</span><span class="token string">"cuda"</span><span class="token punctuation">,</span>
+<span class="token punctuation">)</span>
+
+trainer<span class="token punctuation">.</span>train<span class="token punctuation">(</span>train_loader<span class="token punctuation">,</span> val_loader<span class="token punctuation">,</span> test_loader<span class="token punctuation">)</span></code><!----></pre> <h4 id="notes-for-training">Notes for Training<a aria-hidden="true" tabindex="-1" href="#notes-for-training"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h4> <p>Check <a href="https://github.com/CederGroupHub/chgnet/blob/main/examples/fine_tuning.ipynb" rel="nofollow">fine-tuning example notebook</a></p> <ol><li>The target quantity used for training should be energy/atom (not total energy) if you’re fine-tuning the pretrained <code>CHGNet</code>.</li> <li>The pretrained dataset of <code>CHGNet</code> comes from GGA+U DFT with <a href="https://github.com/materialsproject/pymatgen/blob/v2023.2.28/pymatgen/entries/compatibility.py#L826-L1102" rel="nofollow"><code>MaterialsProject2020Compatibility</code></a> corrections applied.
+The parameter for VASP is described in <a href="https://github.com/materialsproject/pymatgen/blob/v2023.2.28/pymatgen/io/vasp/sets.py#L862-L879" rel="nofollow"><code>MPRelaxSet</code></a>.
+If you’re fine-tuning with <a href="https://github.com/materialsproject/pymatgen/blob/v2023.2.28/pymatgen/io/vasp/sets.py#L862-L879" rel="nofollow"><code>MPRelaxSet</code></a>, it is recommended to apply the <a href="https://github.com/materialsproject/pymatgen/blob/v2023.2.28/pymatgen/entries/compatibility.py#L826-L1102" rel="nofollow"><code>MP2020</code></a> compatibility to your energy labels so that they’re consistent with the pretrained dataset.</li> <li>If you’re fine-tuning to functionals other than GGA, we recommend you refit the <a href="https://github.com/CederGroupHub/chgnet/blob/main/chgnet/model/composition_model.py" rel="nofollow"><code>AtomRef</code></a>.</li> <li><code>CHGNet</code> stress is in units of GPa, and the unit conversion has already been included in <a href="https://github.com/CederGroupHub/chgnet/blob/main/chgnet/data/dataset.py" rel="nofollow"><code>dataset.py</code></a>. So <code>VASP</code> stress can be directly fed to <code>StructureData</code></li> <li>To save time from graph conversion step for each training, we recommend you use <a href="https://github.com/CederGroupHub/chgnet/blob/main/chgnet/data/dataset.py" rel="nofollow"><code>GraphData</code></a> defined in <a href="https://github.com/CederGroupHub/chgnet/blob/main/chgnet/data/dataset.py" rel="nofollow"><code>dataset.py</code></a>, which reads graphs directly from saved directory. To create saved graphs,
+see <a href="https://github.com/CederGroupHub/chgnet/blob/main/examples/make_graphs.py" rel="nofollow"><code>examples/make_graphs.py</code></a>.</li></ol> <h2 id="mptrj-dataset">MPtrj Dataset<a aria-hidden="true" tabindex="-1" href="#mptrj-dataset"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <p>The Materials Project trajectory (MPtrj) dataset used to pretrain CHGNet is available at <a href="https://figshare.com/articles/dataset/Materials_Project_Trjectory_MPtrj_Dataset/23713842" rel="nofollow">figshare</a>.</p> <p>The MPtrj dataset consists of all the GGA/GGA+U DFT calculations from the September 2022 <a href="https://next-gen.materialsproject.org/" rel="nofollow">Materials Project</a>.
+By using the MPtrj dataset, users agree to abide the <a href="https://next-gen.materialsproject.org/about/terms" rel="nofollow">Materials Project terms of use</a>.</p> <h2 id="reference">Reference<a aria-hidden="true" tabindex="-1" href="#reference"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <p>If you use CHGNet or MPtrj dataset, please cite <a href="https://nature.com/articles/s42256-023-00716-3" rel="nofollow">this paper</a>:</p> <pre class="language-bib"><!----><code class="language-bib">@article&#123;deng_2023_chgnet,
+    title=&#123;CHGNet as a pretrained universal neural network potential for charge-informed atomistic modelling&#125;,
+    DOI=&#123;10.1038/s42256-023-00716-3&#125;,
+    journal=&#123;Nature Machine Intelligence&#125;,
+    author=&#123;Deng, Bowen and Zhong, Peichen and Jun, KyuJung and Riebesell, Janosh and Han, Kevin and Bartel, Christopher J. and Ceder, Gerbrand&#125;,
+    year=&#123;2023&#125;,
+    pages=&#123;1–11&#125;
+&#125;</code><!----></pre> <h2 id="development--bugs">Development &amp; Bugs<a aria-hidden="true" tabindex="-1" href="#development--bugs"><svg width="16" height="16" viewBox="0 0 16 16"><use xlink:href="#octicon-link"></use></svg></a></h2> <p>The current <code>CHGNet</code> implementation has been migrated to <a href="https://github.com/materialsvirtuallab/matgl" rel="nofollow">MatGL</a> repo, which includes more accurate checkpoints. Unless critical bugs, feature developments will be limited under this legacy implementation. If you encounter critical bugs,
+please open an <a href="https://github.com/CederGroupHub/chgnet/issues" rel="nofollow">issue</a>. We appreciate your contributions!</p><!----></main><!--]--><!--]--> <footer class="svelte-12qhfyh"><img src="https://raw.github.com/CederGroupHub/chgnet/main/site/static/chgnet-logo.png" alt="Logo" width="300px"/> <a href="https://github.com/CederGroupHub/chgnet/issues" rel="external">Issues</a> <a href="https://github.com/CederGroupHub/chgnet/discussions" rel="external">Discussions</a> <a href="/api">API</a></footer><!--]--><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_10xia3g = {
+						base: new URL(".", location).pathname.slice(0, -1)
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("./_app/immutable/entry/start.BMGJCiRY.js"),
+						import("./_app/immutable/entry/app.DQ2L6m1t.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 2],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "diagnostic": {
+    "comparison": "main_controlled",
+    "definition": "Same policy as Scalar, plus scoped CHGNet candidate diagnostics.",
+    "name": "GPT Diagnostic"
+  },
+  "direct": {
+    "candidate_physics_validation": "unvalidated: all 16 development samples were out of pool",
+    "comparison": "external_separate",
+    "definition": "Official ml_bulk_modulus checkpoint, K=250 GPa, guidance=2, no chemistry conditioning; exact-pool post-filter; no replacements.",
+    "fairness": "Do not infer GPT superiority from different chemistry-conditioning attrition.",
+    "name": "MatterGen Direct"
+  },
+  "linucb": {
+    "alpha": 1.0,
+    "comparison": "main_controlled",
+    "definition": "Existing 8-feature shared linear model; A=I,b=0; fixed features/scales; seeded 1e-12 tie-break; no added forced exploration.",
+    "name": "LinUCB"
+  },
+  "oneshot": {
+    "comparison": "main_controlled",
+    "definition": "One strict-schema full 4-action sequence durably committed before feedback; no replanning. Semantic schema correction happens only before sequence commitment.",
+    "max_attempts_for_sequence": 5,
+    "name": "GPT One-Shot"
+  },
+  "random": {
+    "comparison": "main_controlled",
+    "definition": "Uniform random system, counter replay using Python Random(policy seed); repeated systems permitted.",
+    "name": "Random System"
+  },
+  "scalar": {
+    "comparison": "main_controlled",
+    "definition": "CHGNet aggregate evidence only; shared initial GPT decision, then independent.",
+    "name": "GPT Scalar"
+  }
+}

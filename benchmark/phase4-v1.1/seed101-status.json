@@ -1,0 +1,22 @@
+{
+  "GPT_API": "responses successfully returned",
+  "MatterSim_evaluation": "not started",
+  "cause": "validator false-positive rejection",
+  "metadata_overlay_only": true,
+  "original_completion_manifest": {
+    "path": "results/formal_phase4_v1/seed101/completion-manifest.json",
+    "sha256": "dc5f1c2fea0ef84210dacc65c0b96b54967fcf16c0a7db5d757089f951905ea6"
+  },
+  "original_failure_evidence": {
+    "path": "results/formal_phase4_v1/seed101/failure-diagnosis.json",
+    "sha256": "874c5b40a6b8eeed74a54c720e32bb6ce452f8c83f1e705ca3c1a404f8c53b3f"
+  },
+  "original_protocol": "phase4-v1",
+  "partial_CHGNet_results_are_completed_comparisons": false,
+  "primary_endpoint": null,
+  "restart_allowed": false,
+  "scope": "entire six-method seed101 block; original per-method statuses/data remain immutable",
+  "search_completion": "partial",
+  "seed": 101,
+  "status": "ABORTED"
+}

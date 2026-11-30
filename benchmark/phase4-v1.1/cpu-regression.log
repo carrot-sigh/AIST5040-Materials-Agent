@@ -1,0 +1,50 @@
+........................................................................ [ 27%]
+........................................................................ [ 55%]
+........................................................................ [ 82%]
+.............................................                            [100%]
+=============================== warnings summary ===============================
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_mathtext.py:45
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+tests/test_local_hull_v31.py: 2 warnings
+tests/test_reference_loader.py: 8 warnings
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/uncertainties/core.py:1024: UserWarning: Using UFloat objects with std_dev==0 may give unexpected results.
+    warn("Using UFloat objects with std_dev==0 may give unexpected results.")
+
+tests/test_mattergen_integration.py::test_parse_preserves_outputs_and_stable_candidate_contract
+tests/test_mattergen_integration.py::test_adapter_budget_exact_command_and_metadata
+tests/test_mattergen_integration.py::test_prescreen_chemistry_validity_dedup_and_visibility
+tests/test_mattergen_integration.py::test_shared_evaluator_integration_budget_and_independent_original_inputs[False]
+tests/test_mattergen_integration.py::test_shared_evaluator_integration_budget_and_independent_original_inputs[True]
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/pymatgen/io/cif.py:1304: UserWarning: Issues encountered while parsing CIF: 6 fractional coordinates rounded to ideal values to avoid issues with finite precision.
+    warnings.warn("Issues encountered while parsing CIF: " + "\n".join(self.warnings))
+
+tests/test_reference_loader.py::test_official_energy_capability_parity
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/pymatgen/io/vasp/sets.py:757: BadInputSetWarning: Relaxation of likely metal with ISMEAR < 0 (-5). See VASP recommendations on ISMEAR for metals (https://www.vasp.at/wiki/index.php/ISMEAR).
+    warnings.warn(
+
+tests/test_reference_loader.py::test_official_energy_capability_parity
+  /home/user/gxq/5040/mattergen/mattergen/evaluation/utils/metrics_structure_summary.py:40: UserWarning: No original structure found, cannot compute RMSD metric.
+    warnings.warn("No original structure found, cannot compute RMSD metric.")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+261 passed, 30 warnings in 7.28s

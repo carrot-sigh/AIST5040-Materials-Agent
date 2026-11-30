@@ -1,0 +1,37 @@
+{
+  "action": "document only; no dependency upgrade or warning-driven refactor",
+  "categories": [
+    {
+      "blocking": false,
+      "category": "Matplotlib/pyparsing deprecations",
+      "count": 13
+    },
+    {
+      "blocking": false,
+      "category": "zero-uncertainty synthetic reference metadata",
+      "count": 10
+    },
+    {
+      "blocking": false,
+      "category": "synthetic CIF finite-precision rationalization",
+      "count": 5
+    },
+    {
+      "blocking": false,
+      "category": "synthetic VASP smearing input warning; no VASP run",
+      "count": 1
+    },
+    {
+      "blocking": false,
+      "category": "optional legacy RMSD unavailable in fixture",
+      "count": 1
+    }
+  ],
+  "new_validator_or_statistics_warnings": 0,
+  "new_warning_categories": [],
+  "parent_audit": {
+    "path": "benchmark/phase4-v1/warning-audit.json",
+    "sha256": "91ff295918e56fa31e4cc0b5a14189ad5877bcc1d8244f97af0ee05981c41af0"
+  },
+  "total_warnings": 30
+}

@@ -1,0 +1,375 @@
+{
+  "action_pool": {
+    "coverage": [
+      {
+        "approximate": true,
+        "backends": {
+          "chgnet": {
+            "failed": 9,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "755422bf6e543a1d63d1d0dc39f77ce7e31c3ee9ad6df61ec92710a44422cfe4",
+            "successful": 128
+          },
+          "mattersim": {
+            "failed": 10,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "8aa5ae589ed428ad2eae068ca18e36601d11d0a5fb40697043238489f1caead1",
+            "successful": 127
+          }
+        },
+        "chemical_system": "B-C-Ti",
+        "full_count": 139,
+        "included_count": 137,
+        "manifest_sha256": "900ca29629bacf0726d7588d70e6c370a1e3811dfa32e9c7dfe0b04a6a6c4912"
+      },
+      {
+        "approximate": true,
+        "backends": {
+          "chgnet": {
+            "failed": 9,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "d92375e42819463942904680b10d91d0777315d20cd4f43da66bde0b554c1e27",
+            "successful": 128
+          },
+          "mattersim": {
+            "failed": 10,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "6bb11860ea65016ba5de7a1d2df7d5e5ec1da14026c19d8869751d1d01c6ef0f",
+            "successful": 127
+          }
+        },
+        "chemical_system": "B-C-V",
+        "full_count": 139,
+        "included_count": 137,
+        "manifest_sha256": "370458b2ea5acf2c9d489bae88e04470576cca9a4eef25864f7bff6ec4bb1286"
+      },
+      {
+        "approximate": true,
+        "backends": {
+          "chgnet": {
+            "failed": 11,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "ba9e4fcbb4eb226eb1ae6408d8348d8289fec5133aa753e4d354af7bc2319cc8",
+            "successful": 113
+          },
+          "mattersim": {
+            "failed": 10,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "ebdcc02179f7a5ce2894702e0734e771c17ffc5b9d72f49da5d376878ed6d03e",
+            "successful": 114
+          }
+        },
+        "chemical_system": "B-N-Ti",
+        "full_count": 124,
+        "included_count": 124,
+        "manifest_sha256": "40b5500e59a2c947146de719de7bf2c430754807a313d3a5b9ee2ec5ee612652"
+      },
+      {
+        "approximate": true,
+        "backends": {
+          "chgnet": {
+            "failed": 11,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "0a742ccc823d71a9f7051429174d5d96ac9e2d8a9638bf3724c29419c00fc41b",
+            "successful": 92
+          },
+          "mattersim": {
+            "failed": 10,
+            "missing_elemental_terminals": [],
+            "reference_report_sha256": "69444f6e024473a825912c07661b6b5e039af8ec2c363843a0d43edd6052a25b",
+            "successful": 93
+          }
+        },
+        "chemical_system": "B-N-V",
+        "full_count": 103,
+        "included_count": 103,
+        "manifest_sha256": "824a200e6a980e1cb082158cbcafdb9fc1a34b9f485ed430a2754600bc04495d"
+      }
+    ],
+    "post_outcome_expansion_or_removal_allowed": false,
+    "restricted_chemical_space_benchmark": true,
+    "sha256": "4c808c411c6dff958a755fc61387b262b804674b49e47a260d6b9a9b714b3bef",
+    "source": "results/phase22_30_20261127/action_pool.json",
+    "systems": [
+      "B-C-Ti",
+      "B-C-V",
+      "B-N-Ti",
+      "B-N-V"
+    ]
+  },
+  "analysis_plan": {
+    "cohort": [
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "confidence_interval": "exploratory 95% paired-mean Student t interval; exact-enumerated paired bootstrap percentile sensitivity; no calibrated-coverage claim at n=5",
+    "effect_sizes": "raw paired mean difference and dz=mean(diff)/sample_sd(diff); null if insufficient/zero-variance data",
+    "failure_reporting": "complete-case contrast explicitly labelled; retain all planned attrition and partial bounds; no all-planned point estimate from missing runs",
+    "implementation": "scripts/phase41_statistics.py",
+    "inference_limitation": "tiny sample and restricted chemical space; no diagnostic superiority established by development pair",
+    "interval_undefined_handling": "null at n<2 or zero observed variance; do not invent precision",
+    "minimum_two_sided_p_at_n5": 0.0625,
+    "n": 5,
+    "no_seed101_tuning": true,
+    "other_methods_and_secondary_metrics": "descriptive, per-seed values, mean and sample SD when defined; no confirmatory multiple unregistered contrasts",
+    "primary_contrast": "Diagnostic minus Scalar, paired seeds, MatterSim Operational S.U.N.P.@16",
+    "promise_of_significance": false,
+    "reporting": [
+      "per-seed raw endpoints and curves",
+      "mean/sample SD",
+      "paired differences",
+      "raw/standardized effect sizes",
+      "uncertainty intervals with assumptions",
+      "all planned missing/incomplete pairs",
+      "Direct separate"
+    ],
+    "test": "two-sided exact sign-flip test of paired mean; enumerate 2^n complete-pair sign assignments, ties retained"
+  },
+  "api": {
+    "actual_invoice_cost": "null unless billing evidence available",
+    "application_retry": "Grounded: at most 2 attempts, only completed responses failing validation may be retried. One-Shot: 1 attempt. All transport/HTTP exceptions stop; indeterminate dispatch never retried.",
+    "clean_primary_fallback_allowed": false,
+    "connect_timeout_seconds": 10,
+    "failure": "preserve partial pair incomplete; no selective seed restart; ambiguous requests never automatically repeated",
+    "http2": false,
+    "max_attempts_per_required_decision": 2,
+    "max_output_tokens": 2600,
+    "max_serialized_request_bytes": 200000,
+    "model": "gpt-4.1-mini-2025-04-14",
+    "proxy_env": "OPENAI_PROXY_URL",
+    "reliability_gate": "Existing Phase3.3R 20/20 accepted; do not repeat during freeze.",
+    "request_timeout_seconds": 120,
+    "sdk_retries": 0,
+    "temperature": 0
+  },
+  "budget": {
+    "evaluation_per_round": 4,
+    "evaluation_slots": 16,
+    "generation_per_round": 16,
+    "generation_slots": 64,
+    "rounds": 4
+  },
+  "cohort_amendment": {
+    "additional_predeclared_seed": 106,
+    "approval_scope": "preparation only; no new execution approval",
+    "excluded_aborted_seed": 101,
+    "not_selective_method_exclusion": "all seed101 methods excluded from the new cohort; all historical accounting retained",
+    "seed106_executed": false,
+    "unchanged_seed_values": [
+      102,
+      103,
+      104,
+      105
+    ]
+  },
+  "dense_reward": {
+    "bulk_modulus_scale_gpa": 200.0,
+    "bulk_modulus_weight": 0.3,
+    "novelty_weight": 0.15,
+    "stability_scale_ev_atom": 0.1,
+    "stability_weight": 0.4,
+    "uniqueness_weight": 0.15,
+    "version": "dense-proximity-1"
+  },
+  "direct": {
+    "checkpoint": "ml_bulk_modulus",
+    "chemistry_conditioned": false,
+    "fairness_limitation": "different checkpoint/conditioning; post-filter chemistry-space attrition part of measured baseline, not isolated policy quality",
+    "filter": "exact four-system membership and shared elemental/structural filters; rejected generation charged; no replacements",
+    "target_gpa": 250
+  },
+  "elemental_policy": {
+    "allowed_count": 45,
+    "forbidden_count": 73,
+    "path": "benchmark/phase4-v1/elements.json",
+    "sha256": "dc9b738adcee0df2d1ff9a5c405232a933c6b07e5c5ffccd0245f15eb5259211"
+  },
+  "endpoints": {
+    "conservative": "false dominates unknown; missing coverage prevents a positive stability label; distance lower bound >=.1 can reject; total null if potential hits unresolved; report confirmed and bounds",
+    "operational": "element pass AND signed local hull distance <0.1 eV/atom AND valid K>200 GPa AND reference-novel cluster first qualifying discovery; approximate fixed reference subset only"
+  },
+  "failure_policy": {
+    "bug_amendment": "document bug and affected experiments, create new protocol version; never mutate this freeze",
+    "fallback_allowed": false,
+    "indeterminate_dispatch_retry_allowed": false,
+    "overall_accounting": "all 30 planned, completed, incomplete, not started and pending evaluation",
+    "paired_analysis": "explicitly enumerate missing/incomplete pairs; no zero imputation",
+    "replace_seed_allowed": false,
+    "required_decision_failure": "preserve partial results, mark run and affected pair incomplete, record cause and unknown costs",
+    "selective_restart_allowed": false,
+    "unhandled_physical_or_implementation_failure": "preserve and mark incomplete; no silent rerun",
+    "unknown_cost": null
+  },
+  "freeze_date": "2026-11-29",
+  "historical_seed101": {
+    "primary_endpoint": null,
+    "status": "ABORTED",
+    "status_overlay": "results/formal_phase4_v1/seed101/ABORTED-status-phase41.json",
+    "status_overlay_sha256": "857f99ce0e61cb1eb0c291e5ddbcae7fa5ff4c3f7b442e436d45156a9c54ba75"
+  },
+  "manifests": {
+    "dependencies": "benchmark/phase4-v1.1/dependencies.json",
+    "models": "benchmark/phase4-v1.1/models.json",
+    "prompts": "benchmark/phase4-v1.1/prompts.json",
+    "references": "benchmark/phase4-v1.1/references.json",
+    "source": "benchmark/phase4-v1.1/source-manifest.json"
+  },
+  "matching_and_independence": {
+    "cache": "paired identical physical operations via existing checksummed journal; new formal-only energy cache uses exact structure/model/relaxation identity; no policy/registry reuse; every method charged full logical budget",
+    "external_determinism_guaranteed": false,
+    "generation_seed": "1000*formal_seed + (round-1), identical across compatible action-round computations",
+    "gpt_sampling_seed_sent": null,
+    "histories_rewards_registries": "independent per policy; CHGNet and MatterSim registries separate",
+    "pair_initial": "one decision shared before any feedback; subsequent own-policy history only",
+    "policy_seed": "formal_seed"
+  },
+  "methods": "benchmark/phase4-v1.1/methods.json",
+  "metrics": {
+    "cross_oracle_key": [
+      "evaluation_slot",
+      "original_cif_sha256"
+    ],
+    "incomplete_at16_and_AUC": null,
+    "nAUC": "sum cumulative first-qualifying operational discoveries at slots 1..16 / 136",
+    "primary": "MatterSim Operational S.U.N.P.@16",
+    "secondary": [
+      "CHGNet Operational S.U.N.P.@16",
+      "operational normalized discovery AUC",
+      "fixed-slot cumulative discovery curves",
+      "Conservative confirmed hits",
+      "Conservative unresolved potential hits",
+      "Conservative discovery count bounds",
+      "candidate-level cross-oracle hit intersection and transfer",
+      "component-wise pass rates with missing denominators",
+      "cross-round structural duplicate rate",
+      "chemical-system allocation",
+      "dense reward trajectories",
+      "unsupported factual claim rate",
+      "generation/screening/relaxation/EOS/API/reference costs"
+    ],
+    "undefined": null,
+    "unsupported_claim_audit": "Claim-level manual blinded two-assessor evidence audit; unsupported observed factual assertions / all observed factual assertions. Exclude explicitly marked unverified hypotheses; disagreements adjudicated. Report null pending audit or zero denominator. Deterministic grounding checks are separate, not semantic truth.",
+    "unused_slot_in_complete_run": "carry cumulative count; no candidate or invented physical label"
+  },
+  "parent_protocol": "phase4-v1",
+  "paths": {
+    "chgnet": "../.venvs/mattergen/lib/python3.10/site-packages/chgnet/pretrained/0.3.0/chgnet_0.3.0_e29f68s314m37.pth.tar",
+    "direct": "results/phase33_assets/checkpoints/ml_bulk_modulus",
+    "energy_cache": "results/formal_phase4_v11/energy_cache",
+    "mattergen": "/home/user/.cache/huggingface/hub/models--microsoft--mattergen/snapshots/5244495dd9a979ff71abc7548a0b14b9deb0069a/checkpoints/chemical_system_energy_above_hull",
+    "mattersim": "results/mattersim_assets/mattersim-v1.0.0-1M.pth",
+    "novelty_reference": "results/mattersim_assets/reference_TRI2024correction.gz"
+  },
+  "physical": {
+    "bulk_modulus_threshold_gpa": 200.0,
+    "candidate_relaxation": "independent original generated CIF for each model; same V3.1 raw-total-energy equilibrium protocol as references",
+    "checkpoint_name": "chemical_system_energy_above_hull",
+    "count_omitted_references_as_missing": true,
+    "element_config": "benchmark/phase4-v1/elements.json",
+    "eos": {
+      "equilibrium_volume_tolerance_ratio": 0.04,
+      "fit_rmse_max_ev_atom": 0.01,
+      "fmax_ev_ang": 0.03,
+      "max_ionic_steps": 300,
+      "n_points": 7,
+      "volume_max_ratio": 1.06,
+      "volume_min_ratio": 0.94
+    },
+    "experiment_id": "phase4-v1",
+    "failed_candidate_attempt_consumes_budget": true,
+    "generation_budget": 16,
+    "generation_chemical_system_adherence": "exact equality of elemental sets, not merely subset",
+    "generation_target_hull_ev_atom": 0.05,
+    "guidance_factor": 2.0,
+    "high_cost_candidate_budget": 4,
+    "matcher": {
+      "allow_subset": false,
+      "angle_tol": 5,
+      "attempt_supercell": false,
+      "ltol": 0.2,
+      "primitive_cell": true,
+      "scale": true,
+      "stol": 0.3
+    },
+    "novelty_scope": "full unchanged Alex-MP corpus, same reduced formula and exact chemical system, not DFT-pruned",
+    "reference_allowed_step_limits": [
+      300,
+      900
+    ],
+    "reference_exclusion_note": "same reference-only DFT distance / size / ID ordering as Phase 2.1; staged union of two newly admitted systems",
+    "reference_max_atoms": 64,
+    "reference_max_count": 150,
+    "reference_primary_set": "phase22-bounded-extension-1",
+    "reference_sensitivity_dft_cutoffs_ev_atom": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+    "screening": "ascending signed CHGNet original-structure SPE distance above relaxed same-model reference hull; candidate_id breaks ties; no MatterSim inputs",
+    "stability_threshold_ev_atom": 0.1,
+    "status": "scientifically_frozen",
+    "structural_validity": "ordered nonempty crystal; finite lattice/coordinates; positive volume; pymatgen is_valid(tol=0.5 Angstrom)",
+    "uniqueness_scope": "persistent independent policy/backend registry; first qualifying discovery"
+  },
+  "planner_config": {
+    "cached_input_price_per_million": 0.1,
+    "input_price_per_million": 0.4,
+    "max_attempts": 2,
+    "max_output_tokens": 2600,
+    "model": "gpt-4.1-mini-2025-04-14",
+    "output_price_per_million": 1.6,
+    "proxy_url": "http://127.0.0.1:17897",
+    "reasoning_effort": null,
+    "temperature": 0.0
+  },
+  "reference_policy": {
+    "fixed_cache_keys_in_action_pool": true,
+    "large_cell_handling": "retain historical per-system bounded manifests; no retroactive harmonization; their differences remain a limitation",
+    "missing_failed_or_omitted_phases": "operational hull excludes them and reports counts; conservative positive stability stays unresolved",
+    "missing_terminals": "action disabled; no zero substitution",
+    "post_candidate_reference_changes_allowed": false,
+    "protocol_source": "docs/phase22-v3-evaluation-protocol.md",
+    "retry": "reference <=64 atoms: one separately keyed 900-step retry after 300; larger references no retry; no new reference calculations in formal runs",
+    "sensitivity": "fixed DFT-priority nested sets 0/.1/.2/all successful and common successful reference IDs; independent model energies"
+  },
+  "required_runtime_versions": {
+    "ase": "3.25.0",
+    "chgnet": "0.4.2",
+    "httpx": "0.28.1",
+    "huggingface-hub": "2.4.0",
+    "mattersim": "1.1.2",
+    "openai": "3.55.1",
+    "pymatgen": "2024.10.29",
+    "torch": "2.7.1+cu128"
+  },
+  "reward_missing": "zero missing component without renormalization; failed/invalid/element-rejected structures zero; incomplete-hull proximity optimistic upper bound; separate from endpoint",
+  "seeds": [
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "status": "prepared_awaiting_explicit_approval",
+  "uniqueness": {
+    "matcher": {
+      "allow_subset": false,
+      "angle_tol": 5,
+      "attempt_supercell": false,
+      "ltol": 0.2,
+      "primitive_cell": true,
+      "scale": true,
+      "stol": 0.3
+    },
+    "scope": "persistent within policy run, independently for each model; reduced composition index; first qualifying cluster credited once"
+  },
+  "validator": {
+    "manifest": "benchmark/phase4-v1.1/validator.json",
+    "manifest_sha256": "bd48a51ed78b2065dfe491ba1ac08d903ead697b1c673ccae5e99f068b8d8472"
+  },
+  "version": "phase4-v1.1"
+}

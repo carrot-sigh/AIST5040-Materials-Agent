@@ -1,0 +1,1320 @@
+{
+  "API_calls": 0,
+  "changed_validation_outcomes": 4,
+  "diagnostic_only": true,
+  "physical_calculations": 0,
+  "records": [
+    {
+      "attempt": 1,
+      "decision_key": "initial_shared",
+      "historical_scientific_status_changed": false,
+      "line": 1,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0212338dc33c4119006b09b1399bf087d0a1a13f60067894f3",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006_20261128/api_requests.jsonl",
+        "sha256": "f327ddd013df17aa88ffc5b769cfbd10f69051ad6630a97fecb6faae9f2c79d5"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_2",
+      "historical_scientific_status_changed": false,
+      "line": 2,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "identified_risks.1",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0897d976588c9643006b09b1be881087d0b0a0aae580353a6c",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006_20261128/api_requests.jsonl",
+        "sha256": "f327ddd013df17aa88ffc5b769cfbd10f69051ad6630a97fecb6faae9f2c79d5"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_4",
+      "historical_scientific_status_changed": false,
+      "line": 4,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "though none are confirmed stable discoveries",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "confirmed stable"
+          },
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "may not translate to confirmed stable materials",
+            "field": "identified_risks.3",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "confirmed stable"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0b463c5fca669fdc006b0a7157991087d1a8969b43503aa215",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006_20261128/api_requests.jsonl",
+        "sha256": "f327ddd013df17aa88ffc5b769cfbd10f69051ad6630a97fecb6faae9f2c79d5"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "initial_shared",
+      "historical_scientific_status_changed": false,
+      "line": 1,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0212338dc33c4119006b09b1399bf087d0a1a13f60067894f3",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006_20261128/recovery_31r/pre_recovery_snapshot/api_requests.jsonl",
+        "sha256": "c0c4aeadff560c0b98c45ab5911b392e23ce9ca36991d5b7473e3bfe5ad9b03d"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_2",
+      "historical_scientific_status_changed": false,
+      "line": 2,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "identified_risks.1",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0897d976588c9643006b09b1be881087d0b0a0aae580353a6c",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006_20261128/recovery_31r/pre_recovery_snapshot/api_requests.jsonl",
+        "sha256": "c0c4aeadff560c0b98c45ab5911b392e23ce9ca36991d5b7473e3bfe5ad9b03d"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "initial_shared",
+      "historical_scientific_status_changed": false,
+      "line": 1,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_07a650785a863a4a006b0be5529e8487d0b3514e1da1c9afa4",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_2",
+      "historical_scientific_status_changed": false,
+      "line": 2,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "so materials may not be thermodynamically stable",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "not experimentally confirmed",
+            "field": "identified_risks.2",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "experimentally confirmed"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0dc182741ed9ab25006b0be5cc941487d08b71c8b4294ac92e",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_3",
+      "historical_scientific_status_changed": false,
+      "line": 3,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "The lack of near-hull stability passes introduces risk that candidates may not be thermodynamically stable",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "unverified_prediction",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "so thermodynamic stability is uncertain",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0812d174e9e0259b006b0be645f8e487d0b287d8489ec0a76e",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_4",
+      "historical_scientific_status_changed": false,
+      "line": 4,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty about thermodynamic stability of candidates",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_048883dae5508934006b0be6b2af2087d0b8a8f510244b9e6e",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "diagnostic_2",
+      "historical_scientific_status_changed": false,
+      "line": 5,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "the candidate's thermodynamic stability is unresolved due to incomplete reference data",
+            "field": "decision_rationale",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "The unresolved near-hull status suggests that further reference calculations could confirm thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "unverified_prediction",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0a13c2f36dc30ddd006b0be71eaaf087d089008df3e806c269",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "diagnostic_3",
+      "historical_scientific_status_changed": false,
+      "line": 6,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [
+          "scientific_claim_requires_review"
+        ],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "missing or unconverged reference calculations may reveal it is not stable",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "is not stable"
+          },
+          {
+            "clause": "All candidates have positive hull distances above the threshold for confirmed stability",
+            "field": "identified_risks.1",
+            "issue": "scientific_claim_requires_review",
+            "polarity": "ambiguous_criterion",
+            "target": "confirmed stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0990841ef8ddc1d3006b0be725d73887d0a77320a5c87e18da",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [
+        "scientific_claim_requires_review"
+      ],
+      "v11_validator_accepted": false,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "diagnostic_4",
+      "historical_scientific_status_changed": false,
+      "line": 7,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [
+          "scientific_claim_requires_review"
+        ],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "none are confirmed stable due to missing or incomplete reference calculations",
+            "field": "decision_rationale",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "confirmed stable"
+          },
+          {
+            "clause": "above the threshold for confirmed stability",
+            "field": "unverified_hypotheses.1",
+            "issue": "scientific_claim_requires_review",
+            "polarity": "ambiguous_criterion",
+            "target": "confirmed stability"
+          },
+          {
+            "clause": "lack of confirmed stability introduces risk",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "confirmed stability"
+          },
+          {
+            "clause": "may not translate to practical material performance without confirmed stability",
+            "field": "identified_risks.1",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "confirmed stability"
+          },
+          {
+            "clause": "exceed thresholds for confirmed stability",
+            "field": "identified_risks.3",
+            "issue": "scientific_claim_requires_review",
+            "polarity": "ambiguous_criterion",
+            "target": "confirmed stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_00c168361c1e1c74006b0be733b0fc87d0a6f18207128b0d1a",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/exp006b_seed45/api_requests.jsonl",
+        "sha256": "40ce4a53bb40ca2aa8860f75de850308ffff466c8ee8877834d4200bce18773e"
+      },
+      "v11_recomputed_issues": [
+        "scientific_claim_requires_review"
+      ],
+      "v11_validator_accepted": false,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "initial_shared",
+      "historical_scientific_status_changed": false,
+      "line": 1,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0ad09a319864dd7c006b0c220d51c887d08a6fe51bfc8d249f",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/formal_phase4_v1/seed101/paired/api_requests.jsonl",
+        "sha256": "314c635d2f207250c9614931bd7fc1e8cb8db2ca31674f2eab589a8cf1db9933"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "scalar_2",
+      "historical_scientific_status_changed": false,
+      "line": 2,
+      "original_recorded_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ],
+      "original_recorded_outcome": "rejected_or_api_error",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "Despite no confirmed thermodynamic stability (near_hull_local pass rate 0.0)",
+            "field": "unverified_hypotheses.1",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "confirmed thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_025b4974056a53d3006b0c228a9f8887d0ade49d7c10e9ac95",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/formal_phase4_v1/seed101/paired/api_requests.jsonl",
+        "sha256": "314c635d2f207250c9614931bd7fc1e8cb8db2ca31674f2eab589a8cf1db9933"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 2,
+      "decision_key": "scalar_2",
+      "historical_scientific_status_changed": false,
+      "line": 3,
+      "original_recorded_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ],
+      "original_recorded_outcome": "rejected_or_api_error",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "Despite no confirmed thermodynamic stability (near-hull local pass rate 0%)",
+            "field": "unverified_hypotheses.1",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "confirmed thermodynamic stability"
+          },
+          {
+            "clause": "indicating uncertainty in thermodynamic stability of candidates",
+            "field": "unverified_hypotheses.4",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0efd091d556bb425006b0c2292f29087d0a6214b79752e4b03",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/formal_phase4_v1/seed101/paired/api_requests.jsonl",
+        "sha256": "314c635d2f207250c9614931bd7fc1e8cb8db2ca31674f2eab589a8cf1db9933"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [
+        "unsupported_or_forbidden_oracle_assertion"
+      ],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_01_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 1,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating candidates may not be thermodynamically stable despite high bulk modulus",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_05ad68c230a81db3006b0be3467db087d084ee20ded2e8d777",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_02_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 2,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "The negative signed hull distance (-0.00597 eV/atom) for one candidate suggests it might be thermodynamically stable or very close to stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "unverified_prediction",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "not experimentally confirmed",
+            "field": "identified_risks.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "experimentally confirmed"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_02c22c0fac120263006b0be34f184087d0860819949fa9a138",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_03_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 3,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating candidates may not be thermodynamically stable despite high bulk modulus",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0b024152106c661d006b0be35d1e8487d091ac83daf0c07355",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_04_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 4,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "Some candidates in B-C-V have negative signed hull distances suggesting possible thermodynamic stability or near-stability",
+            "field": "unverified_hypotheses.1",
+            "issue": null,
+            "polarity": "unverified_prediction",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "risking that candidates may not be thermodynamically stable",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_03466bf3abce0aba006b0be365cd4887d08c834573b3f85ec4",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_05_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 5,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability despite promising bulk modulus",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "so candidates may not be thermodynamically stable despite high bulk modulus",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "may not translate to confirmed stable materials",
+            "field": "identified_risks.3",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "confirmed stable"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_011ed7d64eb0c54c006b0be36f128887d09c89c08afcda874d",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_06_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 6,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "Unresolved stability due to missing or incomplete reference calculations introduces uncertainty in confirming thermodynamic stability of candidates",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_07d64688530a0fb4006b0be3782bdc87d0a6f709fe7ceb0335",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_07_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 7,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "so thermodynamic stability is not fully confirmed",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "so candidates may not be thermodynamically stable",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "not experimentally confirmed",
+            "field": "identified_risks.4",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "experimentally confirmed"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0ae664baac3fdfa8006b0be388241487d082ee6ef8606aa86d",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_08_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 8,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "missing or incomplete stability references imply uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0bfde13b578f7462006b0be3933e4c87d0b7d6ae2fefed8459",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_09_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 9,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty about thermodynamic stability of candidates in B-C-V",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0b888930723bd107006b0be3a0a60487d091b27afe9c1973ae",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_10_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 10,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0ae25c388371538d006b0be3ab28ac87d0a9c3418d9d63a6b2",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_11_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 11,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "introducing uncertainty about thermodynamic stability of candidates",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0176deb3e741fa9b006b0be3bb59c887d087cca8391200c708",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_12_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 12,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "missing references pose uncertainty in confirming thermodynamic stability",
+            "field": "unverified_hypotheses.4",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "High bulk modulus alone does not guarantee thermodynamic stability or synthesizability",
+            "field": "identified_risks.1",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0df5f2556a6745b9006b0be3c5137c87d09fa3ade1d2f4db04",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_13_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 13,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "so thermodynamic stability is not fully confirmed",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "so candidates may not be thermodynamically stable despite promising bulk modulus",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "not experimentally confirmed",
+            "field": "identified_risks.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "experimentally confirmed"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0751000b8113af82006b0be3cd67d487d0b41cfa4673f0271b",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_14_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 14,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "suggesting possible thermodynamic stability or near-stability",
+            "field": "unverified_hypotheses.1",
+            "issue": null,
+            "polarity": "unverified_prediction",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0d3b59857b43ba57006b0be3d605a887d08edd28026a6825b8",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_15_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 15,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "so thermodynamic stability is not fully confirmed",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "so some candidates may not be thermodynamically stable",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_096b1b770cd4f249006b0be3e196d087d0a4505752b7ba7559",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_16_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 16,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "do not guarantee thermodynamic stability or synthesizability of materials",
+            "field": "identified_risks.1",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_05655096e9d6b204006b0be3ea4f4887d094ddd7bbfb6d9630",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_17_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 17,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability",
+            "field": "unverified_hypotheses.2",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating uncertainty in thermodynamic stability of candidates",
+            "field": "identified_risks.0",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_008a93decb76d9f5006b0be3f66b5c87d086101439e1424fa2",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_18_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 18,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "so actual thermodynamic stability is uncertain",
+            "field": "unverified_hypotheses.4",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_051e8d2c8a7d4433006b0be400bbfc87d0b6152836e4fc499e",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_19_scalar",
+      "historical_scientific_status_changed": false,
+      "line": 19,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "indicating uncertainty in thermodynamic stability that requires further verification",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "indicating candidates may not be thermodynamically stable",
+            "field": "identified_risks.1",
+            "issue": null,
+            "polarity": "explicitly_unverified_negative_risk",
+            "target": "thermodynamically stable"
+          },
+          {
+            "clause": "not experimentally confirmed",
+            "field": "identified_risks.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "experimentally confirmed"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0686a50d076abe71006b0be40eb56c87d088cfd7a6489e4664",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    },
+    {
+      "attempt": 1,
+      "decision_key": "reliability_20_diagnostic",
+      "historical_scientific_status_changed": false,
+      "line": 20,
+      "original_recorded_issues": [],
+      "original_recorded_outcome": "accepted",
+      "polarity_trace": {
+        "issues": [],
+        "scope": "bounded high-risk prose guard; not whole-response semantic certification",
+        "traces": [
+          {
+            "clause": "missing reference calculations introduce uncertainty in confirming thermodynamic stability of candidates in B-C-V",
+            "field": "unverified_hypotheses.3",
+            "issue": null,
+            "polarity": "explicitly_unresolved",
+            "target": "thermodynamic stability"
+          },
+          {
+            "clause": "not experimentally confirmed",
+            "field": "identified_risks.3",
+            "issue": null,
+            "polarity": "absence_of_confirmation",
+            "target": "experimentally confirmed"
+          }
+        ],
+        "version": "scientific-polarity-1.1"
+      },
+      "response_id": "resp_0c94428287326e0e006b0be418f50087d08e2a65e364c38bc9",
+      "semantic_whole_response_certified": false,
+      "source": {
+        "path": "results/phase33r_20261129/api_reliability/api_requests.jsonl",
+        "sha256": "1594a7598e81b3492cce1bb17807e44a677dddeeb2ad89795ae206dbf68b63d6"
+      },
+      "v11_recomputed_issues": [],
+      "v11_validator_accepted": true,
+      "v1_recomputed_issues": [],
+      "v1_record_reproduced": true
+    }
+  ],
+  "replayed": 35,
+  "scope": "all locally preserved grounded-v3.1 raw-output records with a compatible request payload; One-Shot sequence schema is not a grounded-prose response",
+  "seed101_stays_ABORTED": true,
+  "skipped_with_diagnostics": [],
+  "v11_accepted": 33,
+  "v1_accepted": 33
+}

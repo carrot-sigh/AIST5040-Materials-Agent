@@ -287,7 +287,7 @@ def test_fixed_pool_can_extract_features_from_cif_without_physics(tmp_path):
     assert extraction_seconds >= 0
 
 
-@pytest.mark.parametrize('budget', [-1, 9, True, 1.5])
+@pytest.mark.parametrize('budget', [-1, 33, True, 1.5])
 def test_phase_one_budget_bounds(tmp_path, budget):
     output = tmp_path / 'run'
     with pytest.raises(ValueError, match='relaxation budget'):

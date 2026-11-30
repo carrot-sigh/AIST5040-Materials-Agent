@@ -17,3 +17,6 @@ where = ["src"]
 [project.scripts]
 materials-fixed-screening = "materials_agent.baselines.fixed_screening:main"
 materials-openai-agent = "materials_agent.agent.openai_experiment:main"
+
+materials-baseline = "materials_agent.baselines.experiment:main"
+materials-benchmark = "materials_agent.evaluation.evaluator:main"

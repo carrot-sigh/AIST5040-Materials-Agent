@@ -1,0 +1,161 @@
+{
+  "accept_only": "PASS",
+  "canonical_claim_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "claims": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "evidence_id": {
+              "type": "string"
+            },
+            "kind": {
+              "enum": [
+                "observed_fact",
+                "model_prediction"
+              ],
+              "type": "string"
+            },
+            "scope": {
+              "additionalProperties": false,
+              "properties": {
+                "candidate_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "chemical_system": {
+                  "type": "string"
+                },
+                "round": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "round",
+                "chemical_system",
+                "candidate_id"
+              ],
+              "type": "object"
+            },
+            "value": {
+              "type": [
+                "number",
+                "string",
+                "boolean",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "evidence_id",
+            "value",
+            "scope"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "limitations": {
+        "items": {
+          "enum": [
+            "no_experimental_confirmation",
+            "no_confirmed_thermodynamic_stability",
+            "approximate_reference_hull",
+            "model_predictions_not_measurements",
+            "limited_sample",
+            "no_prior_search_observations"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "selected_chemical_system": {
+        "type": "string"
+      },
+      "unverified_hypotheses": {
+        "items": {
+          "enum": [
+            "selected_system_may_contain_high_k_candidates",
+            "selected_system_may_contain_novel_candidates",
+            "selected_system_may_contain_near_hull_candidates"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "selected_chemical_system",
+      "claims",
+      "unverified_hypotheses",
+      "limitations"
+    ],
+    "type": "object"
+  },
+  "diagnostics": [
+    "error_code",
+    "offending_span",
+    "claimed_scope",
+    "required_evidence",
+    "suggested_fix_direction"
+  ],
+  "legacy_prose": "Read-only audit; never automatically admitted.",
+  "max_attempts": 5,
+  "outcomes": [
+    "PASS",
+    "REVIEW",
+    "REJECT"
+  ],
+  "runtime_evidence_id": "Opaque strict enum; maps to source field, round, system and optional candidate.",
+  "semantic_correction_only": true,
+  "wire_decision_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "evidence_ids": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "limitations": {
+        "items": {
+          "enum": [
+            "no_experimental_confirmation",
+            "no_confirmed_thermodynamic_stability",
+            "approximate_reference_hull",
+            "model_predictions_not_measurements",
+            "limited_sample",
+            "no_prior_search_observations"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "selected_chemical_system": {
+        "type": "string"
+      },
+      "unverified_hypotheses": {
+        "items": {
+          "enum": [
+            "selected_system_may_contain_high_k_candidates",
+            "selected_system_may_contain_novel_candidates",
+            "selected_system_may_contain_near_hull_candidates"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "selected_chemical_system",
+      "evidence_ids",
+      "unverified_hypotheses",
+      "limitations"
+    ],
+    "type": "object"
+  }
+}

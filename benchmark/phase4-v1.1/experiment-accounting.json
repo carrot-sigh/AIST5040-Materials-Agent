@@ -1,0 +1,208 @@
+{
+  "all_seed101_methods_excluded_from_new_cohort": true,
+  "new_cohort": [
+    102,
+    103,
+    104,
+    105,
+    106
+  ],
+  "new_planned": 30,
+  "new_protocol": "phase4-v1.1",
+  "new_status": "all planned, not executed, awaiting explicit approval",
+  "parent_planned": 30,
+  "parent_protocol": "phase4-v1",
+  "parent_remaining_superseded_unexecuted": [
+    {
+      "method": "diagnostic",
+      "new_protocol": "phase4-v1.1",
+      "seed": 102,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "direct",
+      "new_protocol": "phase4-v1.1",
+      "seed": 102,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "linucb",
+      "new_protocol": "phase4-v1.1",
+      "seed": 102,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "oneshot",
+      "new_protocol": "phase4-v1.1",
+      "seed": 102,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "random",
+      "new_protocol": "phase4-v1.1",
+      "seed": 102,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "scalar",
+      "new_protocol": "phase4-v1.1",
+      "seed": 102,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "diagnostic",
+      "new_protocol": "phase4-v1.1",
+      "seed": 103,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "direct",
+      "new_protocol": "phase4-v1.1",
+      "seed": 103,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "linucb",
+      "new_protocol": "phase4-v1.1",
+      "seed": 103,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "oneshot",
+      "new_protocol": "phase4-v1.1",
+      "seed": 103,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "random",
+      "new_protocol": "phase4-v1.1",
+      "seed": 103,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "scalar",
+      "new_protocol": "phase4-v1.1",
+      "seed": 103,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "diagnostic",
+      "new_protocol": "phase4-v1.1",
+      "seed": 104,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "direct",
+      "new_protocol": "phase4-v1.1",
+      "seed": 104,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "linucb",
+      "new_protocol": "phase4-v1.1",
+      "seed": 104,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "oneshot",
+      "new_protocol": "phase4-v1.1",
+      "seed": 104,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "random",
+      "new_protocol": "phase4-v1.1",
+      "seed": 104,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "scalar",
+      "new_protocol": "phase4-v1.1",
+      "seed": 104,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "diagnostic",
+      "new_protocol": "phase4-v1.1",
+      "seed": 105,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "direct",
+      "new_protocol": "phase4-v1.1",
+      "seed": 105,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "linucb",
+      "new_protocol": "phase4-v1.1",
+      "seed": 105,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "oneshot",
+      "new_protocol": "phase4-v1.1",
+      "seed": 105,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "random",
+      "new_protocol": "phase4-v1.1",
+      "seed": 105,
+      "status": "superseded_unexecuted"
+    },
+    {
+      "method": "scalar",
+      "new_protocol": "phase4-v1.1",
+      "seed": 105,
+      "status": "superseded_unexecuted"
+    }
+  ],
+  "parent_seed101_block_status": "ABORTED",
+  "parent_seed101_methods": [
+    {
+      "method": "diagnostic",
+      "partial_data_preserved": true,
+      "primary_endpoint": null,
+      "seed": 101,
+      "status": "ABORTED"
+    },
+    {
+      "method": "direct",
+      "partial_data_preserved": true,
+      "primary_endpoint": null,
+      "seed": 101,
+      "status": "ABORTED"
+    },
+    {
+      "method": "linucb",
+      "partial_data_preserved": true,
+      "primary_endpoint": null,
+      "seed": 101,
+      "status": "ABORTED"
+    },
+    {
+      "method": "oneshot",
+      "partial_data_preserved": true,
+      "primary_endpoint": null,
+      "seed": 101,
+      "status": "ABORTED"
+    },
+    {
+      "method": "random",
+      "partial_data_preserved": true,
+      "primary_endpoint": null,
+      "seed": 101,
+      "status": "ABORTED"
+    },
+    {
+      "method": "scalar",
+      "partial_data_preserved": true,
+      "primary_endpoint": null,
+      "seed": 101,
+      "status": "ABORTED"
+    }
+  ],
+  "seed106_explicitly_predeclared": true,
+  "silent_seed_replacement": false
+}

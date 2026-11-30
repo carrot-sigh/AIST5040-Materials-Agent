@@ -1,0 +1,9 @@
+{
+  "artifact_index_sha256": "e77e3276e1b427423b67b8dc42c32a23a03d453bea13a52622888b802633dfd3",
+  "benchmark_sha256": "1eae667802fddb10e03b8d88bc6836846cd3e0208ac6a6c2da1309b4882bd326",
+  "execution_authorized": false,
+  "immutability": "Any genuine implementation correction requires a new version and an explicit affected-experiments record.",
+  "scientific_configuration_frozen": true,
+  "source_manifest_sha256": "861f0e6a68f4761a9112a743ae1b8226b7d6c41f8194df5babd2ab8c4067d8ba",
+  "version": "phase4-v1"
+}

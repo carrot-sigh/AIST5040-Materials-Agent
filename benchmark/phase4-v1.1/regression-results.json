@@ -1,0 +1,33 @@
+{
+  "API_calls": 0,
+  "command": "CUDA_VISIBLE_DEVICES='' HF_HUB_OFFLINE=1 PYTHONPATH=src:scripts:tests ../.venvs/mattergen/bin/python -m pytest -q tests -p phase41_isolation",
+  "counts": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 261
+  },
+  "existing_cases": 207,
+  "junit_sha256": "52b94477ae2bd83c6f4e9621a0ce0581883d07a302acf41c255862c3993f2c7c",
+  "log_sha256": "dd7ca9a0ddab58cee66d1d78bc850b7feadeddd6e46fa97ff4b1c2b74fb7fa2d",
+  "manifest_and_boundary_cases": 3,
+  "network_connections": "blocked by fixture",
+  "new_cases": 54,
+  "physical_experiments": 0,
+  "polarity_evidence_cases": 48,
+  "required_coverage": [
+    "positive thermodynamic assertion",
+    "negated confirmation",
+    "absence of confirmed stability",
+    "unverified prediction",
+    "mixed positive/negative clauses",
+    "double negation",
+    "unsupported positive fact without citation",
+    "supported positive model fact with exact cited identity/value",
+    "ambiguous scope blocking review",
+    "both original Scalar round2 responses"
+  ],
+  "statistics_cases": 3,
+  "test_isolation": "one unchanged frozen virgin-results-root test runs in a temporary empty root; no skipped cases",
+  "warnings": 30
+}

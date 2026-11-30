@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "confirmed_false_negative_decisions": 5,
+    "confirmed_false_positive_clauses": 7,
+    "grounded_replayed_rows": 45,
+    "historical_request_log_rows": 95,
+    "legacy_replay_issue_disagreements": 0,
+    "oneshot_replayed": 2,
+    "raw_duplicates_with_request_log": 13,
+    "raw_response_files": 15,
+    "unique_grounded_response_ids": 43
+  },
+  "historical_regression": "tests/test_phase42_historical.py",
+  "manual_limits": [
+    "Clause-level targeted audit, not a corpus-wide error rate.",
+    "Older incompatible entries were inventoried but cannot be adjudicated from missing/superseded inputs.",
+    "Legacy language triage can abstain or miss unseen phrasings; not an admission path.",
+    "Valid references prove scope and record fidelity, not that evidence is representative, causal, sufficient for efficacy or experimentally confirmed."
+  ],
+  "prior_audit": "results/phase42_replay/historical-audit.json",
+  "prior_audit_sha256": "42e85d6c474b6649526bd13742f39186b22eabe515f3750a27bbd9ff30c344f4"
+}

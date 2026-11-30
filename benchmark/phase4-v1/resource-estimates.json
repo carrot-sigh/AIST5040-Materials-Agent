@@ -1,0 +1,61 @@
+{
+  "all30": {
+    "EOS_volume_optimizations_max": 6720,
+    "GPT_decisions": 40,
+    "GPT_dispatches_max": 75,
+    "allocated_GPU_hours_recommended": 10,
+    "candidate_EOS_max": 960,
+    "candidate_model_relaxations_max": 960,
+    "conservative_API_reservation_usd": 6.994944,
+    "disk_headroom_recommended_GB": 50,
+    "evaluation_slots_logical": 480,
+    "generation_slots_logical": 1920
+  },
+  "basis": {
+    "Direct_16_generation_wall_s": 142.253,
+    "EXP006B_32_EOS_wall_s": 41.785,
+    "EXP006B_32_equilibria_wall_s": 21.165,
+    "EXP006B_7_API_wall_s": 67.099,
+    "EXP006B_SPE_wall_s": 2.115,
+    "EXP006B_shared_generation_wall_s": 373.879,
+    "GPU_kernel_seconds": null
+  },
+  "cache_note": "Conservative provisioning ignores shared initial physical work: at most 368 distinct generated candidates per seed before further identical-pair reuse. Logical charges remain 384.",
+  "limitations": "Planning estimates, not runtime/accuracy guarantees; new seeds/systems may reach 300-step caps. No new reference work. GPU allocation hours are not measured kernel hours; API estimate is not invoice.",
+  "per_method_seed": {
+    "EOS_volume_optimizations_max": 224,
+    "candidate_EOS_max": 32,
+    "candidate_model_relaxations_max": 32,
+    "evaluation_slots": 16,
+    "generation_slots": 64
+  },
+  "seed101_block": {
+    "EOS_volume_optimizations_provisioned_max": 1344,
+    "GPU": "one RTX5090 ~32GiB; second available but no new parallelism required",
+    "actual_invoice_usd": null,
+    "candidate_EOS_provisioned_max": 192,
+    "candidate_model_relaxations_provisioned_max": 192,
+    "conservative_16_dispatch_API_reservation_usd": 1.3989888,
+    "disk_headroom_recommended_GB": 10,
+    "evaluation_slots_logical": 96,
+    "expected_required_GPT_decisions": 8,
+    "generation_slots_logical": 384,
+    "host_RAM_headroom_recommended_GB": 16,
+    "independent_mattersim_EOS_max": 96,
+    "independent_mattersim_relaxations_max": 96,
+    "independent_mattersim_volume_optimizations_max": 672,
+    "main_controlled_evaluation_slots": 80,
+    "main_controlled_generation_slots": 320,
+    "maximum_actual_GPT_dispatches": 15,
+    "methods": 6,
+    "pilot_extrapolated_API_estimate_usd": [
+      0.03,
+      0.1
+    ],
+    "recommended_allocated_GPU_hours": 2,
+    "serial_wall_planning_hours": [
+      0.75,
+      2.0
+    ]
+  }
+}

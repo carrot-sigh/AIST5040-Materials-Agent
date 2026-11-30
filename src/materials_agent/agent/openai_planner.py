@@ -94,6 +94,10 @@ class PlannerConfig:
 class OpenAIPlanner:
     """A one-response-at-a-time policy implementing ``Planner.select_action``."""
 
+    PROMPT = SYSTEM_PROMPT
+    RESPONSE_SCHEMA = ACTION_SCHEMA
+    REQUIRED_RESPONSE_FIELDS = frozenset(ACTION_SCHEMA["required"])
+
     def __init__(
         self,
         config: PlannerConfig | None = None,
@@ -103,6 +107,7 @@ class OpenAIPlanner:
     ):
         self.config = config or PlannerConfig.from_env()
         self.last_rationale = ""
+        self.last_decision_details: dict[str, Any] = {}
         self.round_number = 0
         self.request_log_path = request_log_path
         self.request_records: list[dict[str, Any]] = []
@@ -132,11 +137,11 @@ class OpenAIPlanner:
         self.close()
 
     def _parameters(self, available_ids: list[str]) -> dict[str, Any]:
-        schema = deepcopy(ACTION_SCHEMA)
+        schema = deepcopy(self.RESPONSE_SCHEMA)
         schema["properties"]["candidate_id"]["enum"] = [*available_ids, None]
         params: dict[str, Any] = {
             "model": self.config.model,
-            "instructions": SYSTEM_PROMPT,
+            "instructions": self.PROMPT,
             "text": {"format": {
                 "type": "json_schema",
                 "name": "materials_candidate_action",
@@ -150,6 +155,10 @@ class OpenAIPlanner:
         if self.config.reasoning_effort is not None:
             params["reasoning"] = {"effort": self.config.reasoning_effort}
         return params
+
+    def _serialize_state(self, state: State) -> str:
+        """Extension hook for versioned planners; V1 keeps its original serializer."""
+        return serialize_state(state)
 
     @staticmethod
     def _response_id(response: Any) -> str | None:
@@ -196,13 +205,14 @@ class OpenAIPlanner:
     def select_action(self, state: State) -> Action:
         self.round_number += 1
         self.last_rationale = ""
+        self.last_decision_details = {}
         evaluated = state.evaluated_candidate_ids
         available_ids = [c.candidate_id for c in state.candidates if c.candidate_id not in evaluated]
-        state_json = serialize_state(state)
+        state_json = self._serialize_state(state)
         params = self._parameters(available_ids)
         state_payload = json.loads(state_json)
         params["input"] = state_json
-        fingerprint = request_fingerprint(SYSTEM_PROMPT, state_json)
+        fingerprint = request_fingerprint(self.PROMPT, state_json)
         errors = []
 
         for attempt in range(1, self.config.max_attempts + 1):
@@ -233,15 +243,18 @@ class OpenAIPlanner:
                 if record["response_status"] not in (None, "completed"):
                     raise ValueError(f'response status: {record["response_status"]}')
                 parsed = json.loads(response.output_text)
-                if not isinstance(parsed, dict) or set(parsed) != {"action_type", "candidate_id", "justification"}:
-                    raise ValueError("response must contain exactly action_type, candidate_id, and justification")
+                if not isinstance(parsed, dict) or set(parsed) != self.REQUIRED_RESPONSE_FIELDS:
+                    raise ValueError("response fields do not match the planner's strict schema")
                 if not isinstance(parsed["justification"], str) or not parsed["justification"].strip():
                     raise ValueError("justification must be a non-empty string")
                 action = Action(parsed["action_type"], parsed["candidate_id"])
                 validate_action(state, action)
-                rationale = " ".join(parsed["justification"].split())[:1000]
+                rationale = self._format_rationale(parsed)
+                self.last_decision_details = self._decision_details(parsed)
                 self.last_rationale = rationale
                 record.update(outcome="accepted", action=action.to_dict(), rationale=rationale)
+                if self.last_decision_details:
+                    record["decision_details"] = self.last_decision_details
             except Exception as exc:
                 error_text = f"{type(exc).__name__}: {exc}"
                 api_key = os.getenv("OPENAI_API_KEY")
@@ -269,3 +282,9 @@ class OpenAIPlanner:
         raise OpenAIPlannerError(
             f"OpenAI planner failed after {self.config.max_attempts} attempt(s): " + "; ".join(errors)
         )
+
+    def _format_rationale(self, parsed: dict[str, Any]) -> str:
+        return " ".join(parsed["justification"].split())[:1000]
+
+    def _decision_details(self, parsed: dict[str, Any]) -> dict[str, Any]:
+        return {}

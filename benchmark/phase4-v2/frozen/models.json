@@ -1,0 +1,202 @@
+{
+  "documentation": {
+    "chgnet": {
+      "http_status": 200,
+      "path": "benchmark/phase4-v1/evidence/chgnet.txt",
+      "sha256": "f41303b372362bcd486263ce6854b18d2eaa281cc19aede5a00aecee0856d3f0",
+      "url": "https://chgnet.lbl.gov/"
+    },
+    "gpt-model": {
+      "http_status": 200,
+      "path": "benchmark/phase4-v1/evidence/gpt-model.txt",
+      "sha256": "c04810187c24bc24b5b9c97ce92eb0b565eabb84c0c31b05fbf458174919cf9a",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4.1-mini.md"
+    },
+    "gpt-responses": {
+      "http_status": 200,
+      "path": "benchmark/phase4-v1/evidence/gpt-responses.txt",
+      "sha256": "3fe3aa7a82345983e04c3384c53bd004a5b187b777fa5fd511ad951a87509a6e",
+      "url": "https://developers.openai.com/api/reference/resources/responses/methods/create.md"
+    },
+    "mattergen-readme": {
+      "http_status": 200,
+      "path": "benchmark/phase4-v1/evidence/mattergen-readme.txt",
+      "sha256": "4a0f0213ad5458046ef8ee59b86a1050a8adb1f0876c146712fdb9efd71a3e5e",
+      "url": "https://raw.githubusercontent.com/microsoft/mattergen/main/README.md"
+    },
+    "mattersim-card": {
+      "http_status": 200,
+      "path": "benchmark/phase4-v1/evidence/mattersim-card.txt",
+      "sha256": "9f48dffafb55f0700bbc2d180ce8f7b5bc28decac1de43c3058c323a7c0dc5b7",
+      "url": "https://raw.githubusercontent.com/microsoft/mattersim/main/MODEL_CARD.md"
+    },
+    "mattersim-paper": {
+      "http_status": 200,
+      "path": "benchmark/phase4-v1/evidence/mattersim-paper.txt",
+      "sha256": "4a1d93b264531ce7556b271634d0560f51f9aba09eb799caa6fa807a71878801",
+      "url": "https://arxiv.org/html/2405.04967v1"
+    }
+  },
+  "element_support": [
+    {
+      "Z": 5,
+      "accuracy_for_arbitrary_ternaries_verified": false,
+      "checkpoint_specific_training_frequency": null,
+      "checkpoint_specific_training_presence_independently_verified": null,
+      "chgnet_checkpoint_embedding_accepts_Z_minus_1": true,
+      "conditional_checkpoint_embedding_and_condition_vector_accept": true,
+      "direct_checkpoint_embedding_accepts": true,
+      "element": "B",
+      "mattergen_sampling_mask_permits": true,
+      "mattersim_checkpoint_one_hot_accepts_Z": true
+    },
+    {
+      "Z": 6,
+      "accuracy_for_arbitrary_ternaries_verified": false,
+      "checkpoint_specific_training_frequency": null,
+      "checkpoint_specific_training_presence_independently_verified": null,
+      "chgnet_checkpoint_embedding_accepts_Z_minus_1": true,
+      "conditional_checkpoint_embedding_and_condition_vector_accept": true,
+      "direct_checkpoint_embedding_accepts": true,
+      "element": "C",
+      "mattergen_sampling_mask_permits": true,
+      "mattersim_checkpoint_one_hot_accepts_Z": true
+    },
+    {
+      "Z": 7,
+      "accuracy_for_arbitrary_ternaries_verified": false,
+      "checkpoint_specific_training_frequency": null,
+      "checkpoint_specific_training_presence_independently_verified": null,
+      "chgnet_checkpoint_embedding_accepts_Z_minus_1": true,
+      "conditional_checkpoint_embedding_and_condition_vector_accept": true,
+      "direct_checkpoint_embedding_accepts": true,
+      "element": "N",
+      "mattergen_sampling_mask_permits": true,
+      "mattersim_checkpoint_one_hot_accepts_Z": true
+    },
+    {
+      "Z": 22,
+      "accuracy_for_arbitrary_ternaries_verified": false,
+      "checkpoint_specific_training_frequency": null,
+      "checkpoint_specific_training_presence_independently_verified": null,
+      "chgnet_checkpoint_embedding_accepts_Z_minus_1": true,
+      "conditional_checkpoint_embedding_and_condition_vector_accept": true,
+      "direct_checkpoint_embedding_accepts": true,
+      "element": "Ti",
+      "mattergen_sampling_mask_permits": true,
+      "mattersim_checkpoint_one_hot_accepts_Z": true
+    },
+    {
+      "Z": 23,
+      "accuracy_for_arbitrary_ternaries_verified": false,
+      "checkpoint_specific_training_frequency": null,
+      "checkpoint_specific_training_presence_independently_verified": null,
+      "chgnet_checkpoint_embedding_accepts_Z_minus_1": true,
+      "conditional_checkpoint_embedding_and_condition_vector_accept": true,
+      "direct_checkpoint_embedding_accepts": true,
+      "element": "V",
+      "mattergen_sampling_mask_permits": true,
+      "mattersim_checkpoint_one_hot_accepts_Z": true
+    }
+  ],
+  "files": [
+    {
+      "bytes": 4863221,
+      "path": "/home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/chgnet/pretrained/0.3.0/chgnet_0.3.0_e29f68s314m37.pth.tar",
+      "role": "chgnet_weights",
+      "sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1"
+    },
+    {
+      "bytes": 8392,
+      "path": "/home/user/.cache/huggingface/hub/models--microsoft--mattergen/blobs/e0c953654fb5a59cc678f46403317b12dbffdbda",
+      "role": "conditional_config",
+      "sha256": "41dd8cdbeed13c13b2dcfa9d6657b79be3bf9c738bad75c57a6b40f9c948e73d"
+    },
+    {
+      "bytes": 562814862,
+      "path": "/home/user/.cache/huggingface/hub/blobs/ca/ca71221960bed4454ce7835ea65081aa3057f205f4ce2416f6f31a4a99938e73",
+      "role": "conditional_weights",
+      "sha256": "50d4a51b109b178db98de82849d0ad14397b663526b2387caee3a643f27e326a"
+    },
+    {
+      "bytes": 7414,
+      "path": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/phase33_assets/checkpoints/ml_bulk_modulus/config.yaml",
+      "role": "direct_config",
+      "sha256": "4313ef58d14b14941434a33e6003e77a3b168e53cececa268384555edeef8e2a"
+    },
+    {
+      "bytes": 511777406,
+      "path": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/phase33_assets/checkpoints/ml_bulk_modulus/checkpoints/last.ckpt",
+      "role": "direct_weights",
+      "sha256": "67f7f5e28695776ed285a293b30160f8b546063cbac4a763a36f6ca3f6242db6"
+    },
+    {
+      "bytes": 17932943,
+      "path": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/mattersim_assets/mattersim-v1.0.0-1M.pth",
+      "role": "mattersim_weights",
+      "sha256": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be"
+    }
+  ],
+  "gpt": {
+    "automatic_model_substitution": false,
+    "availability": {
+      "alias_available": true,
+      "durable_availability_guarantee": false,
+      "endpoint": "GET https://api.openai.com/v1/models",
+      "http_status": 200,
+      "paid_requests": 0,
+      "snapshot_available": true
+    },
+    "capabilities": "Responses, temperature=0, max_output_tokens=2600, strict json_schema; successful Phase3.3R requests and captured official API/model documentation",
+    "formal_request_and_required_response_model": "gpt-4.1-mini-2025-04-14",
+    "new_generation_probe_performed": false,
+    "pilot_request_model": "gpt-4.1-mini",
+    "pilot_response_model": "gpt-4.1-mini-2025-04-14",
+    "status": "deprecated_but_available_at_freeze"
+  },
+  "input_acceptance": {
+    "chgnet_weights": {
+      "atom_embedding.embedding.weight": [
+        94,
+        64
+      ]
+    },
+    "conditional_weights": {
+      "diffusion_module.model.gemnet.atom_emb.embeddings.weight": [
+        101,
+        512
+      ],
+      "diffusion_module.model.property_embeddings_adapt.chemical_system.conditional_embedding_module.embedding.weight": [
+        512,
+        101
+      ]
+    },
+    "direct_weights": {
+      "diffusion_module.model.gemnet.atom_emb.embeddings.weight": [
+        101,
+        512
+      ]
+    },
+    "mattersim_weights": {
+      "atom_embedding.mlp.0.linear.weight": [
+        128,
+        95
+      ],
+      "model_args": {
+        "cutoff": 5.0,
+        "max_l": 4,
+        "max_n": 4,
+        "max_z": 94,
+        "num_blocks": 3,
+        "threebody_cutoff": 4.0,
+        "units": 128
+      }
+    }
+  },
+  "revision": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+  "training_scope": {
+    "chgnet": "Checkpoint 0.3.0; official documentation: MPtrj, September 2022 MP GGA/GGA+U trajectories; no audited checkpoint-specific per-element counts.",
+    "mattergen": "Pinned conditional config points to datasets/cache/alex_mp_20/train; documentation describes Alex-MP-20 base. This does not establish per-element or per-ternary fine-tuning coverage.",
+    "mattersim": "Pinned v1.0.0-1M; card 3M structures / 880K parameters. Paper reports first-89-element domain; not a checkpoint-specific element-frequency table. No stronger training claim is made."
+  }
+}

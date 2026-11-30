@@ -1,0 +1,87 @@
+{
+  "canonical_json": "UTF-8 json.dumps(sort_keys=True,separators=(',', ':'),allow_nan=False)",
+  "grounded": {
+    "payload_builder_source": {
+      "bytes": 14539,
+      "path": "src/materials_agent/search/runtime.py",
+      "sha256": "37a31dfbad3975a5693fcf446a2cc17829a099f920c1faaa303bbc00c60623c5"
+    },
+    "schema": {
+      "additionalProperties": false,
+      "properties": {
+        "decision_rationale": {
+          "type": "string"
+        },
+        "identified_risks": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "observed_physical_evidence": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "evidence_id": {
+                "type": "string"
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "string",
+                  "boolean",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "evidence_id",
+              "value"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "selected_chemical_system": {
+          "type": "string"
+        },
+        "unverified_hypotheses": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "selected_chemical_system",
+        "observed_physical_evidence",
+        "unverified_hypotheses",
+        "decision_rationale",
+        "identified_risks"
+      ],
+      "type": "object"
+    },
+    "schema_canonical_sha256": "e6a6659a3d2fb87efb08167c39d9638c4a5ad9a03c4595b824aa29f5a6ab3c8f",
+    "system_prompt": "You select one chemical system in a budget-controlled high-bulk-modulus discovery search.\nUse only the supplied CHGNet evidence from this run. There is no historical pilot knowledge in this task.\nA converged relaxation is not thermodynamic stability. Raw energies across compositions are not stability scores.\nOperational S.U.N.P. is relative to a frozen approximate model-consistent hull. Conservative unresolved stability\nmust remain unresolved; a small hull-distance lower bound is not confirmed stability. Reward is an auxiliary\noptimistic proxy, not a discovery claim. Target: element-compliant, novel unique near-hull crystals with K>200 GPa.\nBalance exploration and exploitation without an imposed action preference. Repeated systems are permitted.\nObserved physical evidence MUST be a list of exact evidence_id/value copies from evidence_catalog. Each item\nasserts ONLY that recorded value; metric identity and chemical-system scope are defined by that identifier.\nAll explanations, chemical extrapolations, expected advantages and causal statements belong in\nunverified_hypotheses, NEVER in observed_physical_evidence. Empty evidence is correct before round one.\nDecision rationale and risks must acknowledge uncertainty. Do not invent prior outcomes for unvisited systems.\nScalar and Diagnostic have identical objectives, budgets, schema and rules. Diagnostic may additionally use\nsupplied candidate diagnostics. No tools, code, shell commands, external labels or hidden observations.\nReturn the strict JSON schema. Numerical statements in rationale/risks/hypotheses must be either a supplied\nnumber, a configured budget/threshold, or explicitly qualitative without fabricated measurements.",
+    "system_prompt_utf8_sha256": "fae8e981e7d4edce38a7b07156e6ab6fe905fabcb0f87c1b9fdbb4654a7a569c",
+    "version": "chemical-system-v3.1-evidence-1"
+  },
+  "no_forced_exploration": true,
+  "no_prompt_tuning": true,
+  "oneshot": {
+    "action_enum": [
+      "B-C-Ti",
+      "B-C-V",
+      "B-N-Ti",
+      "B-N-V"
+    ],
+    "rounds": 4,
+    "schema_and_input_builder_source": {
+      "bytes": 4994,
+      "path": "src/materials_agent/search/baseline_policies.py",
+      "sha256": "7014863267f003d02739309b6385e6cce2d236f817ab972b58252e47c26a0ca6"
+    },
+    "system_prompt": "Plan the entire chemical-system sequence before receiving physical feedback. Repeated systems are allowed.",
+    "system_prompt_utf8_sha256": "829269eaba7f3298762bacaeecc5234ec204f5ddf968aee8adee55421303a598"
+  }
+}

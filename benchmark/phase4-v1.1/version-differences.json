@@ -1,0 +1,20 @@
+{
+  "changed": [
+    "versioned clause-polarity validator and explicit abstention",
+    "cohort102-106; seed101 permanently ABORTED",
+    "fresh formal output/cache namespace; v1.1 approval required",
+    "prespecified descriptive effect-size/uncertainty reporting extensions"
+  ],
+  "new": "phase4-v1.1",
+  "offline_replay_changes_scientific_outcomes": false,
+  "parent": "phase4-v1",
+  "prospective_only": true,
+  "unchanged": [
+    "all physical scientific configurations",
+    "GPT prompt text and schema",
+    "entire GroundedPlanner.select_system implementation",
+    "model checkpoints",
+    "reference sets and hull energies",
+    "failure/no-fallback/uncertain-dispatch boundary"
+  ]
+}

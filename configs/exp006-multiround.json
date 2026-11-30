@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "experiment_id": "EXP-006",
+  "rounds": 4,
+  "seed": 44,
+  "generation_per_round": 16,
+  "evaluation_per_round": 4,
+  "action_pool": "results/phase22_30_20261127/action_pool.json",
+  "shared_initial_no_feedback_decision": true,
+  "max_normal_planning_decisions": 8,
+  "max_attempts_per_decision": 2,
+  "physical": {
+    "bulk_modulus_threshold_gpa": 200.0,
+    "candidate_relaxation": "independent original generated CIF for each model; same V3.1 raw-total-energy equilibrium protocol as references",
+    "checkpoint_name": "chemical_system_energy_above_hull",
+    "count_omitted_references_as_missing": true,
+    "element_config": "configs/benchmark-v31-elements-proposed.json",
+    "eos": {
+      "equilibrium_volume_tolerance_ratio": 0.04,
+      "fit_rmse_max_ev_atom": 0.01,
+      "fmax_ev_ang": 0.03,
+      "max_ionic_steps": 300,
+      "n_points": 7,
+      "volume_max_ratio": 1.06,
+      "volume_min_ratio": 0.94
+    },
+    "experiment_id": "EXP-006",
+    "failed_candidate_attempt_consumes_budget": true,
+    "generation_budget": 16,
+    "generation_chemical_system_adherence": "exact equality of elemental sets, not merely subset",
+    "generation_target_hull_ev_atom": 0.05,
+    "guidance_factor": 2.0,
+    "high_cost_candidate_budget": 4,
+    "matcher": {
+      "allow_subset": false,
+      "angle_tol": 5,
+      "attempt_supercell": false,
+      "ltol": 0.2,
+      "primitive_cell": true,
+      "scale": true,
+      "stol": 0.3
+    },
+    "novelty_scope": "full unchanged Alex-MP corpus, same reduced formula and exact chemical system, not DFT-pruned",
+    "reference_allowed_step_limits": [
+      300,
+      900
+    ],
+    "reference_exclusion_note": "same reference-only DFT distance / size / ID ordering as Phase 2.1; staged union of two newly admitted systems",
+    "reference_max_atoms": 64,
+    "reference_max_count": 150,
+    "reference_primary_set": "phase22-bounded-extension-1",
+    "reference_sensitivity_dft_cutoffs_ev_atom": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+    "screening": "ascending signed CHGNet original-structure SPE distance above relaxed same-model reference hull; candidate_id breaks ties; no MatterSim inputs",
+    "stability_threshold_ev_atom": 0.1,
+    "status": "provisional_development_pilot_not_formally_frozen",
+    "structural_validity": "ordered nonempty crystal; finite lattice/coordinates; positive volume; pymatgen is_valid(tol=0.5 Angstrom)",
+    "uniqueness_scope": "first representative among selected candidates in selection order, model-specific relaxed structures"
+  },
+  "reference_policy": "fixed Phase 2.2 pool manifests; no new reference computations",
+  "reward_duplicate_policy": "same dense component formula; zero repeated-cluster credit except first qualifying endpoint discovery",
+  "primary_endpoints": [
+    "operational_approximate_local_hull",
+    "conservative_three_state"
+  ],
+  "nAUC_definition": "sum cumulative discoveries / (K*(K+1)/2)",
+  "status": "provisional_development_not_formal_benchmark"
+}

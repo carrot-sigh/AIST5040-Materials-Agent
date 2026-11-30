@@ -1,0 +1,7 @@
+{
+  "artifact_index_sha256": "a54887c0613b70fc5506800cd5cadca0dd401c42b9a1167a72494ba3d2e03591",
+  "benchmark_sha256": "71c81fd8ff683f26c1ea5fc0751e0e35e72859a17621cda16be4861a505b21f1",
+  "execution_authorized": false,
+  "parent_seal_sha256": "d05f9e4e6867e0780b921c999d30b87c75992eeee4bede32a6f228d70b794a8d",
+  "protocol_version": "phase4-v2"
+}

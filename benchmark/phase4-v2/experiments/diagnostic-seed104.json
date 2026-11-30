@@ -1,0 +1,105 @@
+{
+  "action_pool": [
+    "B-C-Ti",
+    "B-C-V",
+    "B-N-Ti",
+    "B-N-V"
+  ],
+  "benchmark_sha256": "96de8165858bf7957d4a6f0fc3fe87a73d25aa774c8765a8052ce6f857b3f142",
+  "comparison": "main_controlled",
+  "config": {
+    "action_pool": "results/phase22_30_20261127/action_pool.json",
+    "evaluation_per_round": 4,
+    "experiment_id": "phase4-v2-seed104-diagnostic",
+    "fallback_allowed": false,
+    "generation_per_round": 16,
+    "max_attempts_per_decision": 5,
+    "physical": {
+      "bulk_modulus_threshold_gpa": 200.0,
+      "candidate_relaxation": "independent original generated CIF for each model; same V3.1 raw-total-energy equilibrium protocol as references",
+      "checkpoint_name": "chemical_system_energy_above_hull",
+      "count_omitted_references_as_missing": true,
+      "element_config": "benchmark/phase4-v1/elements.json",
+      "eos": {
+        "equilibrium_volume_tolerance_ratio": 0.04,
+        "fit_rmse_max_ev_atom": 0.01,
+        "fmax_ev_ang": 0.03,
+        "max_ionic_steps": 300,
+        "n_points": 7,
+        "volume_max_ratio": 1.06,
+        "volume_min_ratio": 0.94
+      },
+      "experiment_id": "phase4-v1",
+      "failed_candidate_attempt_consumes_budget": true,
+      "generation_budget": 16,
+      "generation_chemical_system_adherence": "exact equality of elemental sets, not merely subset",
+      "generation_target_hull_ev_atom": 0.05,
+      "guidance_factor": 2.0,
+      "high_cost_candidate_budget": 4,
+      "matcher": {
+        "allow_subset": false,
+        "angle_tol": 5,
+        "attempt_supercell": false,
+        "ltol": 0.2,
+        "primitive_cell": true,
+        "scale": true,
+        "stol": 0.3
+      },
+      "novelty_scope": "full unchanged Alex-MP corpus, same reduced formula and exact chemical system, not DFT-pruned",
+      "reference_allowed_step_limits": [
+        300,
+        900
+      ],
+      "reference_exclusion_note": "same reference-only DFT distance / size / ID ordering as Phase 2.1; staged union of two newly admitted systems",
+      "reference_max_atoms": 64,
+      "reference_max_count": 150,
+      "reference_primary_set": "phase22-bounded-extension-1",
+      "reference_sensitivity_dft_cutoffs_ev_atom": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+      "screening": "ascending signed CHGNet original-structure SPE distance above relaxed same-model reference hull; candidate_id breaks ties; no MatterSim inputs",
+      "stability_threshold_ev_atom": 0.1,
+      "status": "scientifically_frozen",
+      "structural_validity": "ordered nonempty crystal; finite lattice/coordinates; positive volume; pymatgen is_valid(tol=0.5 Angstrom)",
+      "uniqueness_scope": "persistent independent policy/backend registry; first qualifying discovery"
+    },
+    "rounds": 4,
+    "schema_version": 1,
+    "seed": 104000,
+    "shared_initial_no_feedback_decision": true,
+    "variants": [
+      "diagnostic"
+    ]
+  },
+  "execution_group": "diagnostic",
+  "fallback_allowed": false,
+  "generation_seeds": [
+    104000,
+    104001,
+    104002,
+    104003
+  ],
+  "logical_budget": {
+    "evaluation_per_round": 4,
+    "evaluation_slots": 16,
+    "generation_per_round": 16,
+    "generation_slots": 64,
+    "rounds": 4
+  },
+  "method": "diagnostic",
+  "model_manifest_sha256": "5afc476a083782206ae4b0f287e9cea70e94d98c3c568c8282e760113e16aae0",
+  "oneshot_complete_sequence_before_feedback": false,
+  "output_dir": "results/formal_phase4_v2/seed104/diagnostic",
+  "prompt_manifest_sha256": "6da51531f92b2c4396e9f85a227eeb415c1595339444f69005776638876464b3",
+  "protocol_version": "phase4-v2",
+  "reference_manifest_sha256": "af4aa54829c6c634b86ff99549ae5f8484ee4d9059747aaa8e5f7dac3cb8e441",
+  "schema_version": 1,
+  "seed": 104,
+  "selective_restart_allowed": false,
+  "shared_initial_dir": "results/formal_phase4_v2/seed104/shared",
+  "status": "planned_not_authorized",
+  "validator_manifest_sha256": "7f1f0dd42ca23561f46497340832d05aa2ff2df22bf31cddc51f730f6404f2e4"
+}

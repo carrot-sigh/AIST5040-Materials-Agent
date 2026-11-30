@@ -1,0 +1,13 @@
+{
+  "artifact_index_sha256": "476c1aef77813dcb35aff3efccb6b48ac6124bcb293f7503e9d3d6b66209bda8",
+  "benchmark_sha256": "ca102e95d6043558731ac17b936393d63f812fd3924b050b5747a10a87e424ab",
+  "execution_authorized": false,
+  "parent_seal": {
+    "path": "benchmark/phase4-v1/seal.json",
+    "sha256": "1f2f741001066122184121c5efccf6b357bf71458e3f0ba4614a8dd63c7f4655"
+  },
+  "source_manifest_sha256": "f170852acb5026dc450cb7f081e4a91e884d93ed125b34c8d0b1aef6868132cd",
+  "status": "prepared_awaiting_explicit_approval",
+  "validator_manifest_sha256": "bd48a51ed78b2065dfe491ba1ac08d903ead697b1c673ccae5e99f068b8d8472",
+  "version": "phase4-v1.1"
+}
