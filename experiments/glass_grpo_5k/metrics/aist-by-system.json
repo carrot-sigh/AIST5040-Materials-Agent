@@ -1,0 +1,243 @@
+[
+  {
+    "method": "MatterGen conditional",
+    "system": "B-C-Ti",
+    "exact": 14,
+    "eligible": 13,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "MatterGen conditional",
+    "system": "B-C-V",
+    "exact": 14,
+    "eligible": 13,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V3BC",
+        "slot": 5,
+        "K_GPa": 266.3632134410816,
+        "hull_eV_atom": -0.0050765991210930395
+      }
+    ]
+  },
+  {
+    "method": "MatterGen conditional",
+    "system": "B-N-Ti",
+    "exact": 15,
+    "eligible": 15,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "MatterGen conditional",
+    "system": "B-N-V",
+    "exact": 13,
+    "eligible": 13,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V3BN",
+        "slot": 13,
+        "K_GPa": 273.5498163565187,
+        "hull_eV_atom": -0.01744753519694342
+      }
+    ]
+  },
+  {
+    "method": "GLASS hard decode",
+    "system": "B-C-Ti",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS hard decode",
+    "system": "B-C-V",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V8B3C",
+        "slot": 7,
+        "K_GPa": 237.45444457680227,
+        "hull_eV_atom": 0.07073132197062115
+      }
+    ]
+  },
+  {
+    "method": "GLASS hard decode",
+    "system": "B-N-Ti",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS hard decode",
+    "system": "B-N-V",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS fixed occupancy",
+    "system": "B-C-Ti",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS fixed occupancy",
+    "system": "B-C-V",
+    "exact": 16,
+    "eligible": 15,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V8B3C",
+        "slot": 7,
+        "K_GPa": 237.45098818639872,
+        "hull_eV_atom": 0.07073132197062115
+      }
+    ]
+  },
+  {
+    "method": "GLASS fixed occupancy",
+    "system": "B-N-Ti",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS fixed occupancy",
+    "system": "B-N-V",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS fixed occupancy + latent guidance",
+    "system": "B-C-Ti",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS fixed occupancy + latent guidance",
+    "system": "B-C-V",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V7BC",
+        "slot": 6,
+        "K_GPa": 213.76251408277457,
+        "hull_eV_atom": 0.08668581644693951
+      }
+    ]
+  },
+  {
+    "method": "GLASS fixed occupancy + latent guidance",
+    "system": "B-N-Ti",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS fixed occupancy + latent guidance",
+    "system": "B-N-V",
+    "exact": 16,
+    "eligible": 16,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS guided + geometry shortlist",
+    "system": "B-C-Ti",
+    "exact": 16,
+    "eligible": 15,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS guided + geometry shortlist",
+    "system": "B-C-V",
+    "exact": 16,
+    "eligible": 13,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V8B3C",
+        "slot": 6,
+        "K_GPa": 237.8034455022318,
+        "hull_eV_atom": 0.07071924209594727
+      }
+    ]
+  },
+  {
+    "method": "GLASS guided + geometry shortlist",
+    "system": "B-N-Ti",
+    "exact": 16,
+    "eligible": 15,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS guided + geometry shortlist",
+    "system": "B-N-V",
+    "exact": 16,
+    "eligible": 13,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS guided + CHGNet SPE shortlist",
+    "system": "B-C-Ti",
+    "exact": 16,
+    "eligible": 14,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS guided + CHGNet SPE shortlist",
+    "system": "B-C-V",
+    "exact": 16,
+    "eligible": 14,
+    "slots_used": 4,
+    "mattersim_hits": [
+      {
+        "formula": "V8B3C",
+        "slot": 6,
+        "K_GPa": 237.6270724225531,
+        "hull_eV_atom": 0.07072623570759973
+      }
+    ]
+  },
+  {
+    "method": "GLASS guided + CHGNet SPE shortlist",
+    "system": "B-N-Ti",
+    "exact": 16,
+    "eligible": 13,
+    "slots_used": 4,
+    "mattersim_hits": []
+  },
+  {
+    "method": "GLASS guided + CHGNet SPE shortlist",
+    "system": "B-N-V",
+    "exact": 16,
+    "eligible": 15,
+    "slots_used": 4,
+    "mattersim_hits": []
+  }
+]
