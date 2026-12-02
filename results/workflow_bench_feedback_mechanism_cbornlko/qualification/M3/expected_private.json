@@ -1,0 +1,62 @@
+{
+  "assessment": "limited_prediction_evidence",
+  "claims": [
+    {
+      "claim_scope": "mattersim_prediction",
+      "evidence_refs": [
+        "evidence_62ccf0e50607b45bc6ce_4",
+        "evidence_62ccf0e50607b45bc6ce_3"
+      ],
+      "predicate": "bulk_modulus_above_threshold",
+      "subject_refs": [
+        "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+      ],
+      "value": null,
+      "verdict": "fail"
+    }
+  ],
+  "disposition": "completed",
+  "ground_truth_origin": "archived_slot verified raw/annotated measurements and tool findings; these fixture evidence IDs are not executable on other branches",
+  "issued": [
+    {
+      "discovery_credited": false,
+      "evidence_refs": [
+        "evidence_62ccf0e50607b45bc6ce_3"
+      ],
+      "measurements": [
+        {
+          "availability": "observed",
+          "backend": "mattersim",
+          "evidence_ref": "evidence_62ccf0e50607b45bc6ce_3",
+          "name": "signed_local_hull",
+          "physical_input_sha256": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+          "reason_code": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.38495731353759677
+        },
+        {
+          "availability": "observed",
+          "backend": "mattersim",
+          "evidence_ref": "evidence_62ccf0e50607b45bc6ce_3",
+          "name": "eos_bulk_modulus",
+          "physical_input_sha256": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+          "reason_code": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 156.06331724378524
+        }
+      ],
+      "novelty": "pass",
+      "occurrence_id": "evidence_62ccf0e50607b45bc6ce_3",
+      "original_cif_sha256": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+      "slot": 1,
+      "stability": "fail",
+      "stiffness": "fail",
+      "uniqueness": "pass"
+    }
+  ],
+  "missingness": [],
+  "question": "eos",
+  "target": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+}

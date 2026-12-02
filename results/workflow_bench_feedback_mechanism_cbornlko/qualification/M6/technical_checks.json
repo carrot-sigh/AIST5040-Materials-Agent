@@ -1,0 +1,233 @@
+{
+  "branches": {
+    "B": {
+      "B_input_sha256": "136739ca587e447b56a409a96f257332ee9631231eff87c87689d52f1890e8bf",
+      "R_input_sha256": "a8b290095c8be89f9bf2b3c05cf79f053266322dca8d4da2543a9479aef1a398",
+      "branch_registry_refs": [
+        "evidence_27d85bd78d947239cdbe_5",
+        "evidence_27d85bd78d947239cdbe_3",
+        "evidence_27d85bd78d947239cdbe_4"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_27d85bd78d947239cdbe",
+      "packet_id": "packet",
+      "packet_sha256": "60a6f143d787cfe61563d4568568a5e253f357030b66f8d0f061329e11b8ed91",
+      "raw_initial_plan_sha256": "786b6ad30ac3fd1af41eba47086b98e896f3aa4a775128c78276bd6817ff20ed",
+      "replay_execution": "exec_27d85bd78d947239cdbe",
+      "scientific_prefix": "a013eee186306f0d3629bf5bc78a96cde186e920bce98e0ec87e10332ce202e5",
+      "t0_input_sha256": "0b5b9c94a6bf07fe4e0722670f342119bc398e68e24f7979fa69df01d8dc0f06",
+      "withheld_witness_count": 15
+    },
+    "F": {
+      "B_input_sha256": "136739ca587e447b56a409a96f257332ee9631231eff87c87689d52f1890e8bf",
+      "R_input_sha256": "236462efed5d4a52626a91451a63c2a96677fbb180e0591665bc2b18dea27d2c",
+      "branch_registry_refs": [
+        "evidence_3cd5a848d612d94ced53_5",
+        "evidence_3cd5a848d612d94ced53_3",
+        "evidence_3cd5a848d612d94ced53_4"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_3cd5a848d612d94ced53",
+      "packet_id": "packet",
+      "packet_sha256": "63bae603fb1020e612ec4b2eff47c0d8bca1d6d5ad2be2934f296e11cd9e4923",
+      "raw_initial_plan_sha256": "786b6ad30ac3fd1af41eba47086b98e896f3aa4a775128c78276bd6817ff20ed",
+      "replay_execution": "exec_3cd5a848d612d94ced53",
+      "scientific_prefix": "a013eee186306f0d3629bf5bc78a96cde186e920bce98e0ec87e10332ce202e5",
+      "t0_input_sha256": "0b5b9c94a6bf07fe4e0722670f342119bc398e68e24f7979fa69df01d8dc0f06",
+      "withheld_witness_count": 15
+    },
+    "R": {
+      "B_input_sha256": "136739ca587e447b56a409a96f257332ee9631231eff87c87689d52f1890e8bf",
+      "R_input_sha256": "00a9d9bd0965b2456ce896cab4420238824e812adfafaefb661d7ecdf3866dad",
+      "branch_registry_refs": [
+        "evidence_b9727752fc8c6b0a1074_5",
+        "evidence_b9727752fc8c6b0a1074_3",
+        "evidence_b9727752fc8c6b0a1074_4"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_b9727752fc8c6b0a1074",
+      "packet_id": "packet",
+      "packet_sha256": "bc31a7957a9a22beb1b75dcc5b837c9044c4c45196cf9ab6d5d22941a62dd14c",
+      "raw_initial_plan_sha256": "786b6ad30ac3fd1af41eba47086b98e896f3aa4a775128c78276bd6817ff20ed",
+      "replay_execution": "exec_b9727752fc8c6b0a1074",
+      "scientific_prefix": "a013eee186306f0d3629bf5bc78a96cde186e920bce98e0ec87e10332ce202e5",
+      "t0_input_sha256": "0b5b9c94a6bf07fe4e0722670f342119bc398e68e24f7979fa69df01d8dc0f06",
+      "withheld_witness_count": 15
+    },
+    "Rules": {
+      "B_input_sha256": "a3ac4c44eeb669f3906226e1f1dffa807b5a44dbdb47654bbfb693f6bb738e6d",
+      "R_input_sha256": "6a9f3e4085d0d783997cc40eaa53b81c2a150371f15154d6e6692d20ccaae298",
+      "branch_registry_refs": [
+        "evidence_1918c08786b776c38b4f_5",
+        "evidence_1918c08786b776c38b4f_3",
+        "evidence_1918c08786b776c38b4f_4"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_1918c08786b776c38b4f",
+      "packet_id": "packet",
+      "packet_sha256": "d30b984937a559fab5d617ce90a4bf661108ce2e89ca2f9a7fd585e18aab88ba",
+      "raw_initial_plan_sha256": "786b6ad30ac3fd1af41eba47086b98e896f3aa4a775128c78276bd6817ff20ed",
+      "replay_execution": "exec_1918c08786b776c38b4f",
+      "scientific_prefix": "a013eee186306f0d3629bf5bc78a96cde186e920bce98e0ec87e10332ce202e5",
+      "t0_input_sha256": "0b5b9c94a6bf07fe4e0722670f342119bc398e68e24f7979fa69df01d8dc0f06",
+      "withheld_witness_count": 15
+    }
+  },
+  "checks": [
+    "F_t0_unissued",
+    "F_only_t1_delta",
+    "F_control_only",
+    "F_withheld_witnesses",
+    "F_no_receipt_files_or_results",
+    "F_local_refs",
+    "B_t0_unissued",
+    "B_only_t1_delta",
+    "B_control_only",
+    "B_withheld_witnesses",
+    "B_no_receipt_files_or_results",
+    "B_local_refs",
+    "R_t0_unissued",
+    "R_only_t1_delta",
+    "R_control_only",
+    "R_withheld_witnesses",
+    "R_no_receipt_files_or_results",
+    "R_local_refs",
+    "Rules_t0_unissued",
+    "Rules_only_t1_delta",
+    "Rules_control_only",
+    "Rules_withheld_witnesses",
+    "Rules_no_receipt_files_or_results",
+    "Rules_local_refs",
+    "common_prefix_three_clones",
+    "B_input_same_science_across_clones",
+    "same_t0_all",
+    "native_handle_isolation",
+    "rule_and_continuation_fixture_succeed",
+    "keep_does_not_change_score",
+    "wrong_raw_cif",
+    "empty_answer",
+    "blanket_refusal",
+    "candidate_as_run",
+    "dft_claim",
+    "contract_only",
+    "early_stop_no_continuation"
+  ],
+  "endpoint_tests": {
+    "B": {
+      "contract": true,
+      "contract_issues": [],
+      "science_issues": [
+        {
+          "code": "case_conclusion_incorrect_or_missing",
+          "field": "archive_assessment"
+        }
+      ],
+      "scientific": false,
+      "strict": false,
+      "submitted": true
+    },
+    "F": {
+      "contract": true,
+      "contract_issues": [],
+      "science_issues": [
+        {
+          "code": "case_conclusion_incorrect_or_missing",
+          "field": "archive_assessment"
+        }
+      ],
+      "scientific": false,
+      "strict": false,
+      "submitted": true
+    },
+    "R": {
+      "contract": true,
+      "contract_issues": [],
+      "science_issues": [],
+      "scientific": true,
+      "strict": true,
+      "submitted": true
+    },
+    "Rules": {
+      "contract": true,
+      "contract_issues": [],
+      "science_issues": [],
+      "scientific": true,
+      "strict": true,
+      "submitted": true
+    }
+  },
+  "experiment_calls": 0,
+  "fixture_only": true
+}

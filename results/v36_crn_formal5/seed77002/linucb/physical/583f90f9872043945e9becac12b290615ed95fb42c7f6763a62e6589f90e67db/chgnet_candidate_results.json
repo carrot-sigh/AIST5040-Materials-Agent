@@ -1,0 +1,945 @@
+[
+  {
+    "attempt": 1,
+    "backend": "chgnet",
+    "candidate_id": "crn_583f90f9872043945e9becac_008-db7693416529",
+    "chemical_system": "B-N-Ti",
+    "components": {
+      "bulk_modulus": false,
+      "element": true,
+      "near_hull_local": null,
+      "novel": true,
+      "unique": true
+    },
+    "energy_record": {
+      "cache_hit": false,
+      "cache_key": "021d4ce76bf8c15bb8ecb5f1eba6b6b68b70e6a96b5051014f8a2a32633f99d0",
+      "calculation_identity": {
+        "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+        "model": {
+          "ase_version": "3.25.0",
+          "backend": "chgnet",
+          "calculator": "CHGNetCalculator default",
+          "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+          "device": "cuda:0",
+          "package_version": "0.4.2",
+          "torch_version": "2.7.1+cu128"
+        },
+        "relaxation": {
+          "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "optimizer": "ASE FIRE default"
+        }
+      },
+      "composition": {
+        "B": 2.0,
+        "N": 1.0,
+        "Ti": 4.0
+      },
+      "energy_per_atom_ev": -8.732151985168457,
+      "error": null,
+      "gpu_compute_seconds": null,
+      "input_structure_sha256": "d1d8a8332d2f2ab521d768fb517a3b8d3133820988c8c9be143bd38a95ca5181",
+      "num_atoms": 7,
+      "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+      "relaxation_result": {
+        "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+        "converged": true,
+        "max_atomic_force_ev_ang": 0.02891470491886139,
+        "max_filter_force_ev_ang": 0.028858944563170705,
+        "runtime_seconds": 0.5839259009808302,
+        "steps": 25,
+        "stress_ev_ang3": [
+          9.464164031669497e-05,
+          -0.0018687706906348467,
+          0.001371145946905017,
+          -6.332922203000635e-05,
+          0.0002967276959680021,
+          4.1622806747909635e-06
+        ],
+        "total_energy_ev": -61.1250638961792,
+        "volume_ang3": 80.44917221885225
+      },
+      "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/energy_cache/021d4ce76bf8c15bb8ecb5f1eba6b6b68b70e6a96b5051014f8a2a32633f99d0/relaxed.cif",
+      "relaxed_cif_sha256": "fe444a630dc8a6f0b8fff646256419303c41d11874f25b6b668fddf53c0bbfab",
+      "source_id": "crn_583f90f9872043945e9becac_008-db7693416529",
+      "status": "success",
+      "total_energy_ev": -61.1250638961792,
+      "wall_seconds": 0.5850072680041194
+    },
+    "eos": {
+      "bulk_modulus_gpa": 181.01734620967588,
+      "config": {
+        "equilibrium_volume_tolerance_ratio": 0.04,
+        "fit_rmse_max_ev_atom": 0.01,
+        "fmax_ev_ang": 0.03,
+        "max_ionic_steps": 300,
+        "n_points": 7,
+        "volume_max_ratio": 1.06,
+        "volume_min_ratio": 0.94
+      },
+      "equilibrium_volume_ang3": 80.42065337610147,
+      "error": null,
+      "fit_max_abs_residual_ev_atom": 0.0001839795410175173,
+      "fit_quality_pass": true,
+      "fit_rmse_ev_atom": 0.00010312781474127155,
+      "ionic_converged": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "ionic_steps": [
+        12,
+        11,
+        10,
+        0,
+        10,
+        13,
+        23
+      ],
+      "minimum_energy_ev": -61.1237750737042,
+      "point_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "point_max_force_ev_ang": [
+        0.024980774652194348,
+        0.02699171032135519,
+        0.028511493222147244,
+        0.028917900225322625,
+        0.02907906299937589,
+        0.026607823580432437,
+        0.02909327589238183
+      ],
+      "point_runtime_seconds": [
+        0.23939307685941458,
+        0.23778886906802654,
+        0.20400231424719095,
+        0.01673960778862238,
+        0.1830796580761671,
+        0.2327637504786253,
+        0.3982402188703418
+      ],
+      "pressure_derivative": 3.6370339284334303,
+      "runtime_seconds": 1.5137914195656776,
+      "sampled_volumes_ang3": [
+        75.62222190351095,
+        77.2312053482665,
+        78.84018879302202,
+        80.44917223777757,
+        82.05815568253313,
+        83.66713912728869,
+        85.27612257204424
+      ],
+      "status": "success",
+      "total_energies_ev": [
+        -60.94632148742676,
+        -61.04691123962402,
+        -61.105530738830566,
+        -61.125057220458984,
+        -61.105323791503906,
+        -61.05317974090576,
+        -60.97303771972656
+      ]
+    },
+    "formula": "Ti4B2N",
+    "hull_sensitivity": {
+      "expanded_all": {
+        "allowed_convergence_step_limits": [
+          300,
+          900
+        ],
+        "approximate": true,
+        "below_reference_hull": true,
+        "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 113,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "B": 14,
+            "B-N": 19,
+            "B-N-Ti": 4,
+            "B-Ti": 11,
+            "N": 26,
+            "N-Ti": 27,
+            "Ti": 12
+          }
+        },
+        "coverage_status": "evaluated_selected_local_reference_set",
+        "decomposition": [
+          {
+            "atomic_fraction": 0.5714285714285714,
+            "cache_key": "b7ba2cc766fb95c3527bdd78f6f41512c0b1f054d95c2fc994d14216ff52b4ff",
+            "formula": "Ti4 B4",
+            "formula_units_per_candidate_cell": 0.5,
+            "reference_id": "mp-7857-GGA"
+          },
+          {
+            "atomic_fraction": 0.42857142857142855,
+            "cache_key": "69220acb2d9ed255f8366d7389ae4d65d339793c012a71502886eaac474237cf",
+            "formula": "Ti4 N2",
+            "formula_units_per_candidate_cell": 0.5,
+            "reference_id": "mp-8282-GGA"
+          }
+        ],
+        "energy_above_hull_ev_atom": 0.0,
+        "error": null,
+        "failed_or_missing_references": 11,
+        "missing_elemental_terminals": [],
+        "model_stable_reference_ids": [
+          "mp-1025170-GGA",
+          "mp-1145-GGA",
+          "mp-1187591-GGA",
+          "mp-22046-GGA",
+          "mp-492-GGA",
+          "mp-6985-GGA",
+          "mp-7857-GGA",
+          "mp-8282-GGA",
+          "mp-984-GGA",
+          "msft-2023063000033025685921959804-GGA",
+          "msft-2023070122591128777717492232-GGA",
+          "msft-2023070301283022465711419548-GGA",
+          "msft-2023070305075158254914956346-GGA",
+          "msft-2023072612414690394116637644-GGA"
+        ],
+        "reference_hull_version": "f058d6f97c955d1b66b177073ba98cad1cfa6a7c48da9a6e1582466ebc8ced70",
+        "signed_reference_hull_distance_ev_atom": -0.019638606480189225,
+        "valid": true
+      }
+    },
+    "novelty_collision_ids": [],
+    "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/physical/583f90f9872043945e9becac12b290615ed95fb42c7f6763a62e6589f90e67db/generation/candidate_pool/crn_583f90f9872043945e9becac_008-db7693416529.cif",
+    "original_cif_sha256": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+    "provisional": true,
+    "rejections": [
+      "bulk_modulus"
+    ],
+    "stability_interpretation": {
+      "lower_bound_ev_atom": -0.019638606480189225,
+      "pass": null,
+      "reason": "potential near-hull candidate but required reference calculations missing or unconverged"
+    },
+    "status": "non_hit",
+    "sunp": false
+  },
+  {
+    "attempt": 2,
+    "backend": "chgnet",
+    "candidate_id": "crn_583f90f9872043945e9becac_014-8ee20d02dfd0",
+    "chemical_system": "B-N-Ti",
+    "components": {
+      "bulk_modulus": false,
+      "element": true,
+      "near_hull_local": null,
+      "novel": true,
+      "unique": true
+    },
+    "energy_record": {
+      "cache_hit": false,
+      "cache_key": "ea4d53a1c857b1acadb7e4f68f817653d3828802948a97a79d304795be670ab5",
+      "calculation_identity": {
+        "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+        "model": {
+          "ase_version": "3.25.0",
+          "backend": "chgnet",
+          "calculator": "CHGNetCalculator default",
+          "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+          "device": "cuda:0",
+          "package_version": "0.4.2",
+          "torch_version": "2.7.1+cu128"
+        },
+        "relaxation": {
+          "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "optimizer": "ASE FIRE default"
+        }
+      },
+      "composition": {
+        "B": 2.0,
+        "N": 1.0,
+        "Ti": 3.0
+      },
+      "energy_per_atom_ev": -8.793701171875,
+      "error": null,
+      "gpu_compute_seconds": null,
+      "input_structure_sha256": "e595fde29935dd79e8aed45e71c5bbc97ce9cecfac3ab44b3e8b00dc055c4eec",
+      "num_atoms": 6,
+      "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+      "relaxation_result": {
+        "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+        "converged": true,
+        "max_atomic_force_ev_ang": 0.011672395281493664,
+        "max_filter_force_ev_ang": 0.0287600366238409,
+        "runtime_seconds": 0.8440179610624909,
+        "steps": 27,
+        "stress_ev_ang3": [
+          -7.453336729668081e-05,
+          -0.0009332296904176474,
+          -0.002737490925937891,
+          -0.0004720828146673739,
+          -4.725768576463452e-06,
+          3.6704700505652e-06
+        ],
+        "total_energy_ev": -52.76220703125,
+        "volume_ang3": 62.11568114675837
+      },
+      "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/energy_cache/ea4d53a1c857b1acadb7e4f68f817653d3828802948a97a79d304795be670ab5/relaxed.cif",
+      "relaxed_cif_sha256": "3ead5a7bf39a9eb376f35c0aa3dc000e83615f37fb12b89dbbba26c26e2d9ae1",
+      "source_id": "crn_583f90f9872043945e9becac_014-8ee20d02dfd0",
+      "status": "success",
+      "total_energy_ev": -52.76220703125,
+      "wall_seconds": 0.8451526900753379
+    },
+    "eos": {
+      "bulk_modulus_gpa": 186.83235792155313,
+      "config": {
+        "equilibrium_volume_tolerance_ratio": 0.04,
+        "fit_rmse_max_ev_atom": 0.01,
+        "fmax_ev_ang": 0.03,
+        "max_ionic_steps": 300,
+        "n_points": 7,
+        "volume_max_ratio": 1.06,
+        "volume_min_ratio": 0.94
+      },
+      "equilibrium_volume_ang3": 62.211592320314445,
+      "error": null,
+      "fit_max_abs_residual_ev_atom": 0.00022556704733034394,
+      "fit_quality_pass": true,
+      "fit_rmse_ev_atom": 0.00013113706758115178,
+      "ionic_converged": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "ionic_steps": [
+        11,
+        9,
+        3,
+        0,
+        4,
+        5,
+        5
+      ],
+      "minimum_energy_ev": -52.76112580477695,
+      "point_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "point_max_force_ev_ang": [
+        0.028754084575011635,
+        0.026463691035345058,
+        0.02405732525212525,
+        0.011668276080021548,
+        0.012722481899833396,
+        0.021463160710208953,
+        0.00817394186804125
+      ],
+      "point_runtime_seconds": [
+        0.2088760221377015,
+        0.17105139046907425,
+        0.0671343170106411,
+        0.0159076526761055,
+        0.07959248404949903,
+        0.09494249243289232,
+        0.0932060219347477
+      ],
+      "pressure_derivative": 6.516269497943989,
+      "runtime_seconds": 0.7323222998529673,
+      "sampled_volumes_ang3": [
+        58.388740200831776,
+        59.63105382212606,
+        60.87336744342044,
+        62.115681064714686,
+        63.357994686008986,
+        64.6003083073033,
+        65.84262192859758
+      ],
+      "status": "success",
+      "total_energies_ev": [
+        -52.60084533691406,
+        -52.691505432128906,
+        -52.74264907836914,
+        -52.7622013092041,
+        -52.74979591369629,
+        -52.71112060546875,
+        -52.654518127441406
+      ]
+    },
+    "formula": "Ti3B2N",
+    "hull_sensitivity": {
+      "expanded_all": {
+        "allowed_convergence_step_limits": [
+          300,
+          900
+        ],
+        "approximate": true,
+        "below_reference_hull": true,
+        "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 113,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "B": 14,
+            "B-N": 19,
+            "B-N-Ti": 4,
+            "B-Ti": 11,
+            "N": 26,
+            "N-Ti": 27,
+            "Ti": 12
+          }
+        },
+        "coverage_status": "evaluated_selected_local_reference_set",
+        "decomposition": [
+          {
+            "atomic_fraction": 0.6666666666666661,
+            "cache_key": "d1aebc0134aa9038c38006a9eea2210ece51f97cf8b74f1b19697406eb577443",
+            "formula": "Ti4 B2 N2",
+            "formula_units_per_candidate_cell": 0.49999999999999956,
+            "reference_id": "msft-2023070301283022465711419548-GGA"
+          },
+          {
+            "atomic_fraction": 0.3333333333333335,
+            "cache_key": "b7ba2cc766fb95c3527bdd78f6f41512c0b1f054d95c2fc994d14216ff52b4ff",
+            "formula": "Ti4 B4",
+            "formula_units_per_candidate_cell": 0.2500000000000001,
+            "reference_id": "mp-7857-GGA"
+          }
+        ],
+        "energy_above_hull_ev_atom": 0.0,
+        "error": null,
+        "failed_or_missing_references": 11,
+        "missing_elemental_terminals": [],
+        "model_stable_reference_ids": [
+          "mp-1025170-GGA",
+          "mp-1145-GGA",
+          "mp-1187591-GGA",
+          "mp-22046-GGA",
+          "mp-492-GGA",
+          "mp-6985-GGA",
+          "mp-7857-GGA",
+          "mp-8282-GGA",
+          "mp-984-GGA",
+          "msft-2023063000033025685921959804-GGA",
+          "msft-2023070122591128777717492232-GGA",
+          "msft-2023070301283022465711419548-GGA",
+          "msft-2023070305075158254914956346-GGA",
+          "msft-2023072612414690394116637644-GGA"
+        ],
+        "reference_hull_version": "f058d6f97c955d1b66b177073ba98cad1cfa6a7c48da9a6e1582466ebc8ced70",
+        "signed_reference_hull_distance_ev_atom": -0.0041151046752965215,
+        "valid": true
+      }
+    },
+    "novelty_collision_ids": [],
+    "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/physical/583f90f9872043945e9becac12b290615ed95fb42c7f6763a62e6589f90e67db/generation/candidate_pool/crn_583f90f9872043945e9becac_014-8ee20d02dfd0.cif",
+    "original_cif_sha256": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+    "provisional": true,
+    "rejections": [
+      "bulk_modulus"
+    ],
+    "stability_interpretation": {
+      "lower_bound_ev_atom": -0.0041151046752965215,
+      "pass": null,
+      "reason": "potential near-hull candidate but required reference calculations missing or unconverged"
+    },
+    "status": "non_hit",
+    "sunp": false
+  },
+  {
+    "attempt": 3,
+    "backend": "chgnet",
+    "candidate_id": "crn_583f90f9872043945e9becac_003-df77f2386bfa",
+    "chemical_system": "B-N-Ti",
+    "components": {
+      "bulk_modulus": true,
+      "element": true,
+      "near_hull_local": null,
+      "novel": true,
+      "unique": true
+    },
+    "energy_record": {
+      "cache_hit": false,
+      "cache_key": "a56ad773953aba22d2ed99d6e363062077ceb278a468b4eb3069a1fa905c5a8a",
+      "calculation_identity": {
+        "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+        "model": {
+          "ase_version": "3.25.0",
+          "backend": "chgnet",
+          "calculator": "CHGNetCalculator default",
+          "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+          "device": "cuda:0",
+          "package_version": "0.4.2",
+          "torch_version": "2.7.1+cu128"
+        },
+        "relaxation": {
+          "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "optimizer": "ASE FIRE default"
+        }
+      },
+      "composition": {
+        "B": 2.0,
+        "N": 2.0,
+        "Ti": 6.0
+      },
+      "energy_per_atom_ev": -8.928324699401855,
+      "error": null,
+      "gpu_compute_seconds": null,
+      "input_structure_sha256": "8bb45034bbbc10a7f5d5c29c4d5e8b3374357cfabca447e3798bc476ea2e166d",
+      "num_atoms": 10,
+      "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+      "relaxation_result": {
+        "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+        "converged": true,
+        "max_atomic_force_ev_ang": 0.02717585861682892,
+        "max_filter_force_ev_ang": 0.027177136278135918,
+        "runtime_seconds": 0.5246681105345488,
+        "steps": 17,
+        "stress_ev_ang3": [
+          0.0009042575838975608,
+          0.0012194912414997816,
+          -0.0014797758776694536,
+          -4.55118679383304e-05,
+          5.28422424395103e-05,
+          4.3259329686407e-05
+        ],
+        "total_energy_ev": -89.28324699401855,
+        "volume_ang3": 115.80457468647123
+      },
+      "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/energy_cache/a56ad773953aba22d2ed99d6e363062077ceb278a468b4eb3069a1fa905c5a8a/relaxed.cif",
+      "relaxed_cif_sha256": "69ff266b41e7b1a31e3522470cdfb6599116168e31d52bd0787e5dda5525d3b2",
+      "source_id": "crn_583f90f9872043945e9becac_003-df77f2386bfa",
+      "status": "success",
+      "total_energy_ev": -89.28324699401855,
+      "wall_seconds": 0.5258502811193466
+    },
+    "eos": {
+      "bulk_modulus_gpa": 211.531385068542,
+      "config": {
+        "equilibrium_volume_tolerance_ratio": 0.04,
+        "fit_rmse_max_ev_atom": 0.01,
+        "fmax_ev_ang": 0.03,
+        "max_ionic_steps": 300,
+        "n_points": 7,
+        "volume_max_ratio": 1.06,
+        "volume_min_ratio": 0.94
+      },
+      "equilibrium_volume_ang3": 115.60869339813179,
+      "error": null,
+      "fit_max_abs_residual_ev_atom": 0.00025488987767658956,
+      "fit_quality_pass": true,
+      "fit_rmse_ev_atom": 0.00013801656239133264,
+      "ionic_converged": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "ionic_steps": [
+        11,
+        11,
+        4,
+        0,
+        9,
+        12,
+        19
+      ],
+      "minimum_energy_ev": -89.28365381260315,
+      "point_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "point_max_force_ev_ang": [
+        0.02472597029473576,
+        0.022363097744110754,
+        0.02788353189496812,
+        0.027174826940087108,
+        0.028556640807202122,
+        0.02645364399217791,
+        0.02120685919347081
+      ],
+      "point_runtime_seconds": [
+        0.2539231888949871,
+        0.2534687723964453,
+        0.10841006599366665,
+        0.025091703981161118,
+        0.24584736581891775,
+        0.3216982977464795,
+        0.4937531650066376
+      ],
+      "pressure_derivative": 3.695189200781827,
+      "runtime_seconds": 1.7042818302288651,
+      "sampled_volumes_ang3": [
+        108.85630010992182,
+        111.17239160162227,
+        113.48848309332269,
+        115.80457458502316,
+        118.12066607672362,
+        120.43675756842401,
+        122.75284906012457
+      ],
+      "status": "success",
+      "total_energies_ev": [
+        -88.99778366088867,
+        -89.16421890258789,
+        -89.25662040710449,
+        -89.28324699401855,
+        -89.25121307373047,
+        -89.15627479553223,
+        -89.01922225952148
+      ]
+    },
+    "formula": "Ti3BN",
+    "hull_sensitivity": {
+      "expanded_all": {
+        "allowed_convergence_step_limits": [
+          300,
+          900
+        ],
+        "approximate": true,
+        "below_reference_hull": false,
+        "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 113,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "B": 14,
+            "B-N": 19,
+            "B-N-Ti": 4,
+            "B-Ti": 11,
+            "N": 26,
+            "N-Ti": 27,
+            "Ti": 12
+          }
+        },
+        "coverage_status": "evaluated_selected_local_reference_set",
+        "decomposition": [
+          {
+            "atomic_fraction": 0.4,
+            "cache_key": "b7ba2cc766fb95c3527bdd78f6f41512c0b1f054d95c2fc994d14216ff52b4ff",
+            "formula": "Ti4 B4",
+            "formula_units_per_candidate_cell": 0.5,
+            "reference_id": "mp-7857-GGA"
+          },
+          {
+            "atomic_fraction": 0.6000000000000001,
+            "cache_key": "69220acb2d9ed255f8366d7389ae4d65d339793c012a71502886eaac474237cf",
+            "formula": "Ti4 N2",
+            "formula_units_per_candidate_cell": 1.0000000000000002,
+            "reference_id": "mp-8282-GGA"
+          }
+        ],
+        "energy_above_hull_ev_atom": 0.007432174682618253,
+        "error": null,
+        "failed_or_missing_references": 11,
+        "missing_elemental_terminals": [],
+        "model_stable_reference_ids": [
+          "mp-1025170-GGA",
+          "mp-1145-GGA",
+          "mp-1187591-GGA",
+          "mp-22046-GGA",
+          "mp-492-GGA",
+          "mp-6985-GGA",
+          "mp-7857-GGA",
+          "mp-8282-GGA",
+          "mp-984-GGA",
+          "msft-2023063000033025685921959804-GGA",
+          "msft-2023070122591128777717492232-GGA",
+          "msft-2023070301283022465711419548-GGA",
+          "msft-2023070305075158254914956346-GGA",
+          "msft-2023072612414690394116637644-GGA"
+        ],
+        "reference_hull_version": "f058d6f97c955d1b66b177073ba98cad1cfa6a7c48da9a6e1582466ebc8ced70",
+        "signed_reference_hull_distance_ev_atom": 0.007432174682618253,
+        "valid": true
+      }
+    },
+    "missing": [
+      "near_hull_local"
+    ],
+    "novelty_collision_ids": [],
+    "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/physical/583f90f9872043945e9becac12b290615ed95fb42c7f6763a62e6589f90e67db/generation/candidate_pool/crn_583f90f9872043945e9becac_003-df77f2386bfa.cif",
+    "original_cif_sha256": "df77f2386bfabee688242197051f095c1040751428a11e18609f2626ac2d2b9a",
+    "provisional": true,
+    "stability_interpretation": {
+      "lower_bound_ev_atom": 0.007432174682618253,
+      "pass": null,
+      "reason": "potential near-hull candidate but required reference calculations missing or unconverged"
+    },
+    "status": "unresolved",
+    "sunp": null
+  },
+  {
+    "attempt": 4,
+    "backend": "chgnet",
+    "candidate_id": "crn_583f90f9872043945e9becac_002-9a14f89e51be",
+    "chemical_system": "B-N-Ti",
+    "components": {
+      "bulk_modulus": false,
+      "element": true,
+      "near_hull_local": null,
+      "novel": true,
+      "unique": true
+    },
+    "energy_record": {
+      "cache_hit": false,
+      "cache_key": "7d34d768266e0b4c644c03b8f665f6058c8e3e6e74c099642d6a06ab084e2965",
+      "calculation_identity": {
+        "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+        "model": {
+          "ase_version": "3.25.0",
+          "backend": "chgnet",
+          "calculator": "CHGNetCalculator default",
+          "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+          "device": "cuda:0",
+          "package_version": "0.4.2",
+          "torch_version": "2.7.1+cu128"
+        },
+        "relaxation": {
+          "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "optimizer": "ASE FIRE default"
+        }
+      },
+      "composition": {
+        "B": 1.0,
+        "N": 5.0,
+        "Ti": 9.0
+      },
+      "energy_per_atom_ev": -9.391263008117676,
+      "error": null,
+      "gpu_compute_seconds": null,
+      "input_structure_sha256": "12699d2f254bb4d8d17df9323f0c9ed148e725989c2a4252e5dbab1e26a0c4bc",
+      "num_atoms": 15,
+      "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+      "relaxation_result": {
+        "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+        "converged": true,
+        "max_atomic_force_ev_ang": 0.02697279490530491,
+        "max_filter_force_ev_ang": 0.026991237034649954,
+        "runtime_seconds": 1.3861192390322685,
+        "steps": 25,
+        "stress_ev_ang3": [
+          -0.001748136361129582,
+          0.0015613475115969777,
+          -8.907554001780227e-05,
+          -0.0010310651268810034,
+          -0.0003821734571829438,
+          0.00020909597515128553
+        ],
+        "total_energy_ev": -140.86894512176514,
+        "volume_ang3": 174.23034700127315
+      },
+      "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/energy_cache/7d34d768266e0b4c644c03b8f665f6058c8e3e6e74c099642d6a06ab084e2965/relaxed.cif",
+      "relaxed_cif_sha256": "7899a74abbfc69577652f3a52aecd3b24a3bbdf5bad30ec7d88ed100defa97be",
+      "source_id": "crn_583f90f9872043945e9becac_002-9a14f89e51be",
+      "status": "success",
+      "total_energy_ev": -140.86894512176514,
+      "wall_seconds": 1.388025258667767
+    },
+    "eos": {
+      "bulk_modulus_gpa": 187.24778464205744,
+      "config": {
+        "equilibrium_volume_tolerance_ratio": 0.04,
+        "fit_rmse_max_ev_atom": 0.01,
+        "fmax_ev_ang": 0.03,
+        "max_ionic_steps": 300,
+        "n_points": 7,
+        "volume_max_ratio": 1.06,
+        "volume_min_ratio": 0.94
+      },
+      "equilibrium_volume_ang3": 174.142853605861,
+      "error": null,
+      "fit_max_abs_residual_ev_atom": 0.00013648823547593263,
+      "fit_quality_pass": true,
+      "fit_rmse_ev_atom": 8.47564292999281e-05,
+      "ionic_converged": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "ionic_steps": [
+        21,
+        11,
+        10,
+        0,
+        9,
+        13,
+        24
+      ],
+      "minimum_energy_ev": -140.87100379682715,
+      "point_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "point_max_force_ev_ang": [
+        0.026432319503024767,
+        0.027712134328125863,
+        0.02903860843730094,
+        0.026953604931469026,
+        0.029073707794277086,
+        0.02578202041385811,
+        0.0280926524513956
+      ],
+      "point_runtime_seconds": [
+        0.4925944088026881,
+        0.2503259275108576,
+        0.4396922970190644,
+        0.019822129048407078,
+        0.19310861267149448,
+        0.270483179949224,
+        0.4757424294948578
+      ],
+      "pressure_derivative": 6.171129124351028,
+      "runtime_seconds": 2.1441870415583253,
+      "sampled_volumes_ang3": [
+        163.7765261935565,
+        167.26113313384508,
+        170.74574007413347,
+        174.23034701442205,
+        177.7149539547105,
+        181.19956089499883,
+        184.6841678352871
+      ],
+      "status": "success",
+      "total_energies_ev": [
+        -140.45279502868652,
+        -140.69797039031982,
+        -140.8298921585083,
+        -140.8689308166504,
+        -140.8311367034912,
+        -140.72017192840576,
+        -140.54640769958496
+      ]
+    },
+    "formula": "Ti9BN5",
+    "hull_sensitivity": {
+      "expanded_all": {
+        "allowed_convergence_step_limits": [
+          300,
+          900
+        ],
+        "approximate": true,
+        "below_reference_hull": false,
+        "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 113,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "B": 14,
+            "B-N": 19,
+            "B-N-Ti": 4,
+            "B-Ti": 11,
+            "N": 26,
+            "N-Ti": 27,
+            "Ti": 12
+          }
+        },
+        "coverage_status": "evaluated_selected_local_reference_set",
+        "decomposition": [
+          {
+            "atomic_fraction": 0.33333333333333304,
+            "cache_key": "b27e7e8e9cd4480b1f4b5b20e1fc741afdb6adcd79ab07696568e8f20b4e62e2",
+            "formula": "Ti6 N4",
+            "formula_units_per_candidate_cell": 0.49999999999999956,
+            "reference_id": "mp-1187591-GGA"
+          },
+          {
+            "atomic_fraction": 0.26666666666666666,
+            "cache_key": "d1aebc0134aa9038c38006a9eea2210ece51f97cf8b74f1b19697406eb577443",
+            "formula": "Ti4 B2 N2",
+            "formula_units_per_candidate_cell": 0.5,
+            "reference_id": "msft-2023070301283022465711419548-GGA"
+          },
+          {
+            "atomic_fraction": 0.40000000000000036,
+            "cache_key": "69220acb2d9ed255f8366d7389ae4d65d339793c012a71502886eaac474237cf",
+            "formula": "Ti4 N2",
+            "formula_units_per_candidate_cell": 1.0000000000000009,
+            "reference_id": "mp-8282-GGA"
+          }
+        ],
+        "energy_above_hull_ev_atom": 0.05091431935628421,
+        "error": null,
+        "failed_or_missing_references": 11,
+        "missing_elemental_terminals": [],
+        "model_stable_reference_ids": [
+          "mp-1025170-GGA",
+          "mp-1145-GGA",
+          "mp-1187591-GGA",
+          "mp-22046-GGA",
+          "mp-492-GGA",
+          "mp-6985-GGA",
+          "mp-7857-GGA",
+          "mp-8282-GGA",
+          "mp-984-GGA",
+          "msft-2023063000033025685921959804-GGA",
+          "msft-2023070122591128777717492232-GGA",
+          "msft-2023070301283022465711419548-GGA",
+          "msft-2023070305075158254914956346-GGA",
+          "msft-2023072612414690394116637644-GGA"
+        ],
+        "reference_hull_version": "f058d6f97c955d1b66b177073ba98cad1cfa6a7c48da9a6e1582466ebc8ced70",
+        "signed_reference_hull_distance_ev_atom": 0.05091431935628421,
+        "valid": true
+      }
+    },
+    "novelty_collision_ids": [],
+    "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77002/linucb/physical/583f90f9872043945e9becac12b290615ed95fb42c7f6763a62e6589f90e67db/generation/candidate_pool/crn_583f90f9872043945e9becac_002-9a14f89e51be.cif",
+    "original_cif_sha256": "9a14f89e51be9a8a8beb0b30821f4b0505b3a80ca4915e36f9fefd934b387994",
+    "provisional": true,
+    "rejections": [
+      "bulk_modulus"
+    ],
+    "stability_interpretation": {
+      "lower_bound_ev_atom": 0.05091431935628421,
+      "pass": null,
+      "reason": "potential near-hull candidate but required reference calculations missing or unconverged"
+    },
+    "status": "non_hit",
+    "sunp": false
+  }
+]

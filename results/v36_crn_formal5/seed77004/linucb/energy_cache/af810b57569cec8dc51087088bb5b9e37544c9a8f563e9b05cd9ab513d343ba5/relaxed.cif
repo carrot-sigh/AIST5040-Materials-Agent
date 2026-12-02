@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ti7B2N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.09360893
+_cell_length_b   5.38798180
+_cell_length_c   8.45624462
+_cell_angle_alpha   97.71223833
+_cell_angle_beta   89.99614205
+_cell_angle_gamma   106.69112245
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti7B2N
+_chemical_formula_sum   'Ti7 B2 N1'
+_cell_volume   133.68138628
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.18923669  1.00041808  0.08338825  1
+  Ti  Ti1  1  0.63973118  0.90166420  0.34326113  1
+  Ti  Ti2  1  0.91452271  0.45116531  0.21354972  1
+  Ti  Ti3  1  0.60058383  0.82329530  0.81633586  1
+  Ti  Ti4  1  0.88707100  0.39645522  0.88269751  1
+  Ti  Ti5  1  0.22823131  0.07846140  0.61017332  1
+  Ti  Ti6  1  0.94216255  0.50610321  0.54435397  1
+  B  B7  1  0.30988959  0.24194042  0.35864859  1
+  B  B8  1  0.51905779  0.66010921  0.06805833  1
+  N  N9  1  0.41415401  0.45036314  0.71355954  1

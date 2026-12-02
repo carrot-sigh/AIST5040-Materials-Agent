@@ -1,0 +1,38 @@
+{
+  "condition": "Rules",
+  "contract": true,
+  "contract_issues": [],
+  "ending": "report_submitted",
+  "ledger": {
+    "caps": {
+      "chgnet": 0,
+      "generation": 0,
+      "mattersim": 0
+    },
+    "chgnet": 0,
+    "exact_cache_hits": 0,
+    "generation": 0,
+    "ledger_ref": "ledger_974ad8d4b9960faebcfb",
+    "mattersim": 0,
+    "new_chgnet": 0,
+    "new_generation": 0,
+    "new_mattersim": 0,
+    "new_single_point": 0,
+    "outer_decisions": 0,
+    "single_point": 0,
+    "tool_calls": 3,
+    "unused_chgnet": 0,
+    "unused_mattersim": 0
+  },
+  "logical_calls": [],
+  "logical_execute": true,
+  "reached_checkpoint": true,
+  "report_exists": true,
+  "revision": null,
+  "science_issues": [],
+  "scientific": true,
+  "scorable": true,
+  "status": "submitted",
+  "strict": true,
+  "submitted": true
+}

@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       BTi2N
+_chemical_formula_sum              "B1 Ti2 N1"
+_cell_length_a       3.014850617496222
+_cell_length_b       3.016224627400429
+_cell_length_c       5.749485015869141
+_cell_angle_alpha    74.88113882810356
+_cell_angle_beta     74.86232826954519
+_cell_angle_gamma    60.07549639209567
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  B   B1        1.0  0.6089671850204469  0.3039325773715973  0.3712369799613952  1.0000
+  Ti  Ti1       1.0  0.1812949180603028  0.8758089542388915  0.6561689972877502  1.0000
+  Ti  Ti2       1.0  0.3704416751861572  0.06310086697340012  0.09004195034503937  1.0000
+  N   N1        1.0  0.942804217338562  0.6369425654411316  0.3737226724624633  1.0000

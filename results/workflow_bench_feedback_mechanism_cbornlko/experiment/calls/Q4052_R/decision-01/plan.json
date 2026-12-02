@@ -1,0 +1,59 @@
+{
+  "entry_step": "report_agreement",
+  "revision": 2,
+  "schema_version": "1",
+  "steps": [
+    {
+      "args": {
+        "report": {
+          "archive_assessment": {
+            "kind": "literal",
+            "value": "backend_agreement"
+          },
+          "archive_facts": {
+            "field": "archive_facts",
+            "kind": "ref",
+            "step_id": "inspect_archive"
+          },
+          "candidate_findings": {
+            "field": "visible_findings",
+            "kind": "ref",
+            "step_id": "inspect_archive"
+          },
+          "claims": null,
+          "coverage_performance": null,
+          "disposition": {
+            "kind": "literal",
+            "value": "completed"
+          },
+          "evidence_refs": {
+            "field": "evidence_refs",
+            "kind": "ref",
+            "step_id": "inspect_archive"
+          },
+          "interpreted_request_ref": {
+            "field": "interpreted_request_ref",
+            "kind": "ref",
+            "step_id": "register"
+          },
+          "limitations": null,
+          "missingness": {
+            "field": "archive_missingness",
+            "kind": "ref",
+            "step_id": "inspect_archive"
+          },
+          "run_ref": null,
+          "unsupported_items": null,
+          "unsupported_modalities": null
+        }
+      },
+      "id": "report_agreement",
+      "on_status": {
+        "ok": "$stop"
+      },
+      "otherwise": "$stop",
+      "tool": "build_report"
+    }
+  ],
+  "task_id": "Q4052"
+}

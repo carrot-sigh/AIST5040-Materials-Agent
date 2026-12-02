@@ -1,0 +1,29 @@
+{
+  "candidate_sha256": "d92dd7c3cca705221642e818d6b47ad9c886e30effdcf1f5fdc4886a5ca77d6e",
+  "cases_qualified": 6,
+  "completed_at_hkt": "2026-12-02T14:34:50.179387+08:00",
+  "conditions_planned": 24,
+  "contract_scores": null,
+  "experimental_executions": 0,
+  "experimental_model_decisions": 0,
+  "experimental_pairs": 0,
+  "freeze_receipt": null,
+  "gpu_runs": 0,
+  "historical_protection": {
+    "count": 281326,
+    "digest": "91fcd1b6483f33907290a055d6cefeed8c930fdeb2a2e1a795006f36d934ea7d",
+    "scope": "frozen CLI protected(), excluding only this supplement directory",
+    "unchanged": true
+  },
+  "human_confirmation": null,
+  "mixroute_calls": 0,
+  "model_tokens": null,
+  "new_physical_compute": 0,
+  "per_case_fixture_assertions": 226,
+  "preparation_hours_limit": 4,
+  "preparation_started_hkt": "2026-12-02T14:10:00+08:00",
+  "review_model_decisions": 0,
+  "science_scores": null,
+  "stage": "awaiting_actual_human_confirmation",
+  "strict_scores": null
+}

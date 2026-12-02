@@ -1,0 +1,21 @@
+{
+  "actual_generated_count": 16,
+  "checkpoint_config_sha256": "41dd8cdbeed13c13b2dcfa9d6657b79be3bf9c738bad75c57a6b40f9c948e73d",
+  "checkpoint_sha256": "50d4a51b109b178db98de82849d0ad14397b663526b2387caee3a643f27e326a",
+  "config": {
+    "batch_size": 16,
+    "candidate_prefix": "crn_a97d3501cd6eda46ae6dcda2",
+    "checkpoint_name": "chemical_system_energy_above_hull",
+    "chemical_system": "B-C-Ti",
+    "generation_budget": 16,
+    "guidance_factor": 2.0,
+    "seed": 698143776,
+    "target_hull_ev_atom": 0.05
+  },
+  "effective_batch_size": 16,
+  "gpu_compute_seconds": null,
+  "num_batches": 1,
+  "status": "success",
+  "synthetic": false,
+  "wall_seconds": 100.5517024602741
+}

@@ -1,0 +1,34 @@
+{
+  "condition": "F",
+  "contract": false,
+  "error": "invalid_public_plan",
+  "ledger": {
+    "caps": {
+      "chgnet": 0,
+      "generation": 0,
+      "mattersim": 0
+    },
+    "chgnet": 0,
+    "exact_cache_hits": 0,
+    "generation": 0,
+    "ledger_ref": "ledger_55c210483bab73bb1e3b",
+    "mattersim": 0,
+    "new_chgnet": 0,
+    "new_generation": 0,
+    "new_mattersim": 0,
+    "new_single_point": 0,
+    "outer_decisions": 1,
+    "single_point": 0,
+    "tool_calls": 1,
+    "unused_chgnet": 0,
+    "unused_mattersim": 0
+  },
+  "logical_calls": [
+    "Q5931_initial"
+  ],
+  "logical_execute": false,
+  "scientific": null,
+  "scorable": true,
+  "status": "method_failure",
+  "strict": false
+}

@@ -1,0 +1,16 @@
+{
+  "evaluation_eligible": true,
+  "evaluation_failure": null,
+  "evaluation_status": "completed",
+  "method": "linucb",
+  "pair_status": "not_applicable",
+  "primary_endpoints": {
+    "conservative_sunp": null,
+    "operational_nAUC": 0.4852941176470588,
+    "operational_sunp": 6
+  },
+  "seal_status": "sealed",
+  "search_failure": null,
+  "search_status": "completed",
+  "seed": 77002
+}

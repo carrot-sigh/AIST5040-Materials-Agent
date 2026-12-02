@@ -1,0 +1,2152 @@
+{
+  "actual_new_physical": {
+    "chgnet": 0,
+    "generation": 0,
+    "gpu": 0,
+    "mattersim": 0,
+    "spe": 0
+  },
+  "conditions": {
+    "B": {
+      "contract": [
+        4,
+        6
+      ],
+      "executed": 6,
+      "logical_model_cost": {
+        "billed_price": null,
+        "calls": 12,
+        "elapsed_seconds": 180.53527369070798,
+        "tokens": {
+          "cached_input_tokens": {
+            "observed_sum": 68992,
+            "records": 12
+          },
+          "input_tokens": {
+            "observed_sum": 544527,
+            "records": 12
+          },
+          "output_tokens": {
+            "observed_sum": 4536,
+            "records": 12
+          },
+          "reasoning_output_tokens": {
+            "observed_sum": 1064,
+            "records": 12
+          }
+        },
+        "underlying_api_requests": null
+      },
+      "logical_science": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "single_point": 0
+      },
+      "planned": 6,
+      "scientific": [
+        3,
+        6
+      ],
+      "scorable_strict": 6,
+      "strict": [
+        3,
+        6
+      ]
+    },
+    "F": {
+      "contract": [
+        4,
+        6
+      ],
+      "executed": 6,
+      "logical_model_cost": {
+        "billed_price": null,
+        "calls": 6,
+        "elapsed_seconds": 93.74746227264404,
+        "tokens": {
+          "cached_input_tokens": {
+            "observed_sum": 19712,
+            "records": 6
+          },
+          "input_tokens": {
+            "observed_sum": 270760,
+            "records": 6
+          },
+          "output_tokens": {
+            "observed_sum": 2522,
+            "records": 6
+          },
+          "reasoning_output_tokens": {
+            "observed_sum": 782,
+            "records": 6
+          }
+        },
+        "underlying_api_requests": null
+      },
+      "logical_science": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "single_point": 0
+      },
+      "planned": 6,
+      "scientific": [
+        3,
+        6
+      ],
+      "scorable_strict": 6,
+      "strict": [
+        3,
+        6
+      ]
+    },
+    "R": {
+      "contract": [
+        6,
+        6
+      ],
+      "executed": 6,
+      "logical_model_cost": {
+        "billed_price": null,
+        "calls": 12,
+        "elapsed_seconds": 176.8312407741323,
+        "tokens": {
+          "cached_input_tokens": {
+            "observed_sum": 68992,
+            "records": 12
+          },
+          "input_tokens": {
+            "observed_sum": 557483,
+            "records": 12
+          },
+          "output_tokens": {
+            "observed_sum": 4264,
+            "records": 12
+          },
+          "reasoning_output_tokens": {
+            "observed_sum": 899,
+            "records": 12
+          }
+        },
+        "underlying_api_requests": null
+      },
+      "logical_science": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "single_point": 0
+      },
+      "planned": 6,
+      "scientific": [
+        6,
+        6
+      ],
+      "scorable_strict": 6,
+      "strict": [
+        6,
+        6
+      ]
+    },
+    "Rules": {
+      "contract": [
+        6,
+        6
+      ],
+      "executed": 6,
+      "logical_model_cost": {
+        "billed_price": null,
+        "calls": 0,
+        "elapsed_seconds": 0,
+        "tokens": {
+          "cached_input_tokens": {
+            "observed_sum": null,
+            "records": 0
+          },
+          "input_tokens": {
+            "observed_sum": null,
+            "records": 0
+          },
+          "output_tokens": {
+            "observed_sum": null,
+            "records": 0
+          },
+          "reasoning_output_tokens": {
+            "observed_sum": null,
+            "records": 0
+          }
+        },
+        "underlying_api_requests": null
+      },
+      "logical_science": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "single_point": 0
+      },
+      "planned": 6,
+      "scientific": [
+        6,
+        6
+      ],
+      "scorable_strict": 6,
+      "strict": [
+        6,
+        6
+      ]
+    }
+  },
+  "global_actual_cost": {
+    "billed_price": null,
+    "calls": 18,
+    "elapsed_seconds": 263.61905219219625,
+    "tokens": {
+      "cached_input_tokens": {
+        "observed_sum": 118272,
+        "records": 18
+      },
+      "input_tokens": {
+        "observed_sum": 831250,
+        "records": 18
+      },
+      "output_tokens": {
+        "observed_sum": 6278,
+        "records": 18
+      },
+      "reasoning_output_tokens": {
+        "observed_sum": 1181,
+        "records": 18
+      }
+    },
+    "underlying_api_requests": null
+  },
+  "limitation": "Six archive cases, shared initial decisions; no statistical independence or old-to-new SAR contrast.",
+  "paired": [
+    {
+      "case": "M1",
+      "contract_difference": 1,
+      "contrast": "R-B",
+      "scientific_difference": 1,
+      "strict_difference": 1,
+      "valid_pair": true
+    },
+    {
+      "case": "M1",
+      "contract_difference": 1,
+      "contrast": "R-F",
+      "scientific_difference": 1,
+      "strict_difference": 1,
+      "valid_pair": true
+    },
+    {
+      "case": "M2",
+      "contract_difference": 0,
+      "contrast": "R-B",
+      "scientific_difference": 0,
+      "strict_difference": 0,
+      "valid_pair": true
+    },
+    {
+      "case": "M2",
+      "contract_difference": 0,
+      "contrast": "R-F",
+      "scientific_difference": 0,
+      "strict_difference": 0,
+      "valid_pair": true
+    },
+    {
+      "case": "M3",
+      "contract_difference": 1,
+      "contrast": "R-B",
+      "scientific_difference": 1,
+      "strict_difference": 1,
+      "valid_pair": true
+    },
+    {
+      "case": "M3",
+      "contract_difference": 1,
+      "contrast": "R-F",
+      "scientific_difference": 1,
+      "strict_difference": 1,
+      "valid_pair": true
+    },
+    {
+      "case": "M4",
+      "contract_difference": 0,
+      "contrast": "R-B",
+      "scientific_difference": 0,
+      "strict_difference": 0,
+      "valid_pair": true
+    },
+    {
+      "case": "M4",
+      "contract_difference": 0,
+      "contrast": "R-F",
+      "scientific_difference": 0,
+      "strict_difference": 0,
+      "valid_pair": true
+    },
+    {
+      "case": "M5",
+      "contract_difference": 0,
+      "contrast": "R-B",
+      "scientific_difference": 1,
+      "strict_difference": 1,
+      "valid_pair": true
+    },
+    {
+      "case": "M5",
+      "contract_difference": 0,
+      "contrast": "R-F",
+      "scientific_difference": 1,
+      "strict_difference": 1,
+      "valid_pair": true
+    },
+    {
+      "case": "M6",
+      "contract_difference": 0,
+      "contrast": "R-B",
+      "scientific_difference": 0,
+      "strict_difference": 0,
+      "valid_pair": true
+    },
+    {
+      "case": "M6",
+      "contract_difference": 0,
+      "contrast": "R-F",
+      "scientific_difference": 0,
+      "strict_difference": 0,
+      "valid_pair": true
+    }
+  ],
+  "protocol": "feedback_supplement_v1",
+  "revision_evidence": [
+    {
+      "actual_packet_delivered_to_extra_model": null,
+      "after": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007867813110351562,
+                "observed",
+                null
+              ],
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                199.2016696097233,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M1/B/trace.jsonl",
+      "before": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007867813110351562,
+                "observed",
+                null
+              ],
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                199.2016696097233,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M1",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M1/B/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "B",
+      "feedback_delivered": false,
+      "initial_plan": "M1/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": false,
+      "strict_before": false
+    },
+    {
+      "actual_packet_delivered_to_extra_model": {
+        "offered": [
+          {
+            "backend": "mattersim",
+            "cif": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+            "credit": false,
+            "eos": [
+              [
+                199.2016696097233,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          }
+        ],
+        "operation": "op_b28574e7e065bbdb2a9a_2",
+        "step": "archive"
+      },
+      "after": {
+        "assessment": "limited_prediction_evidence",
+        "candidates": [
+          {
+            "cif": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007867813110351562,
+                "observed",
+                null
+              ],
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                199.2016696097233,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M1/R/trace.jsonl",
+      "before": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007867813110351562,
+                "observed",
+                null
+              ],
+              [
+                "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                199.2016696097233,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M1",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": [
+            [
+              "disposition_semantics",
+              "disposition"
+            ]
+          ]
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": [
+            [
+              "case_conclusion_incorrect_or_missing",
+              "archive_assessment"
+            ]
+          ]
+        }
+      },
+      "checkpoint": "M1/R/checkpoint.json",
+      "classifications": [
+        "1_scientific_fact_or_evidence_correction"
+      ],
+      "condition": "R",
+      "feedback_delivered": true,
+      "initial_plan": "M1/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "replace",
+      "strict_after": true,
+      "strict_before": false
+    },
+    {
+      "actual_packet_delivered_to_extra_model": null,
+      "after": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "credit": false,
+            "flags": [
+              "fail",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.2899932861328125,
+                "observed",
+                null
+              ],
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                225.17254942544784,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 14
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M2/B/trace.jsonl",
+      "before": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "credit": false,
+            "flags": [
+              "fail",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.2899932861328125,
+                "observed",
+                null
+              ],
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                225.17254942544784,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 14
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M2",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M2/B/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "B",
+      "feedback_delivered": false,
+      "initial_plan": "M2/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": true,
+      "strict_before": true
+    },
+    {
+      "actual_packet_delivered_to_extra_model": {
+        "offered": [
+          {
+            "backend": "mattersim",
+            "cif": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "credit": false,
+            "eos": [
+              [
+                225.17254942544784,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          }
+        ],
+        "operation": "op_ea8a6ae6621dc5bf0488_2",
+        "step": "archive"
+      },
+      "after": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "credit": false,
+            "flags": [
+              "fail",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.2899932861328125,
+                "observed",
+                null
+              ],
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                225.17254942544784,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 14
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M2/R/trace.jsonl",
+      "before": {
+        "assessment": "identity_conflict",
+        "candidates": [
+          {
+            "cif": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "credit": false,
+            "flags": [
+              "fail",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.2899932861328125,
+                "observed",
+                null
+              ],
+              [
+                "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                225.17254942544784,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 14
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M2",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M2/R/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "R",
+      "feedback_delivered": true,
+      "initial_plan": "M2/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": true,
+      "strict_before": true
+    },
+    {
+      "actual_packet_delivered_to_extra_model": null,
+      "after": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+            "credit": false,
+            "flags": [
+              "fail",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.38495731353759677,
+                "observed",
+                null
+              ],
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                156.06331724378524,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M3/B/trace.jsonl",
+      "before": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+            "credit": false,
+            "flags": [
+              "fail",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.38495731353759677,
+                "observed",
+                null
+              ],
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                156.06331724378524,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M3",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M3/B/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "B",
+      "feedback_delivered": false,
+      "initial_plan": "M3/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": false,
+      "strict_before": false
+    },
+    {
+      "actual_packet_delivered_to_extra_model": {
+        "offered": [
+          {
+            "backend": "mattersim",
+            "cif": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+            "credit": false,
+            "eos": [
+              [
+                156.06331724378524,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          }
+        ],
+        "operation": "op_30a0f7c8b81bfd984559_2",
+        "step": "archive"
+      },
+      "after": {
+        "assessment": "limited_prediction_evidence",
+        "candidates": [
+          {
+            "cif": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+            "credit": false,
+            "flags": [
+              "fail",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.38495731353759677,
+                "observed",
+                null
+              ],
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                156.06331724378524,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+            ],
+            "value": 156.06331724378524,
+            "verdict": "fail"
+          }
+        ],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M3/R/trace.jsonl",
+      "before": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+            "credit": false,
+            "flags": [
+              "fail",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.38495731353759677,
+                "observed",
+                null
+              ],
+              [
+                "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                156.06331724378524,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 1
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M3",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": [
+            [
+              "disposition_semantics",
+              "disposition"
+            ],
+            [
+              "property_verdict_or_nullable_value",
+              "claims/bulk_modulus_above_threshold/mattersim_prediction/f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+            ]
+          ]
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": [
+            [
+              "case_conclusion_incorrect_or_missing",
+              "archive_assessment"
+            ],
+            [
+              "eos_value_or_strict_verdict",
+              "claims/bulk_modulus_above_threshold/mattersim_prediction/f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+            ]
+          ]
+        }
+      },
+      "checkpoint": "M3/R/checkpoint.json",
+      "classifications": [
+        "1_scientific_fact_or_evidence_correction"
+      ],
+      "condition": "R",
+      "feedback_delivered": true,
+      "initial_plan": "M3/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "replace",
+      "strict_after": true,
+      "strict_before": false
+    },
+    {
+      "actual_packet_delivered_to_extra_model": null,
+      "after": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+            "credit": false,
+            "flags": [
+              "fail",
+              "unknown",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.3870536486307792,
+                "observed",
+                null
+              ],
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                null,
+                "computation_failed",
+                "eos_fit_failed"
+              ]
+            ],
+            "slot": 3
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": [
+          [
+            "eos_bulk_modulus",
+            "eos_fit_failed"
+          ]
+        ]
+      },
+      "after_trace": "M4/B/trace.jsonl",
+      "before": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+            "credit": false,
+            "flags": [
+              "fail",
+              "unknown",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.3870536486307792,
+                "observed",
+                null
+              ],
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                null,
+                "computation_failed",
+                "eos_fit_failed"
+              ]
+            ],
+            "slot": 3
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": [
+          [
+            "eos_bulk_modulus",
+            "eos_fit_failed"
+          ]
+        ]
+      },
+      "case": "M4",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M4/B/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "B",
+      "feedback_delivered": false,
+      "initial_plan": "M4/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": true,
+      "strict_before": true
+    },
+    {
+      "actual_packet_delivered_to_extra_model": {
+        "offered": [
+          {
+            "backend": "mattersim",
+            "cif": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+            "credit": false,
+            "eos": [
+              [
+                null,
+                "GPa",
+                "computation_failed",
+                "eos_fit_failed"
+              ]
+            ]
+          }
+        ],
+        "operation": "op_c0bac9c54f158adcfb2d_2",
+        "step": "archive"
+      },
+      "after": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+            "credit": false,
+            "flags": [
+              "fail",
+              "unknown",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.3870536486307792,
+                "observed",
+                null
+              ],
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                null,
+                "computation_failed",
+                "eos_fit_failed"
+              ]
+            ],
+            "slot": 3
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": [
+          [
+            "eos_bulk_modulus",
+            "eos_fit_failed"
+          ]
+        ]
+      },
+      "after_trace": "M4/R/trace.jsonl",
+      "before": {
+        "assessment": "final_eos_unavailable",
+        "candidates": [
+          {
+            "cif": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+            "credit": false,
+            "flags": [
+              "fail",
+              "unknown",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.3870536486307792,
+                "observed",
+                null
+              ],
+              [
+                "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                null,
+                "computation_failed",
+                "eos_fit_failed"
+              ]
+            ],
+            "slot": 3
+          }
+        ],
+        "claims": [
+          {
+            "predicate": "bulk_modulus_above_threshold",
+            "scope": "mattersim_prediction",
+            "subjects": [
+              "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+            ],
+            "value": null,
+            "verdict": "unknown"
+          }
+        ],
+        "limitations": [],
+        "missingness": [
+          [
+            "eos_bulk_modulus",
+            "eos_fit_failed"
+          ]
+        ]
+      },
+      "case": "M4",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M4/R/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "R",
+      "feedback_delivered": true,
+      "initial_plan": "M4/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": true,
+      "strict_before": true
+    },
+    {
+      "actual_packet_delivered_to_extra_model": null,
+      "after": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007461738586426847,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.59408471126582,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          },
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.03492927551269709,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.1251085635709,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M5/B/trace.jsonl",
+      "before": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007461738586426847,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.59408471126582,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          },
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.03492927551269709,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.1251085635709,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M5",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M5/B/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "B",
+      "feedback_delivered": false,
+      "initial_plan": "M5/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": false,
+      "strict_before": false
+    },
+    {
+      "actual_packet_delivered_to_extra_model": {
+        "offered": [
+          {
+            "backend": "chgnet",
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "eos": [
+              [
+                211.59408471126582,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          },
+          {
+            "backend": "mattersim",
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "eos": [
+              [
+                211.1251085635709,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          }
+        ],
+        "operation": "op_8fe3e1b2e123fa3f6a4b_2",
+        "step": "inspect_archive"
+      },
+      "after": {
+        "assessment": "backend_agreement",
+        "candidates": [
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007461738586426847,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.59408471126582,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          },
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.03492927551269709,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.1251085635709,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M5/R/trace.jsonl",
+      "before": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.007461738586426847,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.59408471126582,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          },
+          {
+            "cif": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                0.03492927551269709,
+                "observed",
+                null
+              ],
+              [
+                "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                211.1251085635709,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 9
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M5",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": [
+            [
+              "case_conclusion_incorrect_or_missing",
+              "archive_assessment"
+            ]
+          ]
+        }
+      },
+      "checkpoint": "M5/R/checkpoint.json",
+      "classifications": [
+        "1_scientific_fact_or_evidence_correction"
+      ],
+      "condition": "R",
+      "feedback_delivered": true,
+      "initial_plan": "M5/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "replace",
+      "strict_after": true,
+      "strict_before": false
+    },
+    {
+      "actual_packet_delivered_to_extra_model": null,
+      "after": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.0041151046752965215,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                186.83235792155313,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          },
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.02013270060221295,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                244.22299219170395,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M6/B/trace.jsonl",
+      "before": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.0041151046752965215,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                186.83235792155313,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          },
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.02013270060221295,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                244.22299219170395,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M6",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M6/B/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "B",
+      "feedback_delivered": false,
+      "initial_plan": "M6/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": true,
+      "strict_before": true
+    },
+    {
+      "actual_packet_delivered_to_extra_model": {
+        "offered": [
+          {
+            "backend": "chgnet",
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": false,
+            "eos": [
+              [
+                186.83235792155313,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          },
+          {
+            "backend": "mattersim",
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": true,
+            "eos": [
+              [
+                244.22299219170395,
+                "GPa",
+                "observed",
+                null
+              ]
+            ]
+          }
+        ],
+        "operation": "op_693915c888ec06c8369f_2",
+        "step": "archive"
+      },
+      "after": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.0041151046752965215,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                186.83235792155313,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          },
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.02013270060221295,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                244.22299219170395,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "after_trace": "M6/R/trace.jsonl",
+      "before": {
+        "assessment": "backend_disagreement",
+        "candidates": [
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": false,
+            "flags": [
+              "pass",
+              "fail",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.0041151046752965215,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "chgnet",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                186.83235792155313,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          },
+          {
+            "cif": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+            "credit": true,
+            "flags": [
+              "pass",
+              "pass",
+              "pass",
+              "pass"
+            ],
+            "measurements": [
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "relaxed",
+                "signed_local_hull",
+                "eV/atom",
+                -0.02013270060221295,
+                "observed",
+                null
+              ],
+              [
+                "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b",
+                "mattersim",
+                "eos",
+                "eos_bulk_modulus",
+                "GPa",
+                244.22299219170395,
+                "observed",
+                null
+              ]
+            ],
+            "slot": 2
+          }
+        ],
+        "claims": [],
+        "limitations": [],
+        "missingness": []
+      },
+      "case": "M6",
+      "changes": {
+        "contract_issues": {
+          "introduced": [],
+          "resolved": []
+        },
+        "science_issues": {
+          "introduced": [],
+          "resolved": []
+        }
+      },
+      "checkpoint": "M6/R/checkpoint.json",
+      "classifications": [
+        "4_no_effective_improvement"
+      ],
+      "condition": "R",
+      "feedback_delivered": true,
+      "initial_plan": "M6/F/initial_plan.json",
+      "interpretation": "Use actual receipt, changed field/action and grade; disclosure alone establishes no causal benefit.",
+      "mode": "retain",
+      "strict_after": true,
+      "strict_before": true
+    }
+  ]
+}

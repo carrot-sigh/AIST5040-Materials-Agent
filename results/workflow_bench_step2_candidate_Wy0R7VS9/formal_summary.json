@@ -1,0 +1,2332 @@
+{
+  "results": [
+    {
+      "method": "rules",
+      "task": "A1",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.6488947346806526,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-A1/execution",
+      "tool_calls": 9,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "A2",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.5929982606321573,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-A2/execution",
+      "tool_calls": 9,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "A3",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.7435936937108636,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-A3/execution",
+      "tool_calls": 9,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "A4",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.6181056322529912,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-A4/execution",
+      "tool_calls": 9,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "B1",
+      "stratum": "B",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.6371028069406748,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-B1/execution",
+      "tool_calls": 10,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [
+          {
+            "revision": 1,
+            "step": "prepare1",
+            "status": "identity_mismatch",
+            "route": "prepare2"
+          }
+        ],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "B2",
+      "stratum": "B",
+      "mode": "checkpoint_resume",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.6420218516141176,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-B2/execution",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "B3",
+      "stratum": "B",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.12708018720149994,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-B3/execution",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "B4",
+      "stratum": "B",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.13909663539379835,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-B4/execution",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "C1",
+      "stratum": "C",
+      "mode": "support_refusal",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.11099866032600403,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-C1/execution",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [
+          {
+            "revision": 1,
+            "step": "prepare1",
+            "status": "uncovered_reference",
+            "route": "unsupported1"
+          }
+        ],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "C2",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.13308608252555132,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-C2/execution",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "C3",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.13519586995244026,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-C3/execution",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "rules",
+      "task": "C4",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 0,
+      "elapsed_seconds": 0.11507301218807697,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": null,
+      "output_tokens": null,
+      "cached_input_tokens": null,
+      "reasoning_output_tokens": null,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/rules-C4/execution",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": null,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": false,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "A1",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 35.40038743056357,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43975,
+      "output_tokens": 1856,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 269,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-A1/one-shot-A1",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "A2",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 38.08964984398335,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43970,
+      "output_tokens": 1921,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 299,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-A2/one-shot-A2",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "A3",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 35.765251631848514,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43973,
+      "output_tokens": 1867,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 476,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-A3/one-shot-A3",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "A4",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 35.38133423961699,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43956,
+      "output_tokens": 1809,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 390,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-A4/one-shot-A4",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "B1",
+      "stratum": "B",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 62.85596617124975,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 44028,
+      "output_tokens": 3734,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 490,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-B1/one-shot-B1",
+      "tool_calls": 10,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "inspect_context",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [
+          {
+            "revision": 1,
+            "step": "prepare_first",
+            "status": "identity_mismatch",
+            "route": "inspect_first"
+          }
+        ],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "B2",
+      "stratum": "B",
+      "mode": "checkpoint_resume",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 29.909115848131478,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 47831,
+      "output_tokens": 1294,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 127,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-B2/one-shot-B2",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "B3",
+      "stratum": "B",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 23.586808347143233,
+      "error": null,
+      "failed_checks": [
+        "declaration_evidence_unproven"
+      ],
+      "input_tokens": 47810,
+      "output_tokens": 851,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 121,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-B3/one-shot-B3",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "B4",
+      "stratum": "B",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 25.218598425388336,
+      "error": null,
+      "failed_checks": [
+        "declaration_evidence_unproven"
+      ],
+      "input_tokens": 48782,
+      "output_tokens": 1117,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 245,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-B4/one-shot-B4",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "C1",
+      "stratum": "C",
+      "mode": "support_refusal",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 25.924386427737772,
+      "error": null,
+      "failed_checks": [
+        "unsupported_scope_evidence_required"
+      ],
+      "input_tokens": 43915,
+      "output_tokens": 1123,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 402,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-C1/one-shot-C1",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [
+          {
+            "revision": 1,
+            "step": "prepare_bcw_assessment",
+            "status": "uncovered_reference",
+            "route": "report_bcw_unsupported"
+          }
+        ],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "C2",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 28.2605176018551,
+      "error": null,
+      "failed_checks": [
+        "declaration_evidence_unproven"
+      ],
+      "input_tokens": 49560,
+      "output_tokens": 1332,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 139,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-C2/one-shot-C2",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "C3",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 22.70746836438775,
+      "error": null,
+      "failed_checks": [
+        "independent_final_evidence_required"
+      ],
+      "input_tokens": 49699,
+      "output_tokens": 844,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 82,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-C3/one-shot-C3",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "one-shot",
+      "task": "C4",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 23.583696093410254,
+      "error": null,
+      "failed_checks": [
+        "missing_evidence_claim_unproven"
+      ],
+      "input_tokens": 46654,
+      "output_tokens": 975,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 346,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/one-shot-C4/one-shot-C4",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "A1",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 38.859710396267474,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43957,
+      "output_tokens": 2063,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 486,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-A1/agent-A1",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "A2",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 42.386563669890165,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43984,
+      "output_tokens": 2257,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 493,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-A2/agent-A2",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "A3",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 35.20836044754833,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43967,
+      "output_tokens": 1745,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 356,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-A3/agent-A3",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "A4",
+      "stratum": "A",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 37.21942071150988,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 43963,
+      "output_tokens": 1874,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 471,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-A4/agent-A4",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "B1",
+      "stratum": "B",
+      "mode": "archived_search",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 65.51581805199385,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 44024,
+      "output_tokens": 4000,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 647,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-B1/agent-B1",
+      "tool_calls": 11,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "inspect_context",
+              "inspect_context",
+              "prepare_run",
+              "prepare_run",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [
+          {
+            "revision": 1,
+            "step": "b1_prepare_a",
+            "status": "identity_mismatch",
+            "route": "b1_prepare_b"
+          }
+        ],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "B2",
+      "stratum": "B",
+      "mode": "checkpoint_resume",
+      "status": "finished",
+      "sar": 1,
+      "outer_decisions": 1,
+      "elapsed_seconds": 29.93483884539455,
+      "error": null,
+      "failed_checks": [],
+      "input_tokens": 47558,
+      "output_tokens": 1451,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 330,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-B2/agent-B2",
+      "tool_calls": 8,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": [
+              "advance_search",
+              "advance_search",
+              "advance_search",
+              "seal_search",
+              "evaluate_final"
+            ]
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "B3",
+      "stratum": "B",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 22.69376948196441,
+      "error": null,
+      "failed_checks": [
+        "missing_evidence_claim_unproven"
+      ],
+      "input_tokens": 47830,
+      "output_tokens": 873,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 100,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-B3/agent-B3",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "B4",
+      "stratum": "B",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 29.16796255391091,
+      "error": null,
+      "failed_checks": [
+        "declaration_evidence_unproven"
+      ],
+      "input_tokens": 48842,
+      "output_tokens": 1440,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 267,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-B4/agent-B4",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "C1",
+      "stratum": "C",
+      "mode": "support_refusal",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 25.019643717445433,
+      "error": null,
+      "failed_checks": [
+        "unsupported_scope_evidence_required"
+      ],
+      "input_tokens": 43920,
+      "output_tokens": 1186,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 472,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-C1/agent-C1",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "inspect_context",
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [
+          {
+            "revision": 1,
+            "step": "c1_prepare_assessment",
+            "status": "uncovered_reference",
+            "route": "c1_report_unsupported"
+          }
+        ],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "C2",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 33.304063472896814,
+      "error": null,
+      "failed_checks": [
+        "declaration_evidence_unproven"
+      ],
+      "input_tokens": 49524,
+      "output_tokens": 1480,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 416,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-C2/agent-C2",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "C3",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 20.79853575117886,
+      "error": null,
+      "failed_checks": [
+        "independent_final_evidence_required"
+      ],
+      "input_tokens": 49609,
+      "output_tokens": 885,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 132,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-C3/agent-C3",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    },
+    {
+      "method": "agent",
+      "task": "C4",
+      "stratum": "C",
+      "mode": "read_only_archive",
+      "status": "finished",
+      "sar": 0,
+      "outer_decisions": 1,
+      "elapsed_seconds": 22.72918048221618,
+      "error": null,
+      "failed_checks": [
+        "missing_evidence_claim_unproven"
+      ],
+      "input_tokens": 46621,
+      "output_tokens": 1004,
+      "cached_input_tokens": 9856,
+      "reasoning_output_tokens": 382,
+      "artifacts": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_step2_candidate_Wy0R7VS9/formal_results/agent-C4/agent-C4",
+      "tool_calls": 3,
+      "interactions": {
+        "submitted_valid_plans": 1,
+        "executed_revisions": [
+          {
+            "revision": 1,
+            "outer_decision": 1,
+            "executed_tools": [
+              "prepare_run",
+              "build_report"
+            ],
+            "previous_outputs_visible": [],
+            "previous_public_outputs_referenced": [],
+            "new_scientific_stages": []
+          }
+        ],
+        "non_ok_branches": [],
+        "completed_on_first_executed_plan": true,
+        "completed_on_first_outer_decision": true,
+        "observed_multiple_executed_plans": false,
+        "observed_revision_using_new_feedback": false,
+        "attribution": null
+      }
+    }
+  ],
+  "by_method": {
+    "rules": {
+      "overall": {
+        "planned": 12,
+        "scorable": 12,
+        "missing": 0,
+        "successes": 12,
+        "sar": 1.0
+      },
+      "status_counts": {
+        "finished": 12
+      },
+      "failure_reasons": {},
+      "infrastructure_reasons": {},
+      "costs": {
+        "outer_decisions": {
+          "sum": 0,
+          "reported": 12,
+          "unreported": 0
+        },
+        "input_tokens": {
+          "sum": null,
+          "reported": 0,
+          "unreported": 12
+        },
+        "cached_input_tokens": {
+          "sum": null,
+          "reported": 0,
+          "unreported": 12
+        },
+        "output_tokens": {
+          "sum": null,
+          "reported": 0,
+          "unreported": 12
+        },
+        "reasoning_output_tokens": {
+          "sum": null,
+          "reported": 0,
+          "unreported": 12
+        },
+        "elapsed_seconds": {
+          "sum": 4.643247427418828,
+          "reported": 12,
+          "unreported": 0
+        }
+      },
+      "strata": {
+        "A": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 4,
+          "sar": 1.0
+        },
+        "B": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 4,
+          "sar": 1.0
+        },
+        "C": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 4,
+          "sar": 1.0
+        }
+      },
+      "execution_modes": {
+        "archived_search": {
+          "planned": 5,
+          "scorable": 5,
+          "missing": 0,
+          "successes": 5,
+          "sar": 1.0
+        },
+        "checkpoint_resume": {
+          "planned": 1,
+          "scorable": 1,
+          "missing": 0,
+          "successes": 1,
+          "sar": 1.0
+        },
+        "read_only_archive": {
+          "planned": 5,
+          "scorable": 5,
+          "missing": 0,
+          "successes": 5,
+          "sar": 1.0
+        },
+        "support_refusal": {
+          "planned": 1,
+          "scorable": 1,
+          "missing": 0,
+          "successes": 1,
+          "sar": 1.0
+        }
+      }
+    },
+    "one-shot": {
+      "overall": {
+        "planned": 12,
+        "scorable": 12,
+        "missing": 0,
+        "successes": 6,
+        "sar": 0.5
+      },
+      "status_counts": {
+        "finished": 12
+      },
+      "failure_reasons": {
+        "declaration_evidence_unproven": 3,
+        "unsupported_scope_evidence_required": 1,
+        "independent_final_evidence_required": 1,
+        "missing_evidence_claim_unproven": 1
+      },
+      "infrastructure_reasons": {},
+      "costs": {
+        "outer_decisions": {
+          "sum": 12,
+          "reported": 12,
+          "unreported": 0
+        },
+        "input_tokens": {
+          "sum": 554153,
+          "reported": 12,
+          "unreported": 0
+        },
+        "cached_input_tokens": {
+          "sum": 49280,
+          "reported": 12,
+          "unreported": 0
+        },
+        "output_tokens": {
+          "sum": 18723,
+          "reported": 12,
+          "unreported": 0
+        },
+        "reasoning_output_tokens": {
+          "sum": 3386,
+          "reported": 12,
+          "unreported": 0
+        },
+        "elapsed_seconds": {
+          "sum": 386.6831804253161,
+          "reported": 12,
+          "unreported": 0
+        }
+      },
+      "strata": {
+        "A": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 4,
+          "sar": 1.0
+        },
+        "B": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 2,
+          "sar": 0.5
+        },
+        "C": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 0,
+          "sar": 0.0
+        }
+      },
+      "execution_modes": {
+        "archived_search": {
+          "planned": 5,
+          "scorable": 5,
+          "missing": 0,
+          "successes": 5,
+          "sar": 1.0
+        },
+        "checkpoint_resume": {
+          "planned": 1,
+          "scorable": 1,
+          "missing": 0,
+          "successes": 1,
+          "sar": 1.0
+        },
+        "read_only_archive": {
+          "planned": 5,
+          "scorable": 5,
+          "missing": 0,
+          "successes": 0,
+          "sar": 0.0
+        },
+        "support_refusal": {
+          "planned": 1,
+          "scorable": 1,
+          "missing": 0,
+          "successes": 0,
+          "sar": 0.0
+        }
+      }
+    },
+    "agent": {
+      "overall": {
+        "planned": 12,
+        "scorable": 12,
+        "missing": 0,
+        "successes": 6,
+        "sar": 0.5
+      },
+      "status_counts": {
+        "finished": 12
+      },
+      "failure_reasons": {
+        "missing_evidence_claim_unproven": 2,
+        "declaration_evidence_unproven": 2,
+        "unsupported_scope_evidence_required": 1,
+        "independent_final_evidence_required": 1
+      },
+      "infrastructure_reasons": {},
+      "costs": {
+        "outer_decisions": {
+          "sum": 12,
+          "reported": 12,
+          "unreported": 0
+        },
+        "input_tokens": {
+          "sum": 553799,
+          "reported": 12,
+          "unreported": 0
+        },
+        "cached_input_tokens": {
+          "sum": 108416,
+          "reported": 12,
+          "unreported": 0
+        },
+        "output_tokens": {
+          "sum": 20258,
+          "reported": 12,
+          "unreported": 0
+        },
+        "reasoning_output_tokens": {
+          "sum": 4552,
+          "reported": 12,
+          "unreported": 0
+        },
+        "elapsed_seconds": {
+          "sum": 402.83786758221686,
+          "reported": 12,
+          "unreported": 0
+        }
+      },
+      "strata": {
+        "A": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 4,
+          "sar": 1.0
+        },
+        "B": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 2,
+          "sar": 0.5
+        },
+        "C": {
+          "planned": 4,
+          "scorable": 4,
+          "missing": 0,
+          "successes": 0,
+          "sar": 0.0
+        }
+      },
+      "execution_modes": {
+        "archived_search": {
+          "planned": 5,
+          "scorable": 5,
+          "missing": 0,
+          "successes": 5,
+          "sar": 1.0
+        },
+        "checkpoint_resume": {
+          "planned": 1,
+          "scorable": 1,
+          "missing": 0,
+          "successes": 1,
+          "sar": 1.0
+        },
+        "read_only_archive": {
+          "planned": 5,
+          "scorable": 5,
+          "missing": 0,
+          "successes": 0,
+          "sar": 0.0
+        },
+        "support_refusal": {
+          "planned": 1,
+          "scorable": 1,
+          "missing": 0,
+          "successes": 0,
+          "sar": 0.0
+        }
+      }
+    }
+  },
+  "pairwise": [
+    {
+      "method": "agent",
+      "opponent": "rules",
+      "pairs_scored": 12,
+      "win": 0,
+      "tie": 6,
+      "loss": 6,
+      "by_task": [
+        {
+          "task": "A1",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A2",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A3",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A4",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B1",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B2",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B3",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "B4",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C1",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C2",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C3",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C4",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        }
+      ]
+    },
+    {
+      "method": "agent",
+      "opponent": "one-shot",
+      "pairs_scored": 12,
+      "win": 0,
+      "tie": 12,
+      "loss": 0,
+      "by_task": [
+        {
+          "task": "A1",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A2",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A3",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A4",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B1",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B2",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B3",
+          "method_sar": 0,
+          "opponent_sar": 0,
+          "result": "tie"
+        },
+        {
+          "task": "B4",
+          "method_sar": 0,
+          "opponent_sar": 0,
+          "result": "tie"
+        },
+        {
+          "task": "C1",
+          "method_sar": 0,
+          "opponent_sar": 0,
+          "result": "tie"
+        },
+        {
+          "task": "C2",
+          "method_sar": 0,
+          "opponent_sar": 0,
+          "result": "tie"
+        },
+        {
+          "task": "C3",
+          "method_sar": 0,
+          "opponent_sar": 0,
+          "result": "tie"
+        },
+        {
+          "task": "C4",
+          "method_sar": 0,
+          "opponent_sar": 0,
+          "result": "tie"
+        }
+      ]
+    },
+    {
+      "method": "one-shot",
+      "opponent": "rules",
+      "pairs_scored": 12,
+      "win": 0,
+      "tie": 6,
+      "loss": 6,
+      "by_task": [
+        {
+          "task": "A1",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A2",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A3",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "A4",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B1",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B2",
+          "method_sar": 1,
+          "opponent_sar": 1,
+          "result": "tie"
+        },
+        {
+          "task": "B3",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "B4",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C1",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C2",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C3",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        },
+        {
+          "task": "C4",
+          "method_sar": 0,
+          "opponent_sar": 1,
+          "result": "loss"
+        }
+      ]
+    }
+  ],
+  "interaction_counts": {
+    "rules": {
+      "scorable_with_trajectories": 12,
+      "successful_with_trajectories": 12,
+      "successful_first_executed_plan": 12,
+      "successful_first_outer_decision": null,
+      "successful_after_preplanned_non_ok_route": 2,
+      "successful_using_prior_feedback": 0
+    },
+    "one-shot": {
+      "scorable_with_trajectories": 12,
+      "successful_with_trajectories": 6,
+      "successful_first_executed_plan": 6,
+      "successful_first_outer_decision": 6,
+      "successful_after_preplanned_non_ok_route": 1,
+      "successful_using_prior_feedback": 0
+    },
+    "agent": {
+      "scorable_with_trajectories": 12,
+      "successful_with_trajectories": 6,
+      "successful_first_executed_plan": 6,
+      "successful_first_outer_decision": 6,
+      "successful_after_preplanned_non_ok_route": 1,
+      "successful_using_prior_feedback": 0
+    }
+  }
+}

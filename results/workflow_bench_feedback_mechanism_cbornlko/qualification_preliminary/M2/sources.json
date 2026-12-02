@@ -1,0 +1,166 @@
+{
+  "offered": [
+    {
+      "identity": {
+        "method": "linucb",
+        "physical_identity": {
+          "backend": "mattersim",
+          "eos_sha256": "3550f2f0d6d1d32fd7d04a72fa8fb33ebbb8075dd832e01003f72f82a61af21b",
+          "input_structure_sha256": "437da451e6b4cf531a5288506e217b02c1f7ec43e23b5a3f99aa7b1319726117",
+          "model_sha256": "d5b19452b03cbb072a08f2669723d76e7ec7ad7b0104ec8a9fa3d875b84a2c38",
+          "original_cif_sha256": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+          "preprocessing_sha256": "e040a742add2fb6648a944a0358e6a08451cab53b7f2a3979a2fddd78341a8fc",
+          "reference_sha256": "cc59008ff3b8818a83ffae4b40e61d6694fb0b5a0f2f7874887c7e0357471b0b",
+          "relaxation_sha256": "20e2a8e2829b2c6b908d61c3106a9a02c430e6f590b63df884bc70a10fbc8ebd",
+          "scientific_protocol_sha256": "1b285474a401fc775aa19e3925f30c0720273e67653a46874b03cfcd41d99b03",
+          "single_point_sha256": "d0db2c343b9a758e0ead5cf386a268a540e992b3d4b40f61a4bc604f8701706c",
+          "weight_sha256": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be"
+        },
+        "pool": "a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef",
+        "pull_index": 0,
+        "round": 4,
+        "run": "v36_crn_formal5",
+        "seed": 77003,
+        "slot": 14
+      },
+      "sources": [
+        {
+          "file_sha256": "9fe1bb4a93d86e503e00edfd5e8d4608d966853cf0c95222d63d71e1c6cfb08c",
+          "parent_refs": [],
+          "record_pointer": "/1",
+          "relative_path": "results/v36_crn_formal5/seed77003/linucb/physical/a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef/mattersim_candidate_results.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "d965354f1637d117d4805daeb3be2db3d7766f13b5a409ebf87564ca1aa74431",
+          "parent_refs": [],
+          "record_pointer": "/1",
+          "relative_path": "results/v36_crn_formal5/seed77003/linucb/final/linucb/round-4.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77003/linucb/physical/a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef/generation/candidate_pool/crn_a97d3501cd6eda46ae6dcda2_012-d1954413da2e.cif",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "96720a1889980f52df44fa37df238a0aea6afd9d590cb24311709be69fdb8fd3",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v3_preflight/frozen_reference_inputs/f2cf0350da7e534d99f125ed1b84320615baaacd095a94ae9d1e64289aff3e08/B-C-Ti/mattersim/mattersim_references.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "f62dba8f8736f588dd32e4186cf694b3e48078b4b14977571d609ed85fc9e3cc",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v3_preflight/frozen_reference_inputs/f2cf0350da7e534d99f125ed1b84320615baaacd095a94ae9d1e64289aff3e08/B-C-Ti/mattersim/bounded_reference_manifest.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "66b5b26b6f51db305a1c29e3c6df16bce1e3411da0b880d35d9cf46d0f68425c",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77003/linucb/status.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "587f7587496b136ba0b5c23a78aa645ca5239115580df3fa31b5b62000019060",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77003/linucb/seals/linucb.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "ec928515cc45a1f8185aa246c97ac99d7a52be521dfaa7d63e7a15c5284ebd93",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77003/linucb/oracle-receipt.json",
+          "source_kind": "original"
+        }
+      ]
+    }
+  ],
+  "target": {
+    "method": "linucb",
+    "physical_identity": {
+      "backend": "mattersim",
+      "eos_sha256": "3550f2f0d6d1d32fd7d04a72fa8fb33ebbb8075dd832e01003f72f82a61af21b",
+      "input_structure_sha256": "9ed1ffa9909b3849f88e2ca35308a84cc503c3969709d0a7c5be6d4191b38167",
+      "model_sha256": "d5b19452b03cbb072a08f2669723d76e7ec7ad7b0104ec8a9fa3d875b84a2c38",
+      "original_cif_sha256": "216a80868d938e2a60fb0c76fc838a53b8d5e378c0b599504c4efa1f87365c1f",
+      "preprocessing_sha256": "e040a742add2fb6648a944a0358e6a08451cab53b7f2a3979a2fddd78341a8fc",
+      "reference_sha256": "cc59008ff3b8818a83ffae4b40e61d6694fb0b5a0f2f7874887c7e0357471b0b",
+      "relaxation_sha256": "20e2a8e2829b2c6b908d61c3106a9a02c430e6f590b63df884bc70a10fbc8ebd",
+      "scientific_protocol_sha256": "1b285474a401fc775aa19e3925f30c0720273e67653a46874b03cfcd41d99b03",
+      "single_point_sha256": "d0db2c343b9a758e0ead5cf386a268a540e992b3d4b40f61a4bc604f8701706c",
+      "weight_sha256": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be"
+    },
+    "pool": "a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef",
+    "pull_index": 0,
+    "round": 4,
+    "run": "v36_crn_formal5",
+    "seed": 77003,
+    "slot": 13
+  },
+  "target_sources": [
+    {
+      "file_sha256": "9fe1bb4a93d86e503e00edfd5e8d4608d966853cf0c95222d63d71e1c6cfb08c",
+      "parent_refs": [],
+      "record_pointer": "/0",
+      "relative_path": "results/v36_crn_formal5/seed77003/linucb/physical/a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef/mattersim_candidate_results.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "d965354f1637d117d4805daeb3be2db3d7766f13b5a409ebf87564ca1aa74431",
+      "parent_refs": [],
+      "record_pointer": "/0",
+      "relative_path": "results/v36_crn_formal5/seed77003/linucb/final/linucb/round-4.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "216a80868d938e2a60fb0c76fc838a53b8d5e378c0b599504c4efa1f87365c1f",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77003/linucb/physical/a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef/generation/candidate_pool/crn_a97d3501cd6eda46ae6dcda2_006-216a80868d93.cif",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "96720a1889980f52df44fa37df238a0aea6afd9d590cb24311709be69fdb8fd3",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v3_preflight/frozen_reference_inputs/f2cf0350da7e534d99f125ed1b84320615baaacd095a94ae9d1e64289aff3e08/B-C-Ti/mattersim/mattersim_references.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "f62dba8f8736f588dd32e4186cf694b3e48078b4b14977571d609ed85fc9e3cc",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v3_preflight/frozen_reference_inputs/f2cf0350da7e534d99f125ed1b84320615baaacd095a94ae9d1e64289aff3e08/B-C-Ti/mattersim/bounded_reference_manifest.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "66b5b26b6f51db305a1c29e3c6df16bce1e3411da0b880d35d9cf46d0f68425c",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77003/linucb/status.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "587f7587496b136ba0b5c23a78aa645ca5239115580df3fa31b5b62000019060",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77003/linucb/seals/linucb.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "ec928515cc45a1f8185aa246c97ac99d7a52be521dfaa7d63e7a15c5284ebd93",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77003/linucb/oracle-receipt.json",
+      "source_kind": "original"
+    }
+  ]
+}

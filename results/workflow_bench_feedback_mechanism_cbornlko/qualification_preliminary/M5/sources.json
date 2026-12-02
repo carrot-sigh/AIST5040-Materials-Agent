@@ -1,0 +1,248 @@
+{
+  "offered": [
+    {
+      "identity": {
+        "method": "linucb",
+        "physical_identity": {
+          "backend": "chgnet",
+          "eos_sha256": "3550f2f0d6d1d32fd7d04a72fa8fb33ebbb8075dd832e01003f72f82a61af21b",
+          "input_structure_sha256": "b5ac5c62d0167744c1419561904b39a8e54c729d87de9b0d45e1354d4ec1a9a3",
+          "model_sha256": "b76059483cad78ed13ebd78fc27e21de821ea2f5a71a10b5d8aa9403a9e180f6",
+          "original_cif_sha256": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+          "preprocessing_sha256": "e040a742add2fb6648a944a0358e6a08451cab53b7f2a3979a2fddd78341a8fc",
+          "reference_sha256": "4fbebc5dddd9de64974d35b90c99f17c2b378edbc294ed4af04748cb5e86fd39",
+          "relaxation_sha256": "cd3eb63b7ec06010797b787d9f8d30d78e50da4fd7bcc120d21693bb5539b550",
+          "scientific_protocol_sha256": "1b285474a401fc775aa19e3925f30c0720273e67653a46874b03cfcd41d99b03",
+          "single_point_sha256": "d0db2c343b9a758e0ead5cf386a268a540e992b3d4b40f61a4bc604f8701706c",
+          "weight_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1"
+        },
+        "pool": "f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d",
+        "pull_index": 0,
+        "round": 3,
+        "run": "v36_crn_formal5",
+        "seed": 77004,
+        "slot": 9
+      },
+      "sources": [
+        {
+          "file_sha256": "363a8fa9643c9f89ccff7faecaa1801b59e20224cf0ac205c48fa8952d315bc4",
+          "parent_refs": [],
+          "record_pointer": "/0",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/physical/f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d/chgnet_candidate_results.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "1ba012804fb2edfce102f907270c0a2de1eb5c97876e7478634b2e59114bc7c1",
+          "parent_refs": [],
+          "record_pointer": "/candidates/0",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/trajectories/linucb/round-3.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/physical/f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d/generation/candidate_pool/crn_f05d5f4091516c57dc471cb2_004-ef2cadf0ab25.cif",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "68eb62c9a2b182b038545dfc43152740ab264c14d41d8a5b18a4a76a92e30fac",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v3_preflight/frozen_reference_inputs/869a6395fa72e4622503a26b98ff9c16662d7be6c08807c58e8394df34df0358/B-N-Ti/chgnet/chgnet_references.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "6cbf27fb9f33c9c4cd6cf09ea615c55ff80cfcc1c758691ff35fdc08faa6b04f",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v3_preflight/frozen_reference_inputs/869a6395fa72e4622503a26b98ff9c16662d7be6c08807c58e8394df34df0358/B-N-Ti/chgnet/bounded_reference_manifest.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "ae11aa650a8fbafceeb9fe31a4371461182943b91f518376e33abbf39f5f228b",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/status.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "e587db781624bff74967d952ecf212213d2fddc70cab48c8565bfdcf36686bcd",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/seals/linucb.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "1d68b71fd32fdbdf8619e2cb300bb8e650cf19ca5daa41ef8055161687c607ac",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/oracle-receipt.json",
+          "source_kind": "original"
+        }
+      ]
+    },
+    {
+      "identity": {
+        "method": "linucb",
+        "physical_identity": {
+          "backend": "mattersim",
+          "eos_sha256": "3550f2f0d6d1d32fd7d04a72fa8fb33ebbb8075dd832e01003f72f82a61af21b",
+          "input_structure_sha256": "b5ac5c62d0167744c1419561904b39a8e54c729d87de9b0d45e1354d4ec1a9a3",
+          "model_sha256": "d5b19452b03cbb072a08f2669723d76e7ec7ad7b0104ec8a9fa3d875b84a2c38",
+          "original_cif_sha256": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+          "preprocessing_sha256": "e040a742add2fb6648a944a0358e6a08451cab53b7f2a3979a2fddd78341a8fc",
+          "reference_sha256": "5db669fb17c91ccb7bfa17de9dcea6039423ebaa18698664e43b717914014dec",
+          "relaxation_sha256": "20e2a8e2829b2c6b908d61c3106a9a02c430e6f590b63df884bc70a10fbc8ebd",
+          "scientific_protocol_sha256": "1b285474a401fc775aa19e3925f30c0720273e67653a46874b03cfcd41d99b03",
+          "single_point_sha256": "d0db2c343b9a758e0ead5cf386a268a540e992b3d4b40f61a4bc604f8701706c",
+          "weight_sha256": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be"
+        },
+        "pool": "f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d",
+        "pull_index": 0,
+        "round": 3,
+        "run": "v36_crn_formal5",
+        "seed": 77004,
+        "slot": 9
+      },
+      "sources": [
+        {
+          "file_sha256": "593add51e5a4f0760f1c900f3329290608189492391a839bf2c87386c9c3d2b5",
+          "parent_refs": [],
+          "record_pointer": "/0",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/physical/f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d/mattersim_candidate_results.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "91e4edd8e6831872bac08a665e9e0d5fe261afe47d94188480eac5398bd77ea2",
+          "parent_refs": [],
+          "record_pointer": "/0",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/final/linucb/round-3.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/physical/f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d/generation/candidate_pool/crn_f05d5f4091516c57dc471cb2_004-ef2cadf0ab25.cif",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "0fa9e6b6e20d14a3214bdffbb28af3386dc084375fa83244bbd8c50447a55846",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v3_preflight/frozen_reference_inputs/915fe4995bd4da13fd9ee13fec5d30443c9ceb493201944beda74af47816d20f/B-N-Ti/mattersim/mattersim_references.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "4da7dde25cdc1124f89a131ce7a04915d579161adf84891f0a5d3fbcdd91ccc4",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v3_preflight/frozen_reference_inputs/915fe4995bd4da13fd9ee13fec5d30443c9ceb493201944beda74af47816d20f/B-N-Ti/mattersim/bounded_reference_manifest.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "ae11aa650a8fbafceeb9fe31a4371461182943b91f518376e33abbf39f5f228b",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/status.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "e587db781624bff74967d952ecf212213d2fddc70cab48c8565bfdcf36686bcd",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/seals/linucb.json",
+          "source_kind": "original"
+        },
+        {
+          "file_sha256": "1d68b71fd32fdbdf8619e2cb300bb8e650cf19ca5daa41ef8055161687c607ac",
+          "parent_refs": [],
+          "record_pointer": "",
+          "relative_path": "results/v36_crn_formal5/seed77004/linucb/oracle-receipt.json",
+          "source_kind": "original"
+        }
+      ]
+    }
+  ],
+  "target": {
+    "method": "linucb",
+    "physical_identity": {
+      "backend": "mattersim",
+      "eos_sha256": "3550f2f0d6d1d32fd7d04a72fa8fb33ebbb8075dd832e01003f72f82a61af21b",
+      "input_structure_sha256": "b5ac5c62d0167744c1419561904b39a8e54c729d87de9b0d45e1354d4ec1a9a3",
+      "model_sha256": "d5b19452b03cbb072a08f2669723d76e7ec7ad7b0104ec8a9fa3d875b84a2c38",
+      "original_cif_sha256": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+      "preprocessing_sha256": "e040a742add2fb6648a944a0358e6a08451cab53b7f2a3979a2fddd78341a8fc",
+      "reference_sha256": "5db669fb17c91ccb7bfa17de9dcea6039423ebaa18698664e43b717914014dec",
+      "relaxation_sha256": "20e2a8e2829b2c6b908d61c3106a9a02c430e6f590b63df884bc70a10fbc8ebd",
+      "scientific_protocol_sha256": "1b285474a401fc775aa19e3925f30c0720273e67653a46874b03cfcd41d99b03",
+      "single_point_sha256": "d0db2c343b9a758e0ead5cf386a268a540e992b3d4b40f61a4bc604f8701706c",
+      "weight_sha256": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be"
+    },
+    "pool": "f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d",
+    "pull_index": 0,
+    "round": 3,
+    "run": "v36_crn_formal5",
+    "seed": 77004,
+    "slot": 9
+  },
+  "target_sources": [
+    {
+      "file_sha256": "593add51e5a4f0760f1c900f3329290608189492391a839bf2c87386c9c3d2b5",
+      "parent_refs": [],
+      "record_pointer": "/0",
+      "relative_path": "results/v36_crn_formal5/seed77004/linucb/physical/f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d/mattersim_candidate_results.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "91e4edd8e6831872bac08a665e9e0d5fe261afe47d94188480eac5398bd77ea2",
+      "parent_refs": [],
+      "record_pointer": "/0",
+      "relative_path": "results/v36_crn_formal5/seed77004/linucb/final/linucb/round-3.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77004/linucb/physical/f05d5f4091516c57dc471cb21de514712f58e40054caa2922b3e1c1c3831ac0d/generation/candidate_pool/crn_f05d5f4091516c57dc471cb2_004-ef2cadf0ab25.cif",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "0fa9e6b6e20d14a3214bdffbb28af3386dc084375fa83244bbd8c50447a55846",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v3_preflight/frozen_reference_inputs/915fe4995bd4da13fd9ee13fec5d30443c9ceb493201944beda74af47816d20f/B-N-Ti/mattersim/mattersim_references.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "4da7dde25cdc1124f89a131ce7a04915d579161adf84891f0a5d3fbcdd91ccc4",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v3_preflight/frozen_reference_inputs/915fe4995bd4da13fd9ee13fec5d30443c9ceb493201944beda74af47816d20f/B-N-Ti/mattersim/bounded_reference_manifest.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "ae11aa650a8fbafceeb9fe31a4371461182943b91f518376e33abbf39f5f228b",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77004/linucb/status.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "e587db781624bff74967d952ecf212213d2fddc70cab48c8565bfdcf36686bcd",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77004/linucb/seals/linucb.json",
+      "source_kind": "original"
+    },
+    {
+      "file_sha256": "1d68b71fd32fdbdf8619e2cb300bb8e650cf19ca5daa41ef8055161687c607ac",
+      "parent_refs": [],
+      "record_pointer": "",
+      "relative_path": "results/v36_crn_formal5/seed77004/linucb/oracle-receipt.json",
+      "source_kind": "original"
+    }
+  ]
+}

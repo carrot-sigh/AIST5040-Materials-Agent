@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       BTiC2
+_chemical_formula_sum              "B1 Ti1 C2"
+_cell_length_a       2.8926921392921305
+_cell_length_b       2.8982776490267184
+_cell_length_c       4.674592971801758
+_cell_angle_alpha    89.9144953588196
+_cell_angle_beta     90.07059933252434
+_cell_angle_gamma    120.16714076924723
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  B   B1        1.0  0.917018175125122  0.03827422484755516  0.4969825744628906  1.0000
+  Ti  Ti1       1.0  0.5837762355804443  0.37171241641044617  0.9297900795936584  1.0000
+  C   C1        1.0  0.9169983267784118  0.037563193589448936  0.16516439616680145  1.0000
+  C   C2        1.0  0.2501559555530548  0.7044247984886169  0.6094897389411926  1.0000

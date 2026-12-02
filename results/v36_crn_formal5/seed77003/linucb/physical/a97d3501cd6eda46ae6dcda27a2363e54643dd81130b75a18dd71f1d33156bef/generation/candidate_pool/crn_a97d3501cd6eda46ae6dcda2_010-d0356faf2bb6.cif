@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       Ti2BC
+_chemical_formula_sum              "Ti2 B1 C1"
+_cell_length_a       3.1633243752933877
+_cell_length_b       3.164236279106614
+_cell_length_c       4.9630126953125
+_cell_angle_alpha    89.96223838958284
+_cell_angle_beta     90.03904386588816
+_cell_angle_gamma    120.05930202642708
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.2362769693136216  0.6529016494750978  0.31684985756874084  1.0000
+  Ti  Ti2       1.0  0.9033911824226382  0.9854556322097779  0.8412152528762817  1.0000
+  B   B1        1.0  0.5704922080039978  0.3191181719303131  0.5788699984550476  1.0000
+  C   C1        1.0  0.5689378380775452  0.31955695152282715  0.07867518812417984  1.0000

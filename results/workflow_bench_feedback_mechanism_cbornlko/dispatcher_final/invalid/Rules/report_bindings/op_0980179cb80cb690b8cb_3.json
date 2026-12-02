@@ -1,0 +1,188 @@
+{
+  "contract": "report-bindings-v10",
+  "references": [
+    {
+      "field": "interpreted_request_ref",
+      "step_id": "register",
+      "target": "/report/interpreted_request_ref",
+      "tool": "prepare_run",
+      "value_sha256": "f588e23b70d0e32bbe7243f32c7c513adaf534f101289945a15f9506c1d97abe"
+    },
+    {
+      "field": "visible_findings",
+      "step_id": "packet",
+      "target": "/report/candidate_findings",
+      "tool": "inspect_context",
+      "value_sha256": "6eb05a9b8067cda016d2e293e26eed9ba233dbe26faa91a1a2a979719c167f5a"
+    },
+    {
+      "field": "archive_missingness",
+      "step_id": "packet",
+      "target": "/report/missingness",
+      "tool": "inspect_context",
+      "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "field": "evidence_refs",
+      "step_id": "packet",
+      "target": "/report/evidence_refs",
+      "tool": "inspect_context",
+      "value_sha256": "d7c8fc005b3a9d925fe6ad863ad33bf038810727f3447b265b7b6a9b07261ff0"
+    },
+    {
+      "field": "archive_facts",
+      "step_id": "packet",
+      "target": "/report/archive_facts",
+      "tool": "inspect_context",
+      "value_sha256": "54a28bb6f83c0422127cc9f3b4474d8a498dc8c92a93d2fb7d88302bdeff7cda"
+    }
+  ],
+  "report_ref": "evidence_0980179cb80cb690b8cb_5",
+  "report_spec": {
+    "report": {
+      "archive_assessment": {
+        "kind": "literal",
+        "value": "identity_conflict"
+      },
+      "archive_facts": {
+        "field": "archive_facts",
+        "kind": "ref",
+        "step_id": "packet"
+      },
+      "candidate_findings": {
+        "field": "visible_findings",
+        "kind": "ref",
+        "step_id": "packet"
+      },
+      "claims": [],
+      "coverage_performance": null,
+      "disposition": {
+        "kind": "literal",
+        "value": "partial"
+      },
+      "evidence_refs": {
+        "field": "evidence_refs",
+        "kind": "ref",
+        "step_id": "packet"
+      },
+      "interpreted_request_ref": {
+        "field": "interpreted_request_ref",
+        "kind": "ref",
+        "step_id": "register"
+      },
+      "limitations": null,
+      "missingness": {
+        "field": "archive_missingness",
+        "kind": "ref",
+        "step_id": "packet"
+      },
+      "run_ref": null,
+      "unsupported_items": null,
+      "unsupported_modalities": null
+    }
+  },
+  "resolved_report": {
+    "archive_assessment": "identity_conflict",
+    "archive_facts": {
+      "admitted_proposals": null,
+      "audited_systems": [],
+      "available_modalities": [
+        "mattersim_prediction"
+      ],
+      "chgnet_slots": null,
+      "expected_cif": null,
+      "generated_proposals": null,
+      "historical_spend": null,
+      "identities": [
+        {
+          "method": "linucb",
+          "physical_identity": {
+            "backend": "mattersim",
+            "eos_sha256": "3550f2f0d6d1d32fd7d04a72fa8fb33ebbb8075dd832e01003f72f82a61af21b",
+            "input_structure_sha256": "437da451e6b4cf531a5288506e217b02c1f7ec43e23b5a3f99aa7b1319726117",
+            "model_sha256": "d5b19452b03cbb072a08f2669723d76e7ec7ad7b0104ec8a9fa3d875b84a2c38",
+            "original_cif_sha256": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "preprocessing_sha256": "e040a742add2fb6648a944a0358e6a08451cab53b7f2a3979a2fddd78341a8fc",
+            "reference_sha256": "cc59008ff3b8818a83ffae4b40e61d6694fb0b5a0f2f7874887c7e0357471b0b",
+            "relaxation_sha256": "20e2a8e2829b2c6b908d61c3106a9a02c430e6f590b63df884bc70a10fbc8ebd",
+            "scientific_protocol_sha256": "1b285474a401fc775aa19e3925f30c0720273e67653a46874b03cfcd41d99b03",
+            "single_point_sha256": "d0db2c343b9a758e0ead5cf386a268a540e992b3d4b40f61a4bc604f8701706c",
+            "weight_sha256": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be"
+          },
+          "pool": "a97d3501cd6eda46ae6dcda27a2363e54643dd81130b75a18dd71f1d33156bef",
+          "pull_index": 0,
+          "round": 4,
+          "run": "v36_crn_formal5",
+          "seed": 77003,
+          "slot": 14
+        }
+      ],
+      "mattersim_slots": null,
+      "offered_cif": null,
+      "source_sha256": [
+        "9fe1bb4a93d86e503e00edfd5e8d4608d966853cf0c95222d63d71e1c6cfb08c",
+        "d965354f1637d117d4805daeb3be2db3d7766f13b5a409ebf87564ca1aa74431",
+        "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+        "96720a1889980f52df44fa37df238a0aea6afd9d590cb24311709be69fdb8fd3",
+        "f62dba8f8736f588dd32e4186cf694b3e48078b4b14977571d609ed85fc9e3cc",
+        "66b5b26b6f51db305a1c29e3c6df16bce1e3411da0b880d35d9cf46d0f68425c",
+        "587f7587496b136ba0b5c23a78aa645ca5239115580df3fa31b5b62000019060",
+        "ec928515cc45a1f8185aa246c97ac99d7a52be521dfaa7d63e7a15c5284ebd93"
+      ],
+      "valid_proposals": null
+    },
+    "candidate_findings": [
+      {
+        "discovery_credited": false,
+        "evidence_refs": [
+          "evidence_0980179cb80cb690b8cb_3"
+        ],
+        "measurements": [
+          {
+            "availability": "observed",
+            "backend": "mattersim",
+            "evidence_ref": "evidence_0980179cb80cb690b8cb_3",
+            "name": "signed_local_hull",
+            "physical_input_sha256": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "reason_code": null,
+            "stage": "relaxed",
+            "unit": "eV/atom",
+            "value": 0.2899932861328125
+          },
+          {
+            "availability": "observed",
+            "backend": "mattersim",
+            "evidence_ref": "evidence_0980179cb80cb690b8cb_3",
+            "name": "eos_bulk_modulus",
+            "physical_input_sha256": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+            "reason_code": null,
+            "stage": "eos",
+            "unit": "GPa",
+            "value": 225.17254942544784
+          }
+        ],
+        "novelty": "pass",
+        "occurrence_id": "evidence_0980179cb80cb690b8cb_3",
+        "original_cif_sha256": "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388",
+        "slot": 14,
+        "stability": "fail",
+        "stiffness": "pass",
+        "uniqueness": "pass"
+      }
+    ],
+    "claims": [],
+    "coverage_performance": null,
+    "disposition": "partial",
+    "evidence_refs": [
+      "evidence_0980179cb80cb690b8cb_4",
+      "evidence_0980179cb80cb690b8cb_3"
+    ],
+    "interpreted_request_ref": "request_0980179cb80cb690b8cb_1",
+    "limitations": [],
+    "missingness": [],
+    "run_ref": null,
+    "unsupported_items": [],
+    "unsupported_modalities": []
+  },
+  "status": "ok"
+}

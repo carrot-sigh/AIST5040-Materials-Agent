@@ -1,0 +1,4 @@
+{
+  "task_id": "Q4052",
+  "text": "Inspect both archived CHGNet and MatterSim findings for the target. Compare their candidate-level discovery credits in that trajectory slot and report whether those two outcomes agree. Target raw CIF SHA-256 ef2cadf0ab25b7d21e3490f9a261eabfcef6c0664a00b72c94c44dc298b6bfdc. Allow elements Al, B, C, Cr, Mo, N, Ti, V. Use only the registered read-only archive."
+}

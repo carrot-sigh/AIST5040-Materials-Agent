@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Ti5BNB
+_chemical_formula_sum              "Ti5 B2 N1"
+_cell_length_a       3.4568791403046366
+_cell_length_b       3.463427270446757
+_cell_length_c       10.151524543762207
+_cell_angle_alpha    90.08727865255703
+_cell_angle_beta     90.08513397390008
+_cell_angle_gamma    120.31926055940346
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.6457787156105042  0.39758488535881037  0.988641619682312  1.0000
+  Ti  Ti2       1.0  0.9803089499473571  0.06397965550422668  0.5998406410217285  1.0000
+  Ti  Ti3       1.0  0.6467663645744324  0.397977352142334  0.4001300632953644  1.0000
+  Ti  Ti4       1.0  0.3120273351669312  0.7319415211677552  0.799603283405304  1.0000
+  Ti  Ti5       1.0  0.9788352251052855  0.06532147526741028  0.18954335153102875  1.0000
+  B   B1        1.0  0.6459550857543945  0.39850589632987976  0.6963247060775757  1.0000
+  N   N1        1.0  0.9792900681495665  0.06478768587112427  0.39374494552612305  1.0000
+  B   B2        1.0  0.31279122829437256  0.7316739559173584  0.07100691646337509  1.0000

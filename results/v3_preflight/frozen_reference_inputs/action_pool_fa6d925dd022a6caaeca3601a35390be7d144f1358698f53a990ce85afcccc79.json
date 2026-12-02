@@ -1,0 +1,256 @@
+{
+  "actions": [
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/5c537c4aaec37f521f6c8a082a30b39734d7f3fa868ee755b29f173061af5083/B-C-Ti/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "565461ee6ed573567f524de88f038592b6c70acf5a90211879ccbd727b6a5824",
+          "reference_report_sha256": "ade624721ad96393726cefeb6258a18f4f49f9a66946cc3f5c03b9c9413a4052",
+          "successful": 128
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/f2cf0350da7e534d99f125ed1b84320615baaacd095a94ae9d1e64289aff3e08/B-C-Ti/mattersim",
+          "failed": 12,
+          "frozen_manifest_sha256": "f62dba8f8736f588dd32e4186cf694b3e48078b4b14977571d609ed85fc9e3cc",
+          "reference_report_sha256": "96720a1889980f52df44fa37df238a0aea6afd9d590cb24311709be69fdb8fd3",
+          "successful": 127
+        }
+      },
+      "chemical_system": "B-C-Ti",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 139
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/ff881fd96fc5844364ddb990d1ab80e0620098911d79e964fe961004bf27d3fc/B-C-V/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "daaf5d1110ff63371d7d33d10d12b04d361c0ff6ba7f83ab3f7c7dd6f73e5040",
+          "reference_report_sha256": "2cd5a20fdad23532fa61761a363a4e00efadf4fad5f5eafc36c33c1c9d158e39",
+          "successful": 128
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/f823dfb086acd9a26a2f76aefd9b8ebeca6987cbcc2194fab416502ac2bfe77a/B-C-V/mattersim",
+          "failed": 12,
+          "frozen_manifest_sha256": "a8064d8f830e3d15d7ed865bfcc2fc1bb48530cbe7d0bdbcd630485b35ee788e",
+          "reference_report_sha256": "41961c8144087f2cdc71684dd4317b010a149389f533a618e84244c15b021c0a",
+          "successful": 127
+        }
+      },
+      "chemical_system": "B-C-V",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 139
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/025762a5930c5ec277b5ead041437135bed2bebbf1e108998f722fe420b3af9c/B-C-Cr/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "69fec69d123e03611c3c9547343fe317a837b4c98e3d759d03052a5e5a8770ec",
+          "reference_report_sha256": "ace8b82bc348aebb0d6b8cff75a60bd522ff2dcf6a50fd8d223ca35f28431666",
+          "successful": 126
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/8eec8b416ecd92c22a6af2bef1628e2f51674b29b219eea571ded9746b716edc/B-C-Cr/mattersim",
+          "failed": 12,
+          "frozen_manifest_sha256": "9a933a85edb2cccc298728e51791e5af6dddf8004653997fe249e520ddb787de",
+          "reference_report_sha256": "ba3b5fa1bed4e01e97685ad8ba812bee25735e397c65a07d024f183107ac76da",
+          "successful": 125
+        }
+      },
+      "chemical_system": "B-C-Cr",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 137
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/aa5ba824d27a5b1b60dbf35e5e9914f43c77add457cdae5dca97ba8c25d52997/B-C-Mo/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "4e816a6db3d7bfa398e24efc2ad5b5ecc297c5bb0d342917dac1ddbd36bcd2e0",
+          "reference_report_sha256": "5d9d08b40643535713703ad422dc48a7eead126038548096075f72e944284765",
+          "successful": 128
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/52997cdb11acf198a2046655e84994269296ce945a6c39d1e73fc5b92ece6c06/B-C-Mo/mattersim",
+          "failed": 12,
+          "frozen_manifest_sha256": "33b0a451a6d00a0ad9d9bc54704629a5b3a5e6acf4277220e3c312958e6cc43a",
+          "reference_report_sha256": "7501cc495be528ae7f6df28b75fdf847c257af8fac7b4dff7d0b5599d61e10d1",
+          "successful": 127
+        }
+      },
+      "chemical_system": "B-C-Mo",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 139
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/208e88234b11c762d33b518feae1af8c746592f8e8e35200eea54698930d3727/Al-B-C/chgnet",
+          "failed": 12,
+          "frozen_manifest_sha256": "634c896ab9b841d52fee8dd2a5152f981b608cea4ad96d039082bab969dc0a75",
+          "reference_report_sha256": "fdb03fba3d433a5b48a24a81a4819e1caad7d5f95524624a3c5f5a46ffae94f0",
+          "successful": 119
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/45dbfb414c7d5f73546af48486020ec95a14bec20d35c4bed8771a5f8be3aa26/Al-B-C/mattersim",
+          "failed": 12,
+          "frozen_manifest_sha256": "af574cb59666ed2b99282702489b49abb38992548898280fa3bdf48fae8fc590",
+          "reference_report_sha256": "9efaf83180c4ff23aeb8f0ef2391c5bc42b2d0ea0d2dcb5fa55b168028c4cf53",
+          "successful": 119
+        }
+      },
+      "chemical_system": "Al-B-C",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 131
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/869a6395fa72e4622503a26b98ff9c16662d7be6c08807c58e8394df34df0358/B-N-Ti/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "6cbf27fb9f33c9c4cd6cf09ea615c55ff80cfcc1c758691ff35fdc08faa6b04f",
+          "reference_report_sha256": "68eb62c9a2b182b038545dfc43152740ab264c14d41d8a5b18a4a76a92e30fac",
+          "successful": 113
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/915fe4995bd4da13fd9ee13fec5d30443c9ceb493201944beda74af47816d20f/B-N-Ti/mattersim",
+          "failed": 10,
+          "frozen_manifest_sha256": "4da7dde25cdc1124f89a131ce7a04915d579161adf84891f0a5d3fbcdd91ccc4",
+          "reference_report_sha256": "0fa9e6b6e20d14a3214bdffbb28af3386dc084375fa83244bbd8c50447a55846",
+          "successful": 114
+        }
+      },
+      "chemical_system": "B-N-Ti",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 124
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/0dac0fd47b62b4a00b399de87e1bb22dbf71fb1fdf1df94119625a028528b7b6/B-N-V/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "90cfb0bb5d99bbbbcaa68d1f4712b0e58505152d6a2c5dc920b20004d3318385",
+          "reference_report_sha256": "332185a52aad4f4bd6b20a392f2a63b844a9c0875fc86d78f70413d2555f06ca",
+          "successful": 92
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/d294fe610e6beb69fed1dc66972fd652ed037a13f72694d9eb5f8f8965c767cf/B-N-V/mattersim",
+          "failed": 10,
+          "frozen_manifest_sha256": "a20cbb271897cffe41ed11754745729e8372f5de5cf39e2d899b348a99416637",
+          "reference_report_sha256": "b45e5f5070894b7294f5e223273daaf89e560245693337ab262932fe02838e1c",
+          "successful": 93
+        }
+      },
+      "chemical_system": "B-N-V",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 103
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/bbf2d313b8e7a2ba7037833b1bc92b7057bf4cfca4bf64b91b6bef60a5d82a9a/B-Cr-N/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "ceb1f19632190fd97d2a4f15795eb644f826efdb68ac13d898550ad1978fa436",
+          "reference_report_sha256": "03cb1367ffac5ee1c544775f4077cd17789d350c90f68451419afab0d3eb5035",
+          "successful": 184
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/42df68871ef5d4e4ca172162fe11d6f64655ee40b04ee1921303feaa7bb4cd6b/B-Cr-N/mattersim",
+          "failed": 10,
+          "frozen_manifest_sha256": "09480c7c8d3dda3dc714d77684ce8285fbfe8a15497e5b7c22ae0d8f41bbc1b3",
+          "reference_report_sha256": "be1140df10022646c4fa84db819b5c697fc29df4f584b4b507b48687624164b0",
+          "successful": 185
+        }
+      },
+      "chemical_system": "B-Cr-N",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 195
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/51c0558cd7dd684fee07b7d96673c5a66d67b0de3e97851fc9764de250c30569/B-Mo-N/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "f3f91519aad1ed525cdbfe9e15b75c869bd94ef4654b2fd33e4f4519597c6735",
+          "reference_report_sha256": "7cc6f1a74cb55f1201f40dd1ceb6fb4d4ce238fdbcc6498fef2c245d40107c11",
+          "successful": 108
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/45b8da858e3e9e7534d818ae7b230235abb0d3a928e0b59863b12a5252caa33b/B-Mo-N/mattersim",
+          "failed": 10,
+          "frozen_manifest_sha256": "17c36f90aefcb1358a940e3d6d7431bcddedfa80cf8f52806f9b6d9750766066",
+          "reference_report_sha256": "dceb4f19f24970eb510b7aeecb217d6560d0121a3f757a0ffd9289a5b81152ec",
+          "successful": 109
+        }
+      },
+      "chemical_system": "B-Mo-N",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 119
+    },
+    {
+      "backends": {
+        "chgnet": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/93151f57b9ac0edc5d7bce118660ceee827d59506a5c0e5c03144a5b332f28dc/Al-B-N/chgnet",
+          "failed": 11,
+          "frozen_manifest_sha256": "f38e75396eda759bcf24802e06cd83a06ab35aece4f0b5c1c2e7e3c0ffdcea9c",
+          "reference_report_sha256": "0cdcefdbbe3e05f5391cd82429cc563229193643e6e57ce7c793cf8fbce7503c",
+          "successful": 86
+        },
+        "mattersim": {
+          "artifact_directory": "results/v3_preflight/frozen_reference_inputs/eaa9f0a6307985f9659335f7db74bf36093066e09f8060ea019145db47841a04/Al-B-N/mattersim",
+          "failed": 10,
+          "frozen_manifest_sha256": "a8401b43b8550f0c4c73b2d531a29060ae565c6ea7c5ba6349e2c3f0bb1b0b0b",
+          "reference_report_sha256": "55dba2ffcc28083c231a82f2f9d44d63af38a3e8c290ac47563fe8c28c43f51c",
+          "successful": 87
+        }
+      },
+      "chemical_system": "Al-B-N",
+      "coverage": {
+        "missing_subsystems": []
+      },
+      "executable": true,
+      "full_reference_count": 97
+    }
+  ],
+  "executable_systems": [
+    "B-C-Ti",
+    "B-C-V",
+    "B-C-Cr",
+    "B-C-Mo",
+    "Al-B-C",
+    "B-N-Ti",
+    "B-N-V",
+    "B-Cr-N",
+    "B-Mo-N",
+    "Al-B-N"
+  ]
+}

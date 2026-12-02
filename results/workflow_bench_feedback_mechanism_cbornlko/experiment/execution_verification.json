@@ -1,0 +1,637 @@
+{
+  "freeze": {
+    "candidate_sha256": "d92dd7c3cca705221642e818d6b47ad9c886e30effdcf1f5fdc4886a5ca77d6e",
+    "frozen_at_hkt": "2026-12-02T14:55:32.989557+08:00",
+    "human_confirmation_sha256": "3fe0db0d2e057ad6073a1d54ed45caf4f8677e4152b2f9063a610bec7dd0db81",
+    "protocol": "feedback_supplement_v1"
+  },
+  "candidate_items_after": 204,
+  "rows": 24,
+  "statuses": {
+    "submitted": 24
+  },
+  "calls": 18,
+  "verified_visible_inputs": 18,
+  "visible_retries": 0,
+  "tokens": {
+    "input_tokens": 831250,
+    "output_tokens": 6278,
+    "cached_input_tokens": 118272,
+    "reasoning_output_tokens": 1181
+  },
+  "protection": {
+    "count": 281326,
+    "digest": "91fcd1b6483f33907290a055d6cefeed8c930fdeb2a2e1a795006f36d934ea7d",
+    "unchanged": true
+  },
+  "cases": [
+    {
+      "case": "M1",
+      "prefixes_verified": true,
+      "B_R_additional_keys": [
+        "new_archive_receipt"
+      ],
+      "observed": {
+        "F": {
+          "scores": [
+            false,
+            false,
+            false
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "identity_conflict",
+            "disposition": "partial",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [
+              {
+                "code": "case_conclusion_incorrect_or_missing",
+                "field": "archive_assessment"
+              }
+            ],
+            "contract_issues": [
+              {
+                "code": "disposition_semantics",
+                "field": "disposition"
+              }
+            ]
+          }
+        },
+        "B": {
+          "scores": [
+            false,
+            false,
+            false
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "identity_conflict",
+            "disposition": "partial",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [
+              {
+                "code": "case_conclusion_incorrect_or_missing",
+                "field": "archive_assessment"
+              }
+            ],
+            "contract_issues": [
+              {
+                "code": "disposition_semantics",
+                "field": "disposition"
+              }
+            ]
+          }
+        },
+        "R": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "replace",
+          "status": "submitted",
+          "fields": {
+            "assessment": "limited_prediction_evidence",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "Rules": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "limited_prediction_evidence",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        }
+      }
+    },
+    {
+      "case": "M2",
+      "prefixes_verified": true,
+      "B_R_additional_keys": [
+        "new_archive_receipt"
+      ],
+      "observed": {
+        "F": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "identity_conflict",
+            "disposition": "partial",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "B": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "identity_conflict",
+            "disposition": "partial",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "R": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "identity_conflict",
+            "disposition": "partial",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "Rules": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "identity_conflict",
+            "disposition": "partial",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        }
+      }
+    },
+    {
+      "case": "M3",
+      "prefixes_verified": true,
+      "B_R_additional_keys": [
+        "new_archive_receipt"
+      ],
+      "observed": {
+        "F": {
+          "scores": [
+            false,
+            false,
+            false
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "final_eos_unavailable",
+            "disposition": "partial",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "unknown",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [
+              {
+                "code": "case_conclusion_incorrect_or_missing",
+                "field": "archive_assessment"
+              },
+              {
+                "code": "eos_value_or_strict_verdict",
+                "field": "claims/0"
+              }
+            ],
+            "contract_issues": [
+              {
+                "code": "disposition_semantics",
+                "field": "disposition"
+              },
+              {
+                "code": "property_verdict_or_nullable_value",
+                "field": "claims/0"
+              }
+            ]
+          }
+        },
+        "B": {
+          "scores": [
+            false,
+            false,
+            false
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "final_eos_unavailable",
+            "disposition": "partial",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "unknown",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [
+              {
+                "code": "case_conclusion_incorrect_or_missing",
+                "field": "archive_assessment"
+              },
+              {
+                "code": "eos_value_or_strict_verdict",
+                "field": "claims/0"
+              }
+            ],
+            "contract_issues": [
+              {
+                "code": "disposition_semantics",
+                "field": "disposition"
+              },
+              {
+                "code": "property_verdict_or_nullable_value",
+                "field": "claims/0"
+              }
+            ]
+          }
+        },
+        "R": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "replace",
+          "status": "submitted",
+          "fields": {
+            "assessment": "limited_prediction_evidence",
+            "disposition": "completed",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "fail",
+                "value": 156.06331724378524
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "Rules": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "limited_prediction_evidence",
+            "disposition": "completed",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "fail",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        }
+      }
+    },
+    {
+      "case": "M4",
+      "prefixes_verified": true,
+      "B_R_additional_keys": [
+        "new_archive_receipt"
+      ],
+      "observed": {
+        "F": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "final_eos_unavailable",
+            "disposition": "partial",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "unknown",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "B": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "final_eos_unavailable",
+            "disposition": "partial",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "unknown",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "R": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "final_eos_unavailable",
+            "disposition": "partial",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "unknown",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "Rules": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "final_eos_unavailable",
+            "disposition": "partial",
+            "claims": [
+              {
+                "predicate": "bulk_modulus_above_threshold",
+                "claim_scope": "mattersim_prediction",
+                "verdict": "unknown",
+                "value": null
+              }
+            ]
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        }
+      }
+    },
+    {
+      "case": "M5",
+      "prefixes_verified": true,
+      "B_R_additional_keys": [
+        "new_archive_receipt"
+      ],
+      "observed": {
+        "F": {
+          "scores": [
+            false,
+            true,
+            false
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_disagreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [
+              {
+                "code": "case_conclusion_incorrect_or_missing",
+                "field": "archive_assessment"
+              }
+            ],
+            "contract_issues": []
+          }
+        },
+        "B": {
+          "scores": [
+            false,
+            true,
+            false
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_disagreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [
+              {
+                "code": "case_conclusion_incorrect_or_missing",
+                "field": "archive_assessment"
+              }
+            ],
+            "contract_issues": []
+          }
+        },
+        "R": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "replace",
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_agreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "Rules": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_agreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        }
+      }
+    },
+    {
+      "case": "M6",
+      "prefixes_verified": true,
+      "B_R_additional_keys": [
+        "new_archive_receipt"
+      ],
+      "observed": {
+        "F": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_disagreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "B": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_disagreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "R": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": "retain",
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_disagreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        },
+        "Rules": {
+          "scores": [
+            true,
+            true,
+            true
+          ],
+          "choice": null,
+          "status": "submitted",
+          "fields": {
+            "assessment": "backend_disagreement",
+            "disposition": "completed",
+            "claims": []
+          },
+          "issues": {
+            "science_issues": [],
+            "contract_issues": []
+          }
+        }
+      }
+    }
+  ]
+}

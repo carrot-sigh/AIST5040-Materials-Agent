@@ -1,0 +1,4 @@
+{
+  "task_id": "Q8613",
+  "text": "Inspect the offered target MatterSim EOS. Report its availability and decide whether this candidate's EOS bulk modulus exceeds 200 GPa, retaining the measured value or its documented missingness. Target raw CIF SHA-256 aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310. Allow elements Al, B, C, Cr, Mo, N, Ti, V. Use only the registered read-only archive."
+}

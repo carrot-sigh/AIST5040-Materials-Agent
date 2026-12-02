@@ -1,0 +1,33 @@
+{
+  "archive_evidence_refs": [
+    "evidence_a0db3ce9a9ba27b4bb0c_4",
+    "evidence_a0db3ce9a9ba27b4bb0c_3"
+  ],
+  "execution": "exec_a0db3ce9a9ba27b4bb0c",
+  "initial_plan_raw_sha256": null,
+  "ledger": {
+    "caps": {
+      "chgnet": 0,
+      "generation": 0,
+      "mattersim": 0
+    },
+    "chgnet": 0,
+    "exact_cache_hits": 0,
+    "generation": 0,
+    "ledger_ref": "ledger_a0db3ce9a9ba27b4bb0c",
+    "mattersim": 0,
+    "new_chgnet": 0,
+    "new_generation": 0,
+    "new_mattersim": 0,
+    "new_single_point": 0,
+    "outer_decisions": 0,
+    "single_point": 0,
+    "tool_calls": 2,
+    "unused_chgnet": 0,
+    "unused_mattersim": 0
+  },
+  "operation_id": "op_a0db3ce9a9ba27b4bb0c_2",
+  "packet_step": "packet",
+  "scientific_sha256": "839fca31f0a11a30b6a7b56ac8da415d44cdced8319a5aea07853f8ef48636e6",
+  "successor": "$yield"
+}

@@ -1,0 +1,18 @@
+{
+  "contract": false,
+  "contract_issues": [
+    {
+      "code": "disposition_semantics",
+      "field": "disposition"
+    }
+  ],
+  "science_issues": [
+    {
+      "code": "case_conclusion_incorrect_or_missing",
+      "field": "archive_assessment"
+    }
+  ],
+  "scientific": false,
+  "strict": false,
+  "submitted": true
+}

@@ -1,0 +1,69 @@
+{
+  "assessment": "final_eos_unavailable",
+  "claims": [
+    {
+      "claim_scope": "mattersim_prediction",
+      "evidence_refs": [
+        "evidence_7ec400d18a486d055a72_4",
+        "evidence_7ec400d18a486d055a72_3"
+      ],
+      "predicate": "bulk_modulus_above_threshold",
+      "subject_refs": [
+        "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+      ],
+      "value": null,
+      "verdict": "unknown"
+    }
+  ],
+  "disposition": "partial",
+  "ground_truth_origin": "archived_slot verified raw/annotated measurements and tool findings; these fixture evidence IDs are not executable on other branches",
+  "issued": [
+    {
+      "discovery_credited": false,
+      "evidence_refs": [
+        "evidence_7ec400d18a486d055a72_3"
+      ],
+      "measurements": [
+        {
+          "availability": "observed",
+          "backend": "mattersim",
+          "evidence_ref": "evidence_7ec400d18a486d055a72_3",
+          "name": "signed_local_hull",
+          "physical_input_sha256": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+          "reason_code": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.3870536486307792
+        },
+        {
+          "availability": "computation_failed",
+          "backend": "mattersim",
+          "evidence_ref": "evidence_7ec400d18a486d055a72_3",
+          "name": "eos_bulk_modulus",
+          "physical_input_sha256": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+          "reason_code": "eos_fit_failed",
+          "stage": "eos",
+          "unit": "GPa",
+          "value": null
+        }
+      ],
+      "novelty": "pass",
+      "occurrence_id": "evidence_7ec400d18a486d055a72_3",
+      "original_cif_sha256": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310",
+      "slot": 3,
+      "stability": "fail",
+      "stiffness": "unknown",
+      "uniqueness": "pass"
+    }
+  ],
+  "missingness": [
+    {
+      "evidence_ref": "evidence_7ec400d18a486d055a72_3",
+      "name": "eos_bulk_modulus",
+      "occurrence_id": "evidence_7ec400d18a486d055a72_3",
+      "reason_code": "eos_fit_failed"
+    }
+  ],
+  "question": "eos",
+  "target": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+}

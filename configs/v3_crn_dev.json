@@ -1,0 +1,90 @@
+{
+  "acquisition": {
+    "beta": 1.0,
+    "gamma": 2.0,
+    "lambda_0": 0.03,
+    "prior_normalization": "zscore_clip",
+    "prior_scope": "all_arms"
+  },
+  "action_space": {
+    "audit": "results/v3_preflight/action_space_coverage_audit.json",
+    "reference_action_pool": "results/v3_preflight/frozen_reference_inputs/action_pool_fa6d925dd022a6caaeca3601a35390be7d144f1358698f53a990ce85afcccc79.json",
+    "reference_action_pool_sha256": "f18754e773bda87aed31dec6dc5837ae429d5e39ed205333c0f66f034940f024",
+    "requested_systems": [
+      "B-C-Ti",
+      "B-C-V",
+      "B-C-Cr",
+      "B-C-Mo",
+      "B-C-Al",
+      "B-N-Ti",
+      "B-N-V",
+      "B-N-Cr",
+      "B-N-Mo",
+      "B-N-Al"
+    ],
+    "systems": [
+      "B-C-Ti",
+      "B-C-V",
+      "B-C-Cr",
+      "B-C-Mo",
+      "Al-B-C",
+      "B-N-Ti",
+      "B-N-V",
+      "B-Cr-N",
+      "B-Mo-N",
+      "Al-B-N"
+    ]
+  },
+  "api": {
+    "api_key_env": "MIXROUTE_API_KEY",
+    "base_url": "https://api.mixroute.ai/v1",
+    "connect_timeout_seconds": 10,
+    "model": "gpt-6-sol",
+    "proxy_url": "http://127.0.0.1:17897",
+    "read_timeout_seconds": 120,
+    "total_timeout_seconds": 150
+  },
+  "api_groups": {
+    "direct_llm_diagnostic": 1.5,
+    "llm_diagnostic": 1.5,
+    "llm_scalar": 1.5
+  },
+  "budget": {
+    "evaluation_per_round": 4,
+    "generation_per_round": 16,
+    "rounds": 4
+  },
+  "crn_enabled": true,
+  "diagnostic_prompt_version": "falsification_v2",
+  "diagnostic_short_evidence_ids": true,
+  "funnel_mode": "signed_sp_hull_v3",
+  "generator": {
+    "batch_size": 16,
+    "guidance_factor": 2.0,
+    "target_hull_ev_atom": 0.05
+  },
+  "plans": {
+    "76001": [
+      "random",
+      "linucb",
+      "non_llm_prior",
+      "direct_llm_diagnostic",
+      "llm_scalar",
+      "llm_diagnostic"
+    ],
+    "76002": [
+      "random",
+      "linucb",
+      "non_llm_prior",
+      "direct_llm_diagnostic",
+      "llm_scalar",
+      "llm_diagnostic"
+    ]
+  },
+  "protocol": "v3-crn-matched-seed-development",
+  "require_non_flat_priors": true,
+  "search_reward": {
+    "reward_mode": "margin_aware_v3"
+  },
+  "shared_generation_cache_dir": "_crn_pools"
+}

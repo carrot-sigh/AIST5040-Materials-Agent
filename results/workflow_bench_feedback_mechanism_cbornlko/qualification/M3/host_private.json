@@ -1,0 +1,27 @@
+{
+  "family": "eos",
+  "overlap_with_prior_reported_cifs": {
+    "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11": []
+  },
+  "row": [
+    "M3",
+    "Q2846",
+    "eos",
+    77005,
+    "linucb",
+    1,
+    1
+  ],
+  "selection": {
+    "observations": [
+      {
+        "backend": "mattersim",
+        "method": "linucb",
+        "number": 1,
+        "seed": 77005,
+        "slot": 1
+      }
+    ]
+  },
+  "target": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11"
+}

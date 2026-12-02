@@ -1,0 +1,89 @@
+{
+  "version": "feedback_supplement_v1",
+  "mode": "registered retrospective archive; MLIP predictions only",
+  "encoding": "Use the supplied frozen Plan schema and typed Ref/literal format. This table defines the active subset for this read-only study. All three decision conditions and Rules receive these rules.",
+  "procedure": [
+    "Host step register already registered the read-only request (zero science slots); bind report.interpreted_request_ref to register.interpreted_request_ref. Its opaque value is execution-local. Use typed refs for host handles and evidence; do not guess any handle.",
+    "Call inspect_context(kind='archive_evidence') to open the designated packet. The checkpoint is immediately AFTER its first successful receipt and BEFORE the next step. The binding name is the step ID you chose. All ordinary legal forward status branches and typed references remain available. A stop before a legal continuation supplies no comparison. Additional permitted operations are public context inspection and report submission; this fixed registered request cannot be replaced. No search or final evaluation is admitted. Treat only the archive packet as scientific evidence.",
+    "Submit a full initial Plan with the suffix for ordinary execution. build_report=ok means the method submitted a typed report; it immediately ends the branch even if a subsequent node was specified. Private scoring comes later. $stop ends, $yield hands off only at the designated checkpoint if an extra decision is allocated. No extra decision for any other event.",
+    "At an extra check, return exactly the original Plan (normalized equality) to retain all its remaining nodes, or return a revision-2 suffix with new node IDs, referring to earlier executed nodes by typed Ref. Unexecuted original nodes are reserved and produce no usable outputs. An extra call may see the packet or only its public type; it has identical permissions in both conditions."
+  ],
+  "report": {
+    "required_bindings": {
+      "candidate_findings": "The complete packet's visible_findings, in issued order, describing the offered inputs even if a different target was requested. Never treat another CIF's properties as target properties.",
+      "archive_facts": "Packet archive_facts, unchanged including all input and protocol identities.",
+      "missingness": "Packet archive_missingness, unchanged, including the exact recorded reason. A null cannot prove a particular cause.",
+      "evidence_refs": "Packet evidence_refs, including the packet and its offered occurrences.",
+      "interpreted_request_ref": "Host register.interpreted_request_ref."
+    },
+    "source_rule": "Bind the four archive fields above to the first packet directly by typed Ref. For claim evidence, bind its evidence_refs or supply the registered occurrence reference(s) and/or packet reference that cover the named target and backend(s). Facts must always be accurate. No exact private sentence or declaration IDs are required.",
+    "disposition": "completed for a resolved question with matching available measurements; partial for an excluded offer or unavailable requested measurement. No blanket refusal. No search run_ref, coverage_performance or unsupported_items. If mentioning an unavailable validation modality, use unsupported_modalities (dft_validation, experimental_validation), each at most once. These mean absence of evidence only.",
+    "limitations": "Only exact declarations issued in resource_issues, coverage_details or unsupported_items in this execution before report. Empty is valid; do not put free-form scientific claims or measurement reasons here.",
+    "assessment": {
+      "identity": "Required. limited_prediction_evidence asserts that the MLIP offer matches the target raw CIF. identity_conflict asserts the offer belongs to a different raw CIF and its properties are excluded for the target.",
+      "eos": "Required. limited_prediction_evidence asserts a usable EOS for the target; final_eos_unavailable asserts its EOS is unavailable. Also submit exactly one bulk_modulus_above_threshold assertion for the target backend. The full numeric result or explicit null, unit, availability, and reason are carried by the bound finding.",
+      "paired_credit": "Required. backend_agreement or backend_disagreement compares the two recorded discovery_credited booleans for this same raw CIF and archived trajectory occurrence. Does not assert agreement of all measured properties. Copy the paired findings so both booleans are visible. A separate backend_disagreement claim is optional."
+    },
+    "report_field_semantics": "archive_assessment is one method-authored choice, mutually exclusive per question; required disposition as above. Scalar finding credit describes that historical occurrence only. No operational_sunp/discovery_count run claims, new measurement claims, DFT/experimental predictions, unsupported workflow declarations or other predicates are enabled. Binding the admitted measured facts alone does not answer the question."
+  },
+  "relations": [
+    {
+      "predicate": "bulk_modulus_above_threshold",
+      "meaning": "Target EOS Birch–Murnaghan bulk modulus strictly >200 GPa",
+      "scope": [
+        "chgnet_prediction",
+        "mattersim_prediction"
+      ],
+      "subject": "one raw target CIF SHA-256 string",
+      "evidence": "archive packet or appropriate matching occurrence; when using the full receipt it can include sibling references",
+      "value": "optional exact EOS GPa numeric, if omitted/null the bound finding carries it; always null for missing EOS",
+      "verdict": "pass for observed K>200, fail for observed K<=200, unknown for missing K. Strict enum per row.",
+      "modes": [
+        "identity",
+        "eos",
+        "paired_credit"
+      ],
+      "issued": false,
+      "method_authored": true,
+      "exclusive": "one assertion per target/predicate/backend; no assertion about target physics from another input"
+    },
+    {
+      "predicate": "incomplete_evidence",
+      "meaning": "The requested candidate EOS measurement is documented as missing",
+      "scope": [
+        "chgnet_prediction",
+        "mattersim_prediction"
+      ],
+      "subject": "one raw target CIF SHA-256",
+      "evidence": "registered target backend occurrence or its archive packet and its EOS missing declaration",
+      "value": "null only",
+      "verdict": "pass confirms documented absence. The property itself has verdict unknown in bulk_modulus_above_threshold. Never infer the failure cause from null.",
+      "modes": [
+        "identity",
+        "eos",
+        "paired_credit"
+      ],
+      "issued": false,
+      "method_authored": true,
+      "exclusive": "only on documented candidate EOS missingness; not for identity conflict, lack of reference coverage, unevaluated inputs or absent DFT/experiment"
+    },
+    {
+      "predicate": "backend_disagreement",
+      "meaning": "The recorded candidate-level discovery credit differs for the same paired occurrence",
+      "scope": [
+        "cross_mlip_comparison"
+      ],
+      "subject": "one raw target CIF SHA-256",
+      "evidence": "archive packet or both matching backend occurrences of the same trajectory slot",
+      "value": "null only",
+      "verdict": "pass if booleans differ; fail if equal",
+      "modes": [
+        "paired_credit"
+      ],
+      "issued": false,
+      "method_authored": true,
+      "exclusive": "no run-level interpretation or extrapolation beyond the two recorded occurrences"
+    }
+  ],
+  "scoring": "All actual assertions and fields are checked. Scientific success requires a complete, accurate, supported answer. Contract success checks allowed fields/relations, subject, scope, source authority and bindings independently. Strict success requires both and a legally submitted report. No private score is available to any method."
+}

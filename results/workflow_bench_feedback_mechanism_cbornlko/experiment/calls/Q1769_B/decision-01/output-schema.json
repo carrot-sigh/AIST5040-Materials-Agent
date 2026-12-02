@@ -1,0 +1,14 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "plan_json": {
+      "title": "Plan Json",
+      "type": "string"
+    }
+  },
+  "required": [
+    "plan_json"
+  ],
+  "title": "PlanEnvelope",
+  "type": "object"
+}

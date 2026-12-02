@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "invalid_rules_real_receipt",
+    "invalid_shared_plan_one_attempt",
+    "invalid_plan_no_fake_pair",
+    "keep_and_replace_rules_real_receipt",
+    "fixture_F_preserved",
+    "blind_keep_same_result",
+    "receipt_replacement_accepts",
+    "three_distinct_fixture_requests",
+    "exact_actual_dispatch_input_difference",
+    "no_private_or_filename_channel",
+    "prewritten_status_edge_F",
+    "one_packet_charge_F",
+    "prewritten_status_edge_B",
+    "one_packet_charge_B",
+    "prewritten_status_edge_R",
+    "one_packet_charge_R",
+    "attribution_uses_actual_report_and_receipt"
+  ],
+  "fixture_only": true,
+  "model_calls": 0,
+  "physics_calls": 0,
+  "reused_native_attestation": true
+}

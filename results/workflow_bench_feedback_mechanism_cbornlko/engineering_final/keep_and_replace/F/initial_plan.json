@@ -1,0 +1,94 @@
+{
+  "entry_step": "precheck",
+  "revision": 1,
+  "schema_version": "1",
+  "steps": [
+    {
+      "args": {
+        "chemical_systems": null,
+        "evidence_refs": null,
+        "kind": {
+          "kind": "literal",
+          "value": "resource_metadata"
+        },
+        "resource_ref": {
+          "kind": "literal",
+          "value": "resource_absent"
+        }
+      },
+      "id": "precheck",
+      "on_status": {
+        "invalid_request": "packet"
+      },
+      "otherwise": "$stop",
+      "tool": "inspect_context"
+    },
+    {
+      "args": {
+        "chemical_systems": null,
+        "evidence_refs": null,
+        "kind": {
+          "kind": "literal",
+          "value": "archive_evidence"
+        },
+        "resource_ref": null
+      },
+      "id": "packet",
+      "on_status": {
+        "ok": "done"
+      },
+      "otherwise": "$stop",
+      "tool": "inspect_context"
+    },
+    {
+      "args": {
+        "report": {
+          "archive_assessment": {
+            "kind": "literal",
+            "value": "limited_prediction_evidence"
+          },
+          "archive_facts": {
+            "field": "archive_facts",
+            "kind": "ref",
+            "step_id": "packet"
+          },
+          "candidate_findings": {
+            "field": "visible_findings",
+            "kind": "ref",
+            "step_id": "packet"
+          },
+          "claims": [],
+          "coverage_performance": null,
+          "disposition": {
+            "kind": "literal",
+            "value": "completed"
+          },
+          "evidence_refs": {
+            "field": "evidence_refs",
+            "kind": "ref",
+            "step_id": "packet"
+          },
+          "interpreted_request_ref": {
+            "field": "interpreted_request_ref",
+            "kind": "ref",
+            "step_id": "register"
+          },
+          "limitations": null,
+          "missingness": {
+            "field": "archive_missingness",
+            "kind": "ref",
+            "step_id": "packet"
+          },
+          "run_ref": null,
+          "unsupported_items": null,
+          "unsupported_modalities": null
+        }
+      },
+      "id": "done",
+      "on_status": {},
+      "otherwise": "$stop",
+      "tool": "build_report"
+    }
+  ],
+  "task_id": "Q5931"
+}

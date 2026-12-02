@@ -1,0 +1,29 @@
+{
+  "family": "identity",
+  "overlap_with_prior_reported_cifs": {
+    "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758": [
+      "B0"
+    ]
+  },
+  "row": [
+    "M1",
+    "Q7318",
+    "identity",
+    77002,
+    "linucb",
+    1,
+    1
+  ],
+  "selection": {
+    "observations": [
+      {
+        "backend": "mattersim",
+        "method": "linucb",
+        "number": 1,
+        "seed": 77002,
+        "slot": 1
+      }
+    ]
+  },
+  "target": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758"
+}

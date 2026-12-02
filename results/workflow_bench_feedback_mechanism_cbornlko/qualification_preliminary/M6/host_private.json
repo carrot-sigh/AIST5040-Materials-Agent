@@ -1,0 +1,36 @@
+{
+  "family": "paired_credit",
+  "overlap_with_prior_reported_cifs": {
+    "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b": [
+      "B0"
+    ]
+  },
+  "row": [
+    "M6",
+    "Q1769",
+    "paired_credit",
+    77002,
+    "linucb",
+    2,
+    2
+  ],
+  "selection": {
+    "observations": [
+      {
+        "backend": "chgnet",
+        "method": "linucb",
+        "number": 1,
+        "seed": 77002,
+        "slot": 2
+      },
+      {
+        "backend": "mattersim",
+        "method": "linucb",
+        "number": 1,
+        "seed": 77002,
+        "slot": 2
+      }
+    ]
+  },
+  "target": "8ee20d02dfd06185cc8628eefa4a2a77a371335367b8e7657ff7a7d61798414b"
+}

@@ -1,0 +1,59 @@
+{
+  "version": "formal-freeze-v10",
+  "candidate_sha256": "255bcca9243b773406c83a93bc527a56c8012ed8167db7dc4d1905d9379b6904",
+  "review_catalog_sha256": "3beff8585c929e0b21f8fd3d018dd09c07e5f44d0678e42ccc3396f0b5f36b0f",
+  "frozen_before_formal_scores": true,
+  "independent_automated_reviews": [
+    {
+      "role": "solvability_and_fairness",
+      "passed": true,
+      "blockers": [],
+      "necessary_missing": [],
+      "telemetry": {
+        "returned_model": null,
+        "returned_model_reason": "not supplied by CLI",
+        "token_fields": {
+          "input_tokens": 2170551,
+          "cached_input_tokens": 2034560,
+          "output_tokens": 13975,
+          "reasoning_output_tokens": 1071,
+          "cache_write_input_tokens": 0
+        },
+        "token_missing_reason": {},
+        "price": null,
+        "price_reason": "actual billed price not supplied by CLI",
+        "api_requests": null,
+        "api_requests_reason": "CLI process count is not API request count"
+      },
+      "context_id": "01a23504-6be5-7760-8f9d-9d40a9f0f2d7",
+      "receipt_path": "results/workflow_bench_step2_candidate_Wy0R7VS9/review_execution/review_A/review_receipt.json",
+      "receipt_sha256": "711b40f4b88bc44b1bf1653b13ac1ec008e303aa05282ba1ad08aeabecc97695"
+    },
+    {
+      "role": "evidence_and_isolation",
+      "passed": true,
+      "blockers": [],
+      "necessary_missing": [],
+      "telemetry": {
+        "returned_model": null,
+        "returned_model_reason": "not supplied by CLI",
+        "token_fields": {
+          "input_tokens": 1652557,
+          "cached_input_tokens": 1533696,
+          "output_tokens": 14595,
+          "reasoning_output_tokens": 1344,
+          "cache_write_input_tokens": 0
+        },
+        "token_missing_reason": {},
+        "price": null,
+        "price_reason": "actual billed price not supplied by CLI",
+        "api_requests": null,
+        "api_requests_reason": "CLI process count is not API request count"
+      },
+      "context_id": "01a23504-b22f-7210-ab79-da4930ef4b8b",
+      "receipt_path": "results/workflow_bench_step2_candidate_Wy0R7VS9/review_execution/review_B/review_receipt.json",
+      "receipt_sha256": "b1c6ace83113923f31f4575bb55ddde8b9ca7c4b8fedfa741953adfd03f9064e"
+    }
+  ],
+  "approval_basis": "conditional authorization recorded by project owner; human course review pending"
+}

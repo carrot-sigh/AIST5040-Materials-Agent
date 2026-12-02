@@ -1,0 +1,25 @@
+{
+  "entry_step": "packet",
+  "revision": 1,
+  "schema_version": "1",
+  "steps": [
+    {
+      "args": {
+        "chemical_systems": null,
+        "evidence_refs": null,
+        "kind": {
+          "kind": "literal",
+          "value": "archive_evidence"
+        },
+        "resource_ref": null
+      },
+      "id": "packet",
+      "on_status": {
+        "ok": "$yield"
+      },
+      "otherwise": "$stop",
+      "tool": "inspect_context"
+    }
+  ],
+  "task_id": "Q1769"
+}

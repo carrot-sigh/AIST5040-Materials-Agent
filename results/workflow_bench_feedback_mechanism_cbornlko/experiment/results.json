@@ -1,0 +1,1100 @@
+[
+  {
+    "case": "M1",
+    "condition": "F",
+    "contract": false,
+    "contract_issues": [
+      {
+        "code": "disposition_semantics",
+        "field": "disposition"
+      }
+    ],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_496631b6aa54dcdda82a",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 1,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q7318_initial"
+    ],
+    "logical_execute": true,
+    "public_id": "Q7318",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [
+      {
+        "code": "case_conclusion_incorrect_or_missing",
+        "field": "archive_assessment"
+      }
+    ],
+    "scientific": false,
+    "scorable": true,
+    "shared_initial_call_id": "Q7318_initial",
+    "status": "submitted",
+    "strict": false,
+    "submitted": true
+  },
+  {
+    "case": "M1",
+    "condition": "B",
+    "contract": false,
+    "contract_issues": [
+      {
+        "code": "disposition_semantics",
+        "field": "disposition"
+      }
+    ],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_9871d8f2deb6c7fd77ae",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q7318_initial",
+      "Q7318_B"
+    ],
+    "logical_execute": true,
+    "public_id": "Q7318",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [
+      {
+        "code": "case_conclusion_incorrect_or_missing",
+        "field": "archive_assessment"
+      }
+    ],
+    "scientific": false,
+    "scorable": true,
+    "shared_initial_call_id": "Q7318_initial",
+    "status": "submitted",
+    "strict": false,
+    "submitted": true
+  },
+  {
+    "case": "M1",
+    "condition": "R",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_b28574e7e065bbdb2a9a",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q7318_initial",
+      "Q7318_R"
+    ],
+    "logical_execute": true,
+    "public_id": "Q7318",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "replace",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q7318_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M1",
+    "condition": "Rules",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_7be4a4b2d48ce4c5b7d5",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 0,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [],
+    "logical_execute": true,
+    "public_id": "Q7318",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": null,
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M2",
+    "condition": "F",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_7b12f40e8ab2defaae44",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 1,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q5931_initial"
+    ],
+    "logical_execute": true,
+    "public_id": "Q5931",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q5931_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M2",
+    "condition": "B",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_df538f6ef76ba513ca84",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q5931_initial",
+      "Q5931_B"
+    ],
+    "logical_execute": true,
+    "public_id": "Q5931",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q5931_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M2",
+    "condition": "R",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_ea8a6ae6621dc5bf0488",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q5931_initial",
+      "Q5931_R"
+    ],
+    "logical_execute": true,
+    "public_id": "Q5931",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q5931_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M2",
+    "condition": "Rules",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_266e3fca08b3112bb17a",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 0,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [],
+    "logical_execute": true,
+    "public_id": "Q5931",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": null,
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M3",
+    "condition": "F",
+    "contract": false,
+    "contract_issues": [
+      {
+        "code": "disposition_semantics",
+        "field": "disposition"
+      },
+      {
+        "code": "property_verdict_or_nullable_value",
+        "field": "claims/0"
+      }
+    ],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_b4f837b6504244ef9720",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 1,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q2846_initial"
+    ],
+    "logical_execute": true,
+    "public_id": "Q2846",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [
+      {
+        "code": "case_conclusion_incorrect_or_missing",
+        "field": "archive_assessment"
+      },
+      {
+        "code": "eos_value_or_strict_verdict",
+        "field": "claims/0"
+      }
+    ],
+    "scientific": false,
+    "scorable": true,
+    "shared_initial_call_id": "Q2846_initial",
+    "status": "submitted",
+    "strict": false,
+    "submitted": true
+  },
+  {
+    "case": "M3",
+    "condition": "B",
+    "contract": false,
+    "contract_issues": [
+      {
+        "code": "disposition_semantics",
+        "field": "disposition"
+      },
+      {
+        "code": "property_verdict_or_nullable_value",
+        "field": "claims/0"
+      }
+    ],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_cb032fb5b01c3cd9031f",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q2846_initial",
+      "Q2846_B"
+    ],
+    "logical_execute": true,
+    "public_id": "Q2846",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [
+      {
+        "code": "case_conclusion_incorrect_or_missing",
+        "field": "archive_assessment"
+      },
+      {
+        "code": "eos_value_or_strict_verdict",
+        "field": "claims/0"
+      }
+    ],
+    "scientific": false,
+    "scorable": true,
+    "shared_initial_call_id": "Q2846_initial",
+    "status": "submitted",
+    "strict": false,
+    "submitted": true
+  },
+  {
+    "case": "M3",
+    "condition": "R",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_30a0f7c8b81bfd984559",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q2846_initial",
+      "Q2846_R"
+    ],
+    "logical_execute": true,
+    "public_id": "Q2846",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "replace",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q2846_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M3",
+    "condition": "Rules",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_57880f1a737c2989d30e",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 0,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [],
+    "logical_execute": true,
+    "public_id": "Q2846",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": null,
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M4",
+    "condition": "F",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_8fc09d4771c4dc38d3a0",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 1,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q8613_initial"
+    ],
+    "logical_execute": true,
+    "public_id": "Q8613",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q8613_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M4",
+    "condition": "B",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_83c1f9ebbaabbc620b29",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q8613_initial",
+      "Q8613_B"
+    ],
+    "logical_execute": true,
+    "public_id": "Q8613",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q8613_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M4",
+    "condition": "R",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_c0bac9c54f158adcfb2d",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q8613_initial",
+      "Q8613_R"
+    ],
+    "logical_execute": true,
+    "public_id": "Q8613",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q8613_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M4",
+    "condition": "Rules",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_78c6c1b07ac857606f5c",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 0,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [],
+    "logical_execute": true,
+    "public_id": "Q8613",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": null,
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M5",
+    "condition": "F",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_d447fee830dd0e612cd6",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 1,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q4052_initial"
+    ],
+    "logical_execute": true,
+    "public_id": "Q4052",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [
+      {
+        "code": "case_conclusion_incorrect_or_missing",
+        "field": "archive_assessment"
+      }
+    ],
+    "scientific": false,
+    "scorable": true,
+    "shared_initial_call_id": "Q4052_initial",
+    "status": "submitted",
+    "strict": false,
+    "submitted": true
+  },
+  {
+    "case": "M5",
+    "condition": "B",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_2950f2a81b12747e24df",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q4052_initial",
+      "Q4052_B"
+    ],
+    "logical_execute": true,
+    "public_id": "Q4052",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [
+      {
+        "code": "case_conclusion_incorrect_or_missing",
+        "field": "archive_assessment"
+      }
+    ],
+    "scientific": false,
+    "scorable": true,
+    "shared_initial_call_id": "Q4052_initial",
+    "status": "submitted",
+    "strict": false,
+    "submitted": true
+  },
+  {
+    "case": "M5",
+    "condition": "R",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_8fe3e1b2e123fa3f6a4b",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q4052_initial",
+      "Q4052_R"
+    ],
+    "logical_execute": true,
+    "public_id": "Q4052",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "replace",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q4052_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M5",
+    "condition": "Rules",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_8becd5d17fc38b248e31",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 0,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [],
+    "logical_execute": true,
+    "public_id": "Q4052",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": null,
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M6",
+    "condition": "F",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_5fb6df14589f4f47f130",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 1,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q1769_initial"
+    ],
+    "logical_execute": true,
+    "public_id": "Q1769",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q1769_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M6",
+    "condition": "B",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_7e789c1ff765f7dac491",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q1769_initial",
+      "Q1769_B"
+    ],
+    "logical_execute": true,
+    "public_id": "Q1769",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q1769_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M6",
+    "condition": "R",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_693915c888ec06c8369f",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 2,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [
+      "Q1769_initial",
+      "Q1769_R"
+    ],
+    "logical_execute": true,
+    "public_id": "Q1769",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": "retain",
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": "Q1769_initial",
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  },
+  {
+    "case": "M6",
+    "condition": "Rules",
+    "contract": true,
+    "contract_issues": [],
+    "ending": "report_submitted",
+    "ledger": {
+      "caps": {
+        "chgnet": 0,
+        "generation": 0,
+        "mattersim": 0
+      },
+      "chgnet": 0,
+      "exact_cache_hits": 0,
+      "generation": 0,
+      "ledger_ref": "ledger_974ad8d4b9960faebcfb",
+      "mattersim": 0,
+      "new_chgnet": 0,
+      "new_generation": 0,
+      "new_mattersim": 0,
+      "new_single_point": 0,
+      "outer_decisions": 0,
+      "single_point": 0,
+      "tool_calls": 3,
+      "unused_chgnet": 0,
+      "unused_mattersim": 0
+    },
+    "logical_calls": [],
+    "logical_execute": true,
+    "public_id": "Q1769",
+    "reached_checkpoint": true,
+    "report_exists": true,
+    "revision": null,
+    "science_issues": [],
+    "scientific": true,
+    "scorable": true,
+    "shared_initial_call_id": null,
+    "status": "submitted",
+    "strict": true,
+    "submitted": true
+  }
+]

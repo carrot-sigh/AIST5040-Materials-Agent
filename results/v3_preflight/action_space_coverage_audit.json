@@ -1,0 +1,1144 @@
+{
+  "frozen_systems": [
+    "B-C-Ti",
+    "B-C-V",
+    "B-C-Cr",
+    "B-C-Mo",
+    "Al-B-C",
+    "B-N-Ti",
+    "B-N-V",
+    "B-Cr-N",
+    "B-Mo-N",
+    "Al-B-N"
+  ],
+  "primary_systems_passing": 10,
+  "raw_non_llm_prior_has_variance": true,
+  "raw_non_llm_prior_primary_grid": {
+    "B-C-Al": 0.9083969465648855,
+    "B-C-Cr": 0.9197080291970803,
+    "B-C-Mo": 0.920863309352518,
+    "B-C-Ti": 0.920863309352518,
+    "B-C-V": 0.920863309352518,
+    "B-N-Al": 0.8865979381443299,
+    "B-N-Cr": 0.9435897435897436,
+    "B-N-Mo": 0.907563025210084,
+    "B-N-Ti": 0.9112903225806451,
+    "B-N-V": 0.8932038834951457
+  },
+  "reference_action_pool": "results/v3_preflight/frozen_reference_inputs/action_pool_fa6d925dd022a6caaeca3601a35390be7d144f1358698f53a990ce85afcccc79.json",
+  "reference_action_pool_sha256": "f18754e773bda87aed31dec6dc5837ae429d5e39ed205333c0f66f034940f024",
+  "reference_sha256": "ab1b4426901ff7b0f8af6ee9c3cc0dd2fbe4b65c758ef2a95683071492d1c51d",
+  "rows": [
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-Ti": 4,
+        "B-Ti": 11,
+        "C": 63,
+        "C-Ti": 15,
+        "Ti": 12
+      },
+      "alex_mp_ternary": 4,
+      "alex_mp_ternary_count": 4,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 4,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-Ti": 4,
+          "B-Ti": 11,
+          "C": 53,
+          "C-Ti": 15,
+          "Ti": 12
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 4,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 4,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-Ti": 4,
+          "B-Ti": 11,
+          "C": 51,
+          "C-Ti": 15,
+          "Ti": 12
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Ti",
+      "pass": true,
+      "system": "B-C-Ti",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-V": 5,
+        "B-V": 11,
+        "C": 63,
+        "C-V": 21,
+        "V": 5
+      },
+      "alex_mp_ternary": 5,
+      "alex_mp_ternary_count": 5,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 5,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-V": 5,
+          "B-V": 11,
+          "C": 53,
+          "C-V": 21,
+          "V": 5
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 5,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 5,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-V": 5,
+          "B-V": 11,
+          "C": 51,
+          "C-V": 21,
+          "V": 5
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "V",
+      "pass": true,
+      "system": "B-C-V",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-Cr": 2,
+        "B-Cr": 15,
+        "C": 63,
+        "C-Cr": 17,
+        "Cr": 6
+      },
+      "alex_mp_ternary": 2,
+      "alex_mp_ternary_count": 2,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 2,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-Cr": 2,
+          "B-Cr": 15,
+          "C": 53,
+          "C-Cr": 17,
+          "Cr": 6
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 2,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 2,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-Cr": 2,
+          "B-Cr": 15,
+          "C": 51,
+          "C-Cr": 17,
+          "Cr": 6
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Cr",
+      "pass": true,
+      "system": "B-C-Cr",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-Mo": 2,
+        "B-Mo": 16,
+        "C": 63,
+        "C-Mo": 15,
+        "Mo": 9
+      },
+      "alex_mp_ternary": 2,
+      "alex_mp_ternary_count": 2,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 2,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-Mo": 2,
+          "B-Mo": 16,
+          "C": 53,
+          "C-Mo": 15,
+          "Mo": 9
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 2,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 2,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-Mo": 2,
+          "B-Mo": 16,
+          "C": 51,
+          "C-Mo": 15,
+          "Mo": 9
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Mo",
+      "pass": true,
+      "system": "B-C-Mo",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "Al": 15,
+        "Al-B": 4,
+        "Al-B-C": 6,
+        "Al-C": 9,
+        "B": 15,
+        "B-C": 19,
+        "C": 63
+      },
+      "alex_mp_ternary": 6,
+      "alex_mp_ternary_count": 6,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 6,
+        "closed": true,
+        "counts": {
+          "Al": 15,
+          "Al-B": 4,
+          "Al-B-C": 6,
+          "Al-C": 8,
+          "B": 14,
+          "B-C": 19,
+          "C": 53
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 6,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 6,
+        "closed": true,
+        "counts": {
+          "Al": 15,
+          "Al-B": 4,
+          "Al-B-C": 6,
+          "Al-C": 9,
+          "B": 15,
+          "B-C": 19,
+          "C": 51
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Al",
+      "pass": true,
+      "system": "B-C-Al",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-N": 29,
+        "B-N-Ti": 4,
+        "B-Ti": 11,
+        "N": 26,
+        "N-Ti": 27,
+        "Ti": 12
+      },
+      "alex_mp_ternary": 4,
+      "alex_mp_ternary_count": 4,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 4,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-N": 19,
+          "B-N-Ti": 4,
+          "B-Ti": 11,
+          "N": 26,
+          "N-Ti": 27,
+          "Ti": 12
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 4,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 4,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-N": 19,
+          "B-N-Ti": 4,
+          "B-Ti": 11,
+          "N": 26,
+          "N-Ti": 27,
+          "Ti": 12
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Ti",
+      "pass": true,
+      "system": "B-N-Ti",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-N": 29,
+        "B-N-V": 0,
+        "B-V": 11,
+        "N": 26,
+        "N-V": 17,
+        "V": 5
+      },
+      "alex_mp_ternary": 0,
+      "alex_mp_ternary_count": 0,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 0,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-N": 19,
+          "B-N-V": 0,
+          "B-V": 11,
+          "N": 26,
+          "N-V": 17,
+          "V": 5
+        },
+        "missing": [],
+        "required_subsystem_count": 6,
+        "subsystems_present": 6,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 0,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 0,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-N": 19,
+          "B-N-V": 0,
+          "B-V": 11,
+          "N": 26,
+          "N-V": 17,
+          "V": 5
+        },
+        "missing": [],
+        "required_subsystem_count": 6,
+        "subsystems_present": 6,
+        "ternary_cache_complete": true
+      },
+      "metal": "V",
+      "pass": true,
+      "system": "B-N-V",
+      "ternary_closure_mode": "boundary_closed_no_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-Cr": 15,
+        "B-Cr-N": 1,
+        "B-N": 29,
+        "Cr": 6,
+        "Cr-N": 103,
+        "N": 26
+      },
+      "alex_mp_ternary": 1,
+      "alex_mp_ternary_count": 1,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 1,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-Cr": 15,
+          "B-Cr-N": 1,
+          "B-N": 19,
+          "Cr": 6,
+          "Cr-N": 103,
+          "N": 26
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 1,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 1,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-Cr": 15,
+          "B-Cr-N": 1,
+          "B-N": 19,
+          "Cr": 6,
+          "Cr-N": 103,
+          "N": 26
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Cr",
+      "pass": true,
+      "system": "B-N-Cr",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-Mo": 16,
+        "B-Mo-N": 1,
+        "B-N": 29,
+        "Mo": 9,
+        "Mo-N": 23,
+        "N": 26
+      },
+      "alex_mp_ternary": 1,
+      "alex_mp_ternary_count": 1,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 1,
+        "closed": true,
+        "counts": {
+          "B": 14,
+          "B-Mo": 16,
+          "B-Mo-N": 1,
+          "B-N": 19,
+          "Mo": 9,
+          "Mo-N": 23,
+          "N": 26
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 1,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 1,
+        "closed": true,
+        "counts": {
+          "B": 15,
+          "B-Mo": 16,
+          "B-Mo-N": 1,
+          "B-N": 19,
+          "Mo": 9,
+          "Mo-N": 23,
+          "N": 26
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Mo",
+      "pass": true,
+      "system": "B-N-Mo",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "Al": 15,
+        "Al-B": 4,
+        "Al-B-N": 3,
+        "Al-N": 5,
+        "B": 15,
+        "B-N": 29,
+        "N": 26
+      },
+      "alex_mp_ternary": 3,
+      "alex_mp_ternary_count": 3,
+      "chgnet": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 3,
+        "closed": true,
+        "counts": {
+          "Al": 15,
+          "Al-B": 4,
+          "Al-B-N": 3,
+          "Al-N": 5,
+          "B": 14,
+          "B-N": 19,
+          "N": 26
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 3,
+      "grid": "primary",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 6,
+        "cached_ternary_count": 3,
+        "closed": true,
+        "counts": {
+          "Al": 15,
+          "Al-B": 4,
+          "Al-B-N": 3,
+          "Al-N": 5,
+          "B": 15,
+          "B-N": 19,
+          "N": 26
+        },
+        "missing": [],
+        "required_subsystem_count": 7,
+        "subsystems_present": 7,
+        "ternary_cache_complete": true
+      },
+      "metal": "Al",
+      "pass": true,
+      "system": "B-N-Al",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-Nb": 4,
+        "B-Nb": 8,
+        "C": 63,
+        "C-Nb": 18,
+        "Nb": 5
+      },
+      "alex_mp_ternary": 4,
+      "alex_mp_ternary_count": 4,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-Nb": 0,
+          "B-Nb": 0,
+          "C": 53,
+          "C-Nb": 0,
+          "Nb": 0
+        },
+        "missing": [
+          "Nb",
+          "B-Nb",
+          "C-Nb",
+          "B-C-Nb"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 4,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-Nb": 0,
+          "B-Nb": 0,
+          "C": 51,
+          "C-Nb": 0,
+          "Nb": 0
+        },
+        "missing": [
+          "Nb",
+          "B-Nb",
+          "C-Nb",
+          "B-C-Nb"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "metal": "Nb",
+      "pass": false,
+      "system": "B-C-Nb",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-W": 0,
+        "B-W": 15,
+        "C": 63,
+        "C-W": 10,
+        "W": 8
+      },
+      "alex_mp_ternary": 0,
+      "alex_mp_ternary_count": 0,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-W": 0,
+          "B-W": 0,
+          "C": 53,
+          "C-W": 0,
+          "W": 0
+        },
+        "missing": [
+          "W",
+          "B-W",
+          "C-W"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 0,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-W": 0,
+          "B-W": 0,
+          "C": 51,
+          "C-W": 0,
+          "W": 0
+        },
+        "missing": [
+          "W",
+          "B-W",
+          "C-W"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "metal": "W",
+      "pass": false,
+      "system": "B-C-W",
+      "ternary_closure_mode": "boundary_closed_no_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-Sc": 8,
+        "B-Sc": 4,
+        "C": 63,
+        "C-Sc": 23,
+        "Sc": 10
+      },
+      "alex_mp_ternary": 8,
+      "alex_mp_ternary_count": 8,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-Sc": 0,
+          "B-Sc": 0,
+          "C": 53,
+          "C-Sc": 0,
+          "Sc": 0
+        },
+        "missing": [
+          "Sc",
+          "B-Sc",
+          "C-Sc",
+          "B-C-Sc"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "element_policy": false,
+      "expected_unique_ternary_cache_count": 8,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-Sc": 0,
+          "B-Sc": 0,
+          "C": 51,
+          "C-Sc": 0,
+          "Sc": 0
+        },
+        "missing": [
+          "Sc",
+          "B-Sc",
+          "C-Sc",
+          "B-C-Sc"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "metal": "Sc",
+      "pass": false,
+      "system": "B-C-Sc",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-C": 19,
+        "B-C-Si": 0,
+        "B-Si": 6,
+        "C": 63,
+        "C-Si": 35,
+        "Si": 41
+      },
+      "alex_mp_ternary": 0,
+      "alex_mp_ternary_count": 0,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-C": 19,
+          "B-C-Si": 0,
+          "B-Si": 0,
+          "C": 53,
+          "C-Si": 0,
+          "Si": 0
+        },
+        "missing": [
+          "Si",
+          "B-Si",
+          "C-Si"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 0,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-C": 19,
+          "B-C-Si": 0,
+          "B-Si": 0,
+          "C": 51,
+          "C-Si": 0,
+          "Si": 0
+        },
+        "missing": [
+          "Si",
+          "B-Si",
+          "C-Si"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "metal": "Si",
+      "pass": false,
+      "system": "B-C-Si",
+      "ternary_closure_mode": "boundary_closed_no_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-N": 29,
+        "B-N-Nb": 0,
+        "B-Nb": 8,
+        "N": 26,
+        "N-Nb": 27,
+        "Nb": 5
+      },
+      "alex_mp_ternary": 0,
+      "alex_mp_ternary_count": 0,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-N": 19,
+          "B-N-Nb": 0,
+          "B-Nb": 0,
+          "N": 26,
+          "N-Nb": 0,
+          "Nb": 0
+        },
+        "missing": [
+          "Nb",
+          "B-Nb",
+          "N-Nb"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 0,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-N": 19,
+          "B-N-Nb": 0,
+          "B-Nb": 0,
+          "N": 26,
+          "N-Nb": 0,
+          "Nb": 0
+        },
+        "missing": [
+          "Nb",
+          "B-Nb",
+          "N-Nb"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "metal": "Nb",
+      "pass": false,
+      "system": "B-N-Nb",
+      "ternary_closure_mode": "boundary_closed_no_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-N": 29,
+        "B-N-W": 1,
+        "B-W": 15,
+        "N": 26,
+        "N-W": 30,
+        "W": 8
+      },
+      "alex_mp_ternary": 1,
+      "alex_mp_ternary_count": 1,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-N": 19,
+          "B-N-W": 0,
+          "B-W": 0,
+          "N": 26,
+          "N-W": 0,
+          "W": 0
+        },
+        "missing": [
+          "W",
+          "B-W",
+          "N-W",
+          "B-N-W"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 1,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-N": 19,
+          "B-N-W": 0,
+          "B-W": 0,
+          "N": 26,
+          "N-W": 0,
+          "W": 0
+        },
+        "missing": [
+          "W",
+          "B-W",
+          "N-W",
+          "B-N-W"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "metal": "W",
+      "pass": false,
+      "system": "B-N-W",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-N": 29,
+        "B-N-Sc": 1,
+        "B-Sc": 4,
+        "N": 26,
+        "N-Sc": 10,
+        "Sc": 10
+      },
+      "alex_mp_ternary": 1,
+      "alex_mp_ternary_count": 1,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-N": 19,
+          "B-N-Sc": 0,
+          "B-Sc": 0,
+          "N": 26,
+          "N-Sc": 0,
+          "Sc": 0
+        },
+        "missing": [
+          "Sc",
+          "B-Sc",
+          "N-Sc",
+          "B-N-Sc"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "element_policy": false,
+      "expected_unique_ternary_cache_count": 1,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-N": 19,
+          "B-N-Sc": 0,
+          "B-Sc": 0,
+          "N": 26,
+          "N-Sc": 0,
+          "Sc": 0
+        },
+        "missing": [
+          "Sc",
+          "B-Sc",
+          "N-Sc",
+          "B-N-Sc"
+        ],
+        "required_subsystem_count": 7,
+        "subsystems_present": 3,
+        "ternary_cache_complete": false
+      },
+      "metal": "Sc",
+      "pass": false,
+      "system": "B-N-Sc",
+      "ternary_closure_mode": "complete_alex_mp_ternary"
+    },
+    {
+      "alex_mp_subsystems": {
+        "B": 15,
+        "B-N": 29,
+        "B-N-Si": 0,
+        "B-Si": 6,
+        "N": 26,
+        "N-Si": 18,
+        "Si": 41
+      },
+      "alex_mp_ternary": 0,
+      "alex_mp_ternary_count": 0,
+      "chgnet": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 14,
+          "B-N": 19,
+          "B-N-Si": 0,
+          "B-Si": 0,
+          "N": 26,
+          "N-Si": 0,
+          "Si": 0
+        },
+        "missing": [
+          "Si",
+          "B-Si",
+          "N-Si"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "element_policy": true,
+      "expected_unique_ternary_cache_count": 0,
+      "grid": "fallback",
+      "mattergen": true,
+      "mattersim": {
+        "boundary_subsystems_present": 3,
+        "cached_ternary_count": 0,
+        "closed": false,
+        "counts": {
+          "B": 15,
+          "B-N": 19,
+          "B-N-Si": 0,
+          "B-Si": 0,
+          "N": 26,
+          "N-Si": 0,
+          "Si": 0
+        },
+        "missing": [
+          "Si",
+          "B-Si",
+          "N-Si"
+        ],
+        "required_subsystem_count": 6,
+        "subsystems_present": 3,
+        "ternary_cache_complete": true
+      },
+      "metal": "Si",
+      "pass": false,
+      "system": "B-N-Si",
+      "ternary_closure_mode": "boundary_closed_no_alex_mp_ternary"
+    }
+  ],
+  "source": {
+    "benchmark": "benchmark/phase4-v2/frozen/benchmark.json",
+    "cache": "results/reference_energy_cache_v31",
+    "checkpoint_config_sha256": "41dd8cdbeed13c13b2dcfa9d6657b79be3bf9c738bad75c57a6b40f9c948e73d"
+  },
+  "status": "qualified",
+  "substitutions": {
+    "Al": "Al",
+    "Cr": "Cr",
+    "Mo": "Mo",
+    "Ti": "Ti",
+    "V": "V"
+  }
+}

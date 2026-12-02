@@ -1,0 +1,16 @@
+{
+  "evaluation_slots": 16,
+  "files": {
+    "decisions/initial_shared.json": "5c569c9854b78c93af459090d3a73c0ff991ad8e385422be59e869461073b181",
+    "decisions/linucb_2.json": "a172817503391a0e83b6c05e7e8d90d97364247f5c6aa24e191243e5f63eed80",
+    "decisions/linucb_3.json": "7c6ee6c3dfa37bd857c2a831ca808af93a154c6b2c059ada862a9b5b7266d034",
+    "decisions/linucb_4.json": "cc30eeef51ad3137820bcbeb14f6e533c49df02e1d79c22f54f08f868e5bac7a",
+    "trajectories/linucb/round-1.json": "f6aa3cd8994f7c9c56aacc8d0f837f1e115c577adca163746fdad02c0bde5f0d",
+    "trajectories/linucb/round-2.json": "73f1efdbf8c5ebf691f46fdab3b477d1bc58c08fcd27b638a1cb9d3e3331525d",
+    "trajectories/linucb/round-3.json": "ce3779e72cff54212d063e146a106827ea489d111d4021a4b0ebf7a54d1ad99a",
+    "trajectories/linucb/round-4.json": "29034d858420a4c1c1e64d99997ca130a4b73b939f9999e585698dd9d1f9a046"
+  },
+  "generation_slots": 64,
+  "sealed_unix": 1796112480.4103966,
+  "trajectory_sha256": "5271d3306b4edd9477aba739d9f2d892e839883cfc10198e060ea658306be7db"
+}

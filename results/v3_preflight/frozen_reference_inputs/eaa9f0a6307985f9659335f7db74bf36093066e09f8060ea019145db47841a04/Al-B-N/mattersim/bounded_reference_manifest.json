@@ -1,0 +1,681 @@
+{
+  "coverage": {
+    "missing_subsystems": [],
+    "subsystem_counts": {
+      "Al": 15,
+      "Al-B": 4,
+      "Al-B-N": 3,
+      "Al-N": 5,
+      "B": 15,
+      "B-N": 19,
+      "N": 26
+    }
+  },
+  "included_structure_hashes": [
+    "410d5064f65af026c0bf9e2f35bbaf74f34f7a8602e7304da58ec51363eea520",
+    "cc6686c99a004b884b403d54494f1478de04369f34082c74c48f7223a63f641c",
+    "1ef2d610edc9bd53f799970242e19af2c92e99fcbefd3a0c554a492d0fe03a28",
+    "9af68d2613dc657caa93f383cc30a407f1e96aa5e7f9a34128012cf2ebfe4d1a",
+    "6da431e1eea90612d8a508fd0b1605b6d2231e7c4bae092cb2dce9cff450a8f1",
+    "c2f56b821f4e9b0c92ac7ac2eddebad28949d136c083f5e465ad6cf0c3c6f715",
+    "ccbf8e0d56f47c9e18f0ff20f659e52f0fa3ffc186bce7ec9e9639f1b3bdd813",
+    "b32981b3b640c8bebebe47a427024a0b99cc2861112915add503cf5cf35ed426",
+    "b1682374f25e64653429b13f576d2a02554e337b334559472d5e7815a12e56ae",
+    "fda66479138e47ea9471c05444d9fbc3b206365b3e2db41f334f048fd76fa2e1",
+    "6c564f497f2e05b0300496d40c04d976f6d1b7c4c5ba714efc6ff5a693101e0b",
+    "c12c899251af06bef9154669d7de716115749e4de2412d1f18f21df4707dbc36",
+    "7b29f1b664d41023c6e46d384bc2bc8cf6ac5200f85a2002c0b7a091e7e9fb4e",
+    "ad8c3662c5f812395c5bef0e88fa322a3b8089eb9c8941a3e8feaeecb56402e7",
+    "aef1c08c29db2e1151c70efb132d9ecedab0b84262a99f91321df4bfbfc5957c",
+    "55c1e16735fea552c8d934afa7089efcf4ca58721a89504d1e2022589a6b9eec",
+    "e981174ee785f9bac637a08e0121d9d408d9f1f39724e39da8d8e4157393dff7",
+    "24b37d1fc6c90f80a8ea9c79775320845114887bff7f39af5e4997c6f6ea2a93",
+    "4b0c1ad727f2f8f3e0f1a6ec4e53e76e1c83a77efc346a49a02e5dc788e4dc3a",
+    "90c91c82e5161a8819a33beb0b1b2588a93daac2d63ec925b3b032613ce077d0",
+    "57a2f1f5564370b2354582fa663f3f6da1729d0e257cb822dfb545ecd53834c3",
+    "0c16d7f7ee0faade0c145e9347f50563233a97886742d0ad94730e1448877c83",
+    "2b998bc51e29396b4ed2f8b5b07d0922ce6ee570c0d6cff43ca321de804d9f56",
+    "f6dc469d8a1acdd215a6b977abedf8a5cdf77f3e2285072415c288d52c760eca",
+    "867aa28c37da9c9bff5d8e7e10a7b2eb61b2004acbdb0842c7eb12ccee5db285",
+    "1c61c56c26288a90a72ef723fab08f99b3d8674fc16224dd8e9a7ce4fb3c834a",
+    "abb9be99bc8a6ab77daa9bfbaf20086b34de96402d5dbcdbf82871a4a1bd131a",
+    "88dedc6840828012db4769b6663dfa1d7b7aa0a64639bc43239f6f789d63344c",
+    "8817a9465a63eadc39f5610ad3541c3e39a6c03bc79798b0db485509c1d46008",
+    "d5ae59b0f927e5e88bbf9bd70445799647e205646cc3d8e5aec8bd9dcf8fbf86",
+    "ae8f94b217c83c22c80351dc173321eb3df33046955ef7d5426a4f1b28adbcc4",
+    "4679ace168312c60eb82d5de619728e8ac6b6ed9cebf2b10ee48feba7d692be9",
+    "04a22ba65241dee368e90a54dcd852f9fadda606feb35e34ef503746b62fea42",
+    "06ca07e8a07aa2b7ebebf77fa08a832ddc72b06cf80b0af2c15a64b9b1b40834",
+    "6304b5eaae30d9b18dff0a16e0c05119f14210181b2c3d60d16e598527963b57",
+    "90e01d69bc18caa3eef64831c84de37f83c42841aa1e72f685595ed2ed066416",
+    "52ac3fbd3838fa9798650bfa6b335e3e60d3ccafabb9e03368b16a9ab3a12222",
+    "b56d8f8d04fc42f78cb6b67bb70bd55949505c2cae44e3103719e51a4b41d798",
+    "bdd2582633bdc87b02cd8b2d66c15802398f50d5600665ddfa0a58c848781da2",
+    "67124aeb2fe60dd144531499743b4c65760b3d477d931d1587e5a46f1e10ffcf",
+    "53d1f093a7c8676818e426c16a82920b3c61a645a7c22252a4f4fc0a2bb17b0e",
+    "bae04316b1014b00bace3774b9a65c06f39df723e8cc358880d30339600e95c2",
+    "d2e146191bb474c65f17ca148fab88f9d6357886dde7e1b07fd9e00aded1c4b1",
+    "2f3682ff52aec7bae1a7cfa25fd8921be40b201f9984edc4865de76b558a3cc0",
+    "cdccd41bf2e6ca16b9d5204df6d5a0595c8830ac415dbdd760cbf5728a7dd6ca",
+    "403292cc47956bf177bcd40d4246a16eda4f70ba9cfef1c7d26d3c20d2c24352",
+    "b0dcf518dda8ee2ac8af83bc9e8ffb43b5972f5f5b819694532e5de6c59e3bed",
+    "b8051d6234cd5ca0bb0c6ac2e584b789be4750eb236bc144acf440a03b789551",
+    "c771004d34ad411fb82adbff8af12063794353bd4e4ab56f01f1e3842bf59abf",
+    "894baab17878658c1fbe20cbe7308305b050e43f56ad4793152d31c5e0997fe8",
+    "21fb29d966f89e909763736b1fd26f059a6ee5c7df204925c1f7fa812b29c152",
+    "ff291ae087e346fc644a729bee8db19b5e835685c6624696cd326c19d3edb661",
+    "43f24ebddfac7d5afb1528dd512e4c9b81f680900093556752221dc87f5e5eda",
+    "799ae8f83d54f82720050b5010ae591477089f48bfa3fb6fae4cab3a62764009",
+    "ac9055aef61e6117b44db9eb4103cc68ce0783c339e02a4e7724cec6ad9a5c39",
+    "277f864c1f5becd7332ec893ecf8ca93e317947a4b599efaec70c8daa8c381d0",
+    "2b28883dc695bc36638b219854f7ba52009f63ecda5e186488dbbd804057dd15",
+    "f4dff38b0775672b164655c372c6a4e0881e305f3a441712416f2a98336b228d",
+    "591043dfa19d09c8711dd6e0431afce3af018dacc6d4012bfdd6d572cefcde98",
+    "60c7669c81d9b2dd904e181446c18112b8a62c755eec5d367ef40ed2c704c9da",
+    "df05f92cd59d80bfdffda53b96e61d0d8ce537765e31bc0182357e007a90d503",
+    "2e91c64df1cc97325ff242923ee3495e1f7fc8ca19af07ade24a60b032ba5e41",
+    "968977f22d7fec9e102ec2365f24c9d17cdf446d75d8b027df8fdca41a5c348a",
+    "df12d0a5b8192af4643ab1caf824106010c421dd6ff99bfb569f903e95929b1f",
+    "fe692f58efd34a3ab2d8625058a8e47d1ac093328322de2c47dd403b5de64e21",
+    "c41a8f566c9a775df736d5086758d48a04835acd8c3748e050e10bc303e471d1",
+    "99528e1303ecdf33016ecdcfba3d5bb1688c8f1a4e80e822150d3cc5ff0ff2d6",
+    "a825a192b47c53b685f91c8d7fe73beced740bbd32b297489a8f93ecb982d30c",
+    "d5241375c2a94dc25e5b4a3ae5f1d9d6c937c28da099b0da3a1b847d47230e44",
+    "6367530fa738b9894fae4ba6540cca2d8af79509516f6dd63d616b008885351c",
+    "9212d680738d3869e9d19a92b9dba58c5cca4c1be559e50f255c1ddd48bb040b",
+    "d185c984891a808d752c68e304429aa04ab00b9349d969922baf308fb1c0a45b",
+    "21112dc568a7dba7d8a18089a79ae4b2c37c6c3c5cc1ec611ee1648063198486",
+    "643a7149447b2fb71477bb787d9f30f369c517057f57e15e479c0fabe0048436",
+    "cffac7f28a88a0c3a96f1cf29e114a8983f0ba8e25e5254490973f9fa8537243",
+    "aca2605944a6e29d768ab83dd44c53c33dcb2599aa4143f9c649e13e12329296",
+    "1c8bfad9a4eb4281e32b804f7271ad72444e5e66ee414bf2b08cf0032c4b9e52",
+    "0044f7ad003c4eb56e32a4673e624700f315b75616adf30cee2bf2ac684ce034",
+    "4cdb6ff69ed71fed6871cae9717d2a8fd8ba575d8afaf0bf91e192d154569ccf",
+    "f9d2d090aed94e6be0b570b8abb206e5eb1d78818a7dac3af10aa70ca1807bfb",
+    "dffea4b27cfb82d91d1bcb8c81f4c2da81ff6214fed6b14157b112d18c4f90bf",
+    "c427739e90bf7debf57d9bfcf7e697b578531006a4fcb0614e2683f203aefba6",
+    "a4adeb43dea798ea55d91e0749dabb0ca930f6e6a0480314da0b8b0320904a28",
+    "fd7c7398f23da41b1e9aae14bb706bbd0102d76176acbf3c19849ba2f0e82e4d",
+    "e84284d9bd2e69b6515c8193d3c59ec56e759fd3cea7a5d3b255d2eb1804886b",
+    "4b502b71a5db960f76158ebc33cce77375dea27dfa2b7cfb2f419aea2dbd290a",
+    "e08153a036d45d0e15d9a22692f58fb66357159d281c392deadba75503661ee2"
+  ],
+  "nested_sets": {
+    "expanded_all": [
+      "410d5064f65af026c0bf9e2f35bbaf74f34f7a8602e7304da58ec51363eea520",
+      "cc6686c99a004b884b403d54494f1478de04369f34082c74c48f7223a63f641c",
+      "1ef2d610edc9bd53f799970242e19af2c92e99fcbefd3a0c554a492d0fe03a28",
+      "9af68d2613dc657caa93f383cc30a407f1e96aa5e7f9a34128012cf2ebfe4d1a",
+      "6da431e1eea90612d8a508fd0b1605b6d2231e7c4bae092cb2dce9cff450a8f1",
+      "c2f56b821f4e9b0c92ac7ac2eddebad28949d136c083f5e465ad6cf0c3c6f715",
+      "ccbf8e0d56f47c9e18f0ff20f659e52f0fa3ffc186bce7ec9e9639f1b3bdd813",
+      "b32981b3b640c8bebebe47a427024a0b99cc2861112915add503cf5cf35ed426",
+      "b1682374f25e64653429b13f576d2a02554e337b334559472d5e7815a12e56ae",
+      "fda66479138e47ea9471c05444d9fbc3b206365b3e2db41f334f048fd76fa2e1",
+      "6c564f497f2e05b0300496d40c04d976f6d1b7c4c5ba714efc6ff5a693101e0b",
+      "c12c899251af06bef9154669d7de716115749e4de2412d1f18f21df4707dbc36",
+      "7b29f1b664d41023c6e46d384bc2bc8cf6ac5200f85a2002c0b7a091e7e9fb4e",
+      "ad8c3662c5f812395c5bef0e88fa322a3b8089eb9c8941a3e8feaeecb56402e7",
+      "aef1c08c29db2e1151c70efb132d9ecedab0b84262a99f91321df4bfbfc5957c",
+      "55c1e16735fea552c8d934afa7089efcf4ca58721a89504d1e2022589a6b9eec",
+      "e981174ee785f9bac637a08e0121d9d408d9f1f39724e39da8d8e4157393dff7",
+      "24b37d1fc6c90f80a8ea9c79775320845114887bff7f39af5e4997c6f6ea2a93",
+      "4b0c1ad727f2f8f3e0f1a6ec4e53e76e1c83a77efc346a49a02e5dc788e4dc3a",
+      "90c91c82e5161a8819a33beb0b1b2588a93daac2d63ec925b3b032613ce077d0",
+      "57a2f1f5564370b2354582fa663f3f6da1729d0e257cb822dfb545ecd53834c3",
+      "0c16d7f7ee0faade0c145e9347f50563233a97886742d0ad94730e1448877c83",
+      "2b998bc51e29396b4ed2f8b5b07d0922ce6ee570c0d6cff43ca321de804d9f56",
+      "f6dc469d8a1acdd215a6b977abedf8a5cdf77f3e2285072415c288d52c760eca",
+      "867aa28c37da9c9bff5d8e7e10a7b2eb61b2004acbdb0842c7eb12ccee5db285",
+      "1c61c56c26288a90a72ef723fab08f99b3d8674fc16224dd8e9a7ce4fb3c834a",
+      "abb9be99bc8a6ab77daa9bfbaf20086b34de96402d5dbcdbf82871a4a1bd131a",
+      "88dedc6840828012db4769b6663dfa1d7b7aa0a64639bc43239f6f789d63344c",
+      "8817a9465a63eadc39f5610ad3541c3e39a6c03bc79798b0db485509c1d46008",
+      "d5ae59b0f927e5e88bbf9bd70445799647e205646cc3d8e5aec8bd9dcf8fbf86",
+      "ae8f94b217c83c22c80351dc173321eb3df33046955ef7d5426a4f1b28adbcc4",
+      "4679ace168312c60eb82d5de619728e8ac6b6ed9cebf2b10ee48feba7d692be9",
+      "04a22ba65241dee368e90a54dcd852f9fadda606feb35e34ef503746b62fea42",
+      "06ca07e8a07aa2b7ebebf77fa08a832ddc72b06cf80b0af2c15a64b9b1b40834",
+      "6304b5eaae30d9b18dff0a16e0c05119f14210181b2c3d60d16e598527963b57",
+      "90e01d69bc18caa3eef64831c84de37f83c42841aa1e72f685595ed2ed066416",
+      "52ac3fbd3838fa9798650bfa6b335e3e60d3ccafabb9e03368b16a9ab3a12222",
+      "b56d8f8d04fc42f78cb6b67bb70bd55949505c2cae44e3103719e51a4b41d798",
+      "bdd2582633bdc87b02cd8b2d66c15802398f50d5600665ddfa0a58c848781da2",
+      "67124aeb2fe60dd144531499743b4c65760b3d477d931d1587e5a46f1e10ffcf",
+      "53d1f093a7c8676818e426c16a82920b3c61a645a7c22252a4f4fc0a2bb17b0e",
+      "bae04316b1014b00bace3774b9a65c06f39df723e8cc358880d30339600e95c2",
+      "d2e146191bb474c65f17ca148fab88f9d6357886dde7e1b07fd9e00aded1c4b1",
+      "2f3682ff52aec7bae1a7cfa25fd8921be40b201f9984edc4865de76b558a3cc0",
+      "cdccd41bf2e6ca16b9d5204df6d5a0595c8830ac415dbdd760cbf5728a7dd6ca",
+      "403292cc47956bf177bcd40d4246a16eda4f70ba9cfef1c7d26d3c20d2c24352",
+      "b0dcf518dda8ee2ac8af83bc9e8ffb43b5972f5f5b819694532e5de6c59e3bed",
+      "b8051d6234cd5ca0bb0c6ac2e584b789be4750eb236bc144acf440a03b789551",
+      "c771004d34ad411fb82adbff8af12063794353bd4e4ab56f01f1e3842bf59abf",
+      "894baab17878658c1fbe20cbe7308305b050e43f56ad4793152d31c5e0997fe8",
+      "21fb29d966f89e909763736b1fd26f059a6ee5c7df204925c1f7fa812b29c152",
+      "ff291ae087e346fc644a729bee8db19b5e835685c6624696cd326c19d3edb661",
+      "43f24ebddfac7d5afb1528dd512e4c9b81f680900093556752221dc87f5e5eda",
+      "799ae8f83d54f82720050b5010ae591477089f48bfa3fb6fae4cab3a62764009",
+      "ac9055aef61e6117b44db9eb4103cc68ce0783c339e02a4e7724cec6ad9a5c39",
+      "277f864c1f5becd7332ec893ecf8ca93e317947a4b599efaec70c8daa8c381d0",
+      "2b28883dc695bc36638b219854f7ba52009f63ecda5e186488dbbd804057dd15",
+      "f4dff38b0775672b164655c372c6a4e0881e305f3a441712416f2a98336b228d",
+      "591043dfa19d09c8711dd6e0431afce3af018dacc6d4012bfdd6d572cefcde98",
+      "60c7669c81d9b2dd904e181446c18112b8a62c755eec5d367ef40ed2c704c9da",
+      "df05f92cd59d80bfdffda53b96e61d0d8ce537765e31bc0182357e007a90d503",
+      "2e91c64df1cc97325ff242923ee3495e1f7fc8ca19af07ade24a60b032ba5e41",
+      "968977f22d7fec9e102ec2365f24c9d17cdf446d75d8b027df8fdca41a5c348a",
+      "df12d0a5b8192af4643ab1caf824106010c421dd6ff99bfb569f903e95929b1f",
+      "fe692f58efd34a3ab2d8625058a8e47d1ac093328322de2c47dd403b5de64e21",
+      "c41a8f566c9a775df736d5086758d48a04835acd8c3748e050e10bc303e471d1",
+      "99528e1303ecdf33016ecdcfba3d5bb1688c8f1a4e80e822150d3cc5ff0ff2d6",
+      "a825a192b47c53b685f91c8d7fe73beced740bbd32b297489a8f93ecb982d30c",
+      "d5241375c2a94dc25e5b4a3ae5f1d9d6c937c28da099b0da3a1b847d47230e44",
+      "6367530fa738b9894fae4ba6540cca2d8af79509516f6dd63d616b008885351c",
+      "9212d680738d3869e9d19a92b9dba58c5cca4c1be559e50f255c1ddd48bb040b",
+      "d185c984891a808d752c68e304429aa04ab00b9349d969922baf308fb1c0a45b",
+      "21112dc568a7dba7d8a18089a79ae4b2c37c6c3c5cc1ec611ee1648063198486",
+      "643a7149447b2fb71477bb787d9f30f369c517057f57e15e479c0fabe0048436",
+      "cffac7f28a88a0c3a96f1cf29e114a8983f0ba8e25e5254490973f9fa8537243",
+      "aca2605944a6e29d768ab83dd44c53c33dcb2599aa4143f9c649e13e12329296",
+      "1c8bfad9a4eb4281e32b804f7271ad72444e5e66ee414bf2b08cf0032c4b9e52",
+      "0044f7ad003c4eb56e32a4673e624700f315b75616adf30cee2bf2ac684ce034",
+      "4cdb6ff69ed71fed6871cae9717d2a8fd8ba575d8afaf0bf91e192d154569ccf",
+      "f9d2d090aed94e6be0b570b8abb206e5eb1d78818a7dac3af10aa70ca1807bfb",
+      "dffea4b27cfb82d91d1bcb8c81f4c2da81ff6214fed6b14157b112d18c4f90bf",
+      "c427739e90bf7debf57d9bfcf7e697b578531006a4fcb0614e2683f203aefba6",
+      "a4adeb43dea798ea55d91e0749dabb0ca930f6e6a0480314da0b8b0320904a28",
+      "fd7c7398f23da41b1e9aae14bb706bbd0102d76176acbf3c19849ba2f0e82e4d",
+      "e84284d9bd2e69b6515c8193d3c59ec56e759fd3cea7a5d3b255d2eb1804886b",
+      "4b502b71a5db960f76158ebc33cce77375dea27dfa2b7cfb2f419aea2dbd290a",
+      "e08153a036d45d0e15d9a22692f58fb66357159d281c392deadba75503661ee2"
+    ]
+  },
+  "records": [
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1183144-GGA",
+      "structure_sha256": "410d5064f65af026c0bf9e2f35bbaf74f34f7a8602e7304da58ec51363eea520"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1239196-GGA",
+      "structure_sha256": "cc6686c99a004b884b403d54494f1478de04369f34082c74c48f7223a63f641c"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1244953-GGA",
+      "structure_sha256": "1ef2d610edc9bd53f799970242e19af2c92e99fcbefd3a0c554a492d0fe03a28"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1245067-GGA",
+      "structure_sha256": "9af68d2613dc657caa93f383cc30a407f1e96aa5e7f9a34128012cf2ebfe4d1a"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1245129-GGA",
+      "structure_sha256": "6da431e1eea90612d8a508fd0b1605b6d2231e7c4bae092cb2dce9cff450a8f1"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1245152-GGA",
+      "structure_sha256": "c2f56b821f4e9b0c92ac7ac2eddebad28949d136c083f5e465ad6cf0c3c6f715"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-1245307-GGA",
+      "structure_sha256": "ccbf8e0d56f47c9e18f0ff20f659e52f0fa3ffc186bce7ec9e9639f1b3bdd813"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-134-GGA",
+      "structure_sha256": "b32981b3b640c8bebebe47a427024a0b99cc2861112915add503cf5cf35ed426"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-2647008-GGA",
+      "structure_sha256": "b1682374f25e64653429b13f576d2a02554e337b334559472d5e7815a12e56ae"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "mp-998860-GGA",
+      "structure_sha256": "fda66479138e47ea9471c05444d9fbc3b206365b3e2db41f334f048fd76fa2e1"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "msft-2023070210525285486724927910-GGA",
+      "structure_sha256": "6c564f497f2e05b0300496d40c04d976f6d1b7c4c5ba714efc6ff5a693101e0b"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "msft-2023070210531327722115196317-GGA",
+      "structure_sha256": "c12c899251af06bef9154669d7de716115749e4de2412d1f18f21df4707dbc36"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "msft-2023070303042140531513398858-GGA",
+      "structure_sha256": "7b29f1b664d41023c6e46d384bc2bc8cf6ac5200f85a2002c0b7a091e7e9fb4e"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "msft-2023072612522972142274550961-GGA",
+      "structure_sha256": "ad8c3662c5f812395c5bef0e88fa322a3b8089eb9c8941a3e8feaeecb56402e7"
+    },
+    {
+      "chemical_system": "Al",
+      "reference_id": "msft-2023072613070603461727478567-GGA",
+      "structure_sha256": "aef1c08c29db2e1151c70efb132d9ecedab0b84262a99f91321df4bfbfc5957c"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1055985-GGA",
+      "structure_sha256": "55c1e16735fea552c8d934afa7089efcf4ca58721a89504d1e2022589a6b9eec"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1104251-GGA",
+      "structure_sha256": "e981174ee785f9bac637a08e0121d9d408d9f1f39724e39da8d8e4157393dff7"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1182425-GGA",
+      "structure_sha256": "24b37d1fc6c90f80a8ea9c79775320845114887bff7f39af5e4997c6f6ea2a93"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1193675-GGA",
+      "structure_sha256": "4b0c1ad727f2f8f3e0f1a6ec4e53e76e1c83a77efc346a49a02e5dc788e4dc3a"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1196985-GGA",
+      "structure_sha256": "90c91c82e5161a8819a33beb0b1b2588a93daac2d63ec925b3b032613ce077d0"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1202723-GGA",
+      "structure_sha256": "57a2f1f5564370b2354582fa663f3f6da1729d0e257cb822dfb545ecd53834c3"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-1228790-GGA",
+      "structure_sha256": "0c16d7f7ee0faade0c145e9347f50563233a97886742d0ad94730e1448877c83"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-160-GGA",
+      "structure_sha256": "2b998bc51e29396b4ed2f8b5b07d0922ce6ee570c0d6cff43ca321de804d9f56"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-161-GGA",
+      "structure_sha256": "f6dc469d8a1acdd215a6b977abedf8a5cdf77f3e2285072415c288d52c760eca"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-22046-GGA",
+      "structure_sha256": "867aa28c37da9c9bff5d8e7e10a7b2eb61b2004acbdb0842c7eb12ccee5db285"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-541848-GGA",
+      "structure_sha256": "1c61c56c26288a90a72ef723fab08f99b3d8674fc16224dd8e9a7ce4fb3c834a"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-570316-GGA",
+      "structure_sha256": "abb9be99bc8a6ab77daa9bfbaf20086b34de96402d5dbcdbf82871a4a1bd131a"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-570602-GGA",
+      "structure_sha256": "88dedc6840828012db4769b6663dfa1d7b7aa0a64639bc43239f6f789d63344c"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-632401-GGA",
+      "structure_sha256": "8817a9465a63eadc39f5610ad3541c3e39a6c03bc79798b0db485509c1d46008"
+    },
+    {
+      "chemical_system": "B",
+      "reference_id": "mp-729184-GGA",
+      "structure_sha256": "d5ae59b0f927e5e88bbf9bd70445799647e205646cc3d8e5aec8bd9dcf8fbf86"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-1059834-GGA",
+      "structure_sha256": "ae8f94b217c83c22c80351dc173321eb3df33046955ef7d5426a4f1b28adbcc4"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-1061298-GGA",
+      "structure_sha256": "4679ace168312c60eb82d5de619728e8ac6b6ed9cebf2b10ee48feba7d692be9"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-1080711-GGA",
+      "structure_sha256": "04a22ba65241dee368e90a54dcd852f9fadda606feb35e34ef503746b62fea42"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-1176403-GGA",
+      "structure_sha256": "06ca07e8a07aa2b7ebebf77fa08a832ddc72b06cf80b0af2c15a64b9b1b40834"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-1189505-GGA",
+      "structure_sha256": "6304b5eaae30d9b18dff0a16e0c05119f14210181b2c3d60d16e598527963b57"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-12103-GGA",
+      "structure_sha256": "90e01d69bc18caa3eef64831c84de37f83c42841aa1e72f685595ed2ed066416"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-154-GGA",
+      "structure_sha256": "52ac3fbd3838fa9798650bfa6b335e3e60d3ccafabb9e03368b16a9ab3a12222"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-25-GGA",
+      "structure_sha256": "b56d8f8d04fc42f78cb6b67bb70bd55949505c2cae44e3103719e51a4b41d798"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-568584-GGA",
+      "structure_sha256": "bdd2582633bdc87b02cd8b2d66c15802398f50d5600665ddfa0a58c848781da2"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-570747-GGA",
+      "structure_sha256": "67124aeb2fe60dd144531499743b4c65760b3d477d931d1587e5a46f1e10ffcf"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-672233-GGA",
+      "structure_sha256": "53d1f093a7c8676818e426c16a82920b3c61a645a7c22252a4f4fc0a2bb17b0e"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-672234-GGA",
+      "structure_sha256": "bae04316b1014b00bace3774b9a65c06f39df723e8cc358880d30339600e95c2"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-721759-GGA",
+      "structure_sha256": "d2e146191bb474c65f17ca148fab88f9d6357886dde7e1b07fd9e00aded1c4b1"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-754514-GGA",
+      "structure_sha256": "2f3682ff52aec7bae1a7cfa25fd8921be40b201f9984edc4865de76b558a3cc0"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "mp-999498-GGA",
+      "structure_sha256": "cdccd41bf2e6ca16b9d5204df6d5a0595c8830ac415dbdd760cbf5728a7dd6ca"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023063000030686987313089624-GGA",
+      "structure_sha256": "403292cc47956bf177bcd40d4246a16eda4f70ba9cfef1c7d26d3c20d2c24352"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023063000032776756958421699-GGA",
+      "structure_sha256": "b0dcf518dda8ee2ac8af83bc9e8ffb43b5972f5f5b819694532e5de6c59e3bed"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023063000033025685921959804-GGA",
+      "structure_sha256": "b8051d6234cd5ca0bb0c6ac2e584b789be4750eb236bc144acf440a03b789551"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070120140646901432254515-GGA",
+      "structure_sha256": "c771004d34ad411fb82adbff8af12063794353bd4e4ab56f01f1e3842bf59abf"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070120150658608727011438-GGA",
+      "structure_sha256": "894baab17878658c1fbe20cbe7308305b050e43f56ad4793152d31c5e0997fe8"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070120153783495015112539-GGA",
+      "structure_sha256": "21fb29d966f89e909763736b1fd26f059a6ee5c7df204925c1f7fa812b29c152"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070208370421679824268335-GGA",
+      "structure_sha256": "ff291ae087e346fc644a729bee8db19b5e835685c6624696cd326c19d3edb661"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070222280218352378393327-GGA",
+      "structure_sha256": "43f24ebddfac7d5afb1528dd512e4c9b81f680900093556752221dc87f5e5eda"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070222290581932932428125-GGA",
+      "structure_sha256": "799ae8f83d54f82720050b5010ae591477089f48bfa3fb6fae4cab3a62764009"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023070222290699794211370774-GGA",
+      "structure_sha256": "ac9055aef61e6117b44db9eb4103cc68ce0783c339e02a4e7724cec6ad9a5c39"
+    },
+    {
+      "chemical_system": "N",
+      "reference_id": "msft-2023072705444399748823362119-GGA",
+      "structure_sha256": "277f864c1f5becd7332ec893ecf8ca93e317947a4b599efaec70c8daa8c381d0"
+    },
+    {
+      "chemical_system": "Al-B",
+      "reference_id": "mp-530274-GGA",
+      "structure_sha256": "2b28883dc695bc36638b219854f7ba52009f63ecda5e186488dbbd804057dd15"
+    },
+    {
+      "chemical_system": "Al-B",
+      "reference_id": "mp-944-GGA",
+      "structure_sha256": "f4dff38b0775672b164655c372c6a4e0881e305f3a441712416f2a98336b228d"
+    },
+    {
+      "chemical_system": "Al-B",
+      "reference_id": "msft-2023063023214509383210592904-GGA",
+      "structure_sha256": "591043dfa19d09c8711dd6e0431afce3af018dacc6d4012bfdd6d572cefcde98"
+    },
+    {
+      "chemical_system": "Al-B",
+      "reference_id": "msft-2023063023241692242029004803-GGA",
+      "structure_sha256": "60c7669c81d9b2dd904e181446c18112b8a62c755eec5d367ef40ed2c704c9da"
+    },
+    {
+      "chemical_system": "Al-N",
+      "reference_id": "mp-13178-GGA",
+      "structure_sha256": "df05f92cd59d80bfdffda53b96e61d0d8ce537765e31bc0182357e007a90d503"
+    },
+    {
+      "chemical_system": "Al-N",
+      "reference_id": "mp-1330-GGA",
+      "structure_sha256": "2e91c64df1cc97325ff242923ee3495e1f7fc8ca19af07ade24a60b032ba5e41"
+    },
+    {
+      "chemical_system": "Al-N",
+      "reference_id": "mp-1700-GGA",
+      "structure_sha256": "968977f22d7fec9e102ec2365f24c9d17cdf446d75d8b027df8fdca41a5c348a"
+    },
+    {
+      "chemical_system": "Al-N",
+      "reference_id": "mp-661-GGA",
+      "structure_sha256": "df12d0a5b8192af4643ab1caf824106010c421dd6ff99bfb569f903e95929b1f"
+    },
+    {
+      "chemical_system": "Al-N",
+      "reference_id": "msft-2023070312045135952615952713-GGA",
+      "structure_sha256": "fe692f58efd34a3ab2d8625058a8e47d1ac093328322de2c47dd403b5de64e21"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1060281-GGA",
+      "structure_sha256": "c41a8f566c9a775df736d5086758d48a04835acd8c3748e050e10bc303e471d1"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1077506-GGA",
+      "structure_sha256": "99528e1303ecdf33016ecdcfba3d5bb1688c8f1a4e80e822150d3cc5ff0ff2d6"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1079812-GGA",
+      "structure_sha256": "a825a192b47c53b685f91c8d7fe73beced740bbd32b297489a8f93ecb982d30c"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1244872-GGA",
+      "structure_sha256": "f600d5fd9fa412c41a94bacc7f3314f79f7d8d738a9758f239d8ecb0849314f5"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1244917-GGA",
+      "structure_sha256": "87d22d12d27f2c2817527a7e2d75d8cc23f69f96ed616ca85ae4e1253abcb556"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1244943-GGA",
+      "structure_sha256": "9c4fe0ff5fd18859989bc52f6e63db72742923f632fbe532ae9132a1682e3edf"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1244991-GGA",
+      "structure_sha256": "48542d4c35c1f659297994604e00ebac67a615bd7308cc966fa712424be8efe8"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1245193-GGA",
+      "structure_sha256": "61867930171c7d9417bee03644b4089ef3983a4ef348f113b562e0f55ee0fdd6"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1245228-GGA",
+      "structure_sha256": "52dfe2bab94f85993011f3c2848bcd5cc92bae4e1b690fb4bb187e26929fd15c"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1245231-GGA",
+      "structure_sha256": "17de216178e87471036d6b47a1e6a52f8bae6152fea938409741542bc1073117"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1245281-GGA",
+      "structure_sha256": "9df7825f2879ea21f20dbb20e1d988b698cf9d6b28c39098e7549cdd0560b1f7"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1245297-GGA",
+      "structure_sha256": "3378e9b48b94e9bc56e1b96566494999f01fd80051d6af7b6f2ca208c801cfce"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1245301-GGA",
+      "structure_sha256": "336abafc0c0c744e89ccbd45bfbe1eec83bacbf6dc87e3bceecaa144647aeb17"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-13150-GGA",
+      "structure_sha256": "d5241375c2a94dc25e5b4a3ae5f1d9d6c937c28da099b0da3a1b847d47230e44"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-13151-GGA",
+      "structure_sha256": "6367530fa738b9894fae4ba6540cca2d8af79509516f6dd63d616b008885351c"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1599-GGA",
+      "structure_sha256": "9212d680738d3869e9d19a92b9dba58c5cca4c1be559e50f255c1ddd48bb040b"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-1639-GGA",
+      "structure_sha256": "d185c984891a808d752c68e304429aa04ab00b9349d969922baf308fb1c0a45b"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-2653-GGA",
+      "structure_sha256": "21112dc568a7dba7d8a18089a79ae4b2c37c6c3c5cc1ec611ee1648063198486"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-344-GGA",
+      "structure_sha256": "643a7149447b2fb71477bb787d9f30f369c517057f57e15e479c0fabe0048436"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-534-GGA",
+      "structure_sha256": "cffac7f28a88a0c3a96f1cf29e114a8983f0ba8e25e5254490973f9fa8537243"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-569655-GGA",
+      "structure_sha256": "aca2605944a6e29d768ab83dd44c53c33dcb2599aa4143f9c649e13e12329296"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-601223-GGA",
+      "structure_sha256": "1c8bfad9a4eb4281e32b804f7271ad72444e5e66ee414bf2b08cf0032c4b9e52"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-604884-GGA",
+      "structure_sha256": "0044f7ad003c4eb56e32a4673e624700f315b75616adf30cee2bf2ac684ce034"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-629015-GGA",
+      "structure_sha256": "4cdb6ff69ed71fed6871cae9717d2a8fd8ba575d8afaf0bf91e192d154569ccf"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-644751-GGA",
+      "structure_sha256": "f9d2d090aed94e6be0b570b8abb206e5eb1d78818a7dac3af10aa70ca1807bfb"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-685145-GGA",
+      "structure_sha256": "dffea4b27cfb82d91d1bcb8c81f4c2da81ff6214fed6b14157b112d18c4f90bf"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-714851-GGA",
+      "structure_sha256": "c427739e90bf7debf57d9bfcf7e697b578531006a4fcb0614e2683f203aefba6"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-7991-GGA",
+      "structure_sha256": "a4adeb43dea798ea55d91e0749dabb0ca930f6e6a0480314da0b8b0320904a28"
+    },
+    {
+      "chemical_system": "B-N",
+      "reference_id": "mp-984-GGA",
+      "structure_sha256": "fd7c7398f23da41b1e9aae14bb706bbd0102d76176acbf3c19849ba2f0e82e4d"
+    },
+    {
+      "chemical_system": "Al-B-N",
+      "reference_id": "mp-1008557-GGA",
+      "structure_sha256": "e84284d9bd2e69b6515c8193d3c59ec56e759fd3cea7a5d3b255d2eb1804886b"
+    },
+    {
+      "chemical_system": "Al-B-N",
+      "reference_id": "mp-1019379-GGA",
+      "structure_sha256": "4b502b71a5db960f76158ebc33cce77375dea27dfa2b7cfb2f419aea2dbd290a"
+    },
+    {
+      "chemical_system": "Al-B-N",
+      "reference_id": "mp-1019380-GGA",
+      "structure_sha256": "e08153a036d45d0e15d9a22692f58fb66357159d281c392deadba75503661ee2"
+    }
+  ]
+}

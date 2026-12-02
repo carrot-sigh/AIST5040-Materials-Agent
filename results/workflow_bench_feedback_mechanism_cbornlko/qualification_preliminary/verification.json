@@ -1,0 +1,71 @@
+{
+  "experiment_calls": 0,
+  "guard": {
+    "forbidden_calls": [],
+    "guards": [
+      "process creation",
+      "network connections and resolution",
+      "torch constructors and loading",
+      "CUDA initialization",
+      "project generator",
+      "project calculator"
+    ],
+    "live_adapter_present": false
+  },
+  "six_cases": [
+    {
+      "case": "M1",
+      "family": "identity",
+      "passed_checks": 37,
+      "provenance_sha256": "34c2d110dd8f890d1e8f76dfb9af7bc7cb4ee25f13d16b91ff6b73efb4e237c1",
+      "public_id": "Q7318",
+      "public_sha256": "3fde0535006cff98efceae98f6b79f14ec612d1b7bcfd592ddd38bfb5330db0c",
+      "science_prefix_sha256": "dd7ca46957628509fc5cf8a599eb7450fa3377119073e2addd8aee56d1bf2b29"
+    },
+    {
+      "case": "M2",
+      "family": "identity",
+      "passed_checks": 38,
+      "provenance_sha256": "18f49fd42b9f4bab6944a4e16d32b107eb5e8e36cde8fbdf9810f1d76677114e",
+      "public_id": "Q5931",
+      "public_sha256": "bb668c861f277a8dcd7b43f6b08b5b3d5673580c21d67e7f645701ef27d2a752",
+      "science_prefix_sha256": "839fca31f0a11a30b6a7b56ac8da415d44cdced8319a5aea07853f8ef48636e6"
+    },
+    {
+      "case": "M3",
+      "family": "eos",
+      "passed_checks": 38,
+      "provenance_sha256": "ff06723a5c059365c30864e2f1fa9b4338d7cd02a706b4af714c22a9c71af7ba",
+      "public_id": "Q2846",
+      "public_sha256": "2ccbdb9e27e3a63311e354221c98221a1394bd97432f471b5984614d4acbe5e1",
+      "science_prefix_sha256": "61ccd80f7ed94d7481b22f7ba4596fe677f27e48fc6488d472d69dfa0a929677"
+    },
+    {
+      "case": "M4",
+      "family": "eos",
+      "passed_checks": 39,
+      "provenance_sha256": "d833bd8ec774d3dbbc48c9c6caf2548dc3700fa5f09f92a210350401de349844",
+      "public_id": "Q8613",
+      "public_sha256": "199ca3ae30590ae752673aacf061dec206d14f09d524ab0b56ede4ac1de8fee5",
+      "science_prefix_sha256": "ef9deeab1d5b8e2e84dadd70a2679cc2719bb491f86133fd8f48c72826590357"
+    },
+    {
+      "case": "M5",
+      "family": "paired_credit",
+      "passed_checks": 37,
+      "provenance_sha256": "3c24f4b1322d722572edc555209f9a8096f0e783b143f89ac152b2f2008dba30",
+      "public_id": "Q4052",
+      "public_sha256": "c6b9851becf9eef396746ba37c3a6228006488be30239302210472168a42e8b2",
+      "science_prefix_sha256": "05c5d764eb7eb203915308f1a910ceafcea4f62a027108fabb4410ee31261722"
+    },
+    {
+      "case": "M6",
+      "family": "paired_credit",
+      "passed_checks": 37,
+      "provenance_sha256": "6e929dd57c9f8b728c27da7e75ab1eb437314afe5b02e119e9d9ccc3143cfbd6",
+      "public_id": "Q1769",
+      "public_sha256": "d527e8bc6d25101298447e5a89a70fb5d60da050c4df937f8b732605773bc7d0",
+      "science_prefix_sha256": "a013eee186306f0d3629bf5bc78a96cde186e920bce98e0ec87e10332ce202e5"
+    }
+  ]
+}

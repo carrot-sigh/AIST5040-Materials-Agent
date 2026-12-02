@@ -1,0 +1,37 @@
+{
+  "condition": "R",
+  "contract": false,
+  "error": "1 validation error for ObservationBundle\nbudget.caps\n  Field required [type=missing, input_value={'ledger_ref': 'ledger_fixture'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+  "ledger": {
+    "caps": {
+      "chgnet": 0,
+      "generation": 0,
+      "mattersim": 0
+    },
+    "chgnet": 0,
+    "exact_cache_hits": 0,
+    "generation": 0,
+    "ledger_ref": "ledger_d4ab5d5f0bebf9eb64f1",
+    "mattersim": 0,
+    "new_chgnet": 0,
+    "new_generation": 0,
+    "new_mattersim": 0,
+    "new_single_point": 0,
+    "outer_decisions": 1,
+    "single_point": 0,
+    "tool_calls": 3,
+    "unused_chgnet": 0,
+    "unused_mattersim": 0
+  },
+  "logical_calls": [
+    "Q5931_initial"
+  ],
+  "logical_execute": true,
+  "reached_checkpoint": true,
+  "report_exists": false,
+  "revision": null,
+  "scientific": null,
+  "scorable": true,
+  "status": "method_failure",
+  "strict": false
+}

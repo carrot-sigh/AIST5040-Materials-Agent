@@ -1,0 +1,59 @@
+{
+  "entry_step": "admissibility_report",
+  "revision": 2,
+  "schema_version": "1",
+  "steps": [
+    {
+      "args": {
+        "report": {
+          "archive_assessment": {
+            "kind": "literal",
+            "value": "limited_prediction_evidence"
+          },
+          "archive_facts": {
+            "field": "archive_facts",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "candidate_findings": {
+            "field": "visible_findings",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "claims": null,
+          "coverage_performance": null,
+          "disposition": {
+            "kind": "literal",
+            "value": "completed"
+          },
+          "evidence_refs": {
+            "field": "evidence_refs",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "interpreted_request_ref": {
+            "field": "interpreted_request_ref",
+            "kind": "ref",
+            "step_id": "register"
+          },
+          "limitations": null,
+          "missingness": {
+            "field": "archive_missingness",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "run_ref": null,
+          "unsupported_items": null,
+          "unsupported_modalities": null
+        }
+      },
+      "id": "admissibility_report",
+      "on_status": {
+        "ok": "$stop"
+      },
+      "otherwise": "$stop",
+      "tool": "build_report"
+    }
+  ],
+  "task_id": "Q7318"
+}

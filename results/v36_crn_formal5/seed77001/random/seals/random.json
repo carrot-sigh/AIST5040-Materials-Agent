@@ -1,0 +1,16 @@
+{
+  "evaluation_slots": 16,
+  "files": {
+    "decisions/initial_shared.json": "1f0749ab3e5268fb17b86b79f70a3140e30b77105e98fe684084b8d609701499",
+    "decisions/random_2.json": "6eb75489e01a27bf95d6c20a159cd7a96ddbd5e559d4f40c7d944e7d0dba3609",
+    "decisions/random_3.json": "8993bc91b065748a37ddbc13fc636de2cb2dba337c6e28645894368fe282110c",
+    "decisions/random_4.json": "c6574008317c0524f1b25b65ec168b18d1921a2391042a808aa1b338a2a3f8ee",
+    "trajectories/random/round-1.json": "f521669b59c3af517b0d194c6b03664f0b726977ede01665c8c59fb3bc020ac9",
+    "trajectories/random/round-2.json": "c32f51398094473757bfa630d7ea3930771104d51653f0a1bd034838133571c4",
+    "trajectories/random/round-3.json": "770863d66141284b19abba4f489307641ada28a69b22beb00d42cf43b3d02157",
+    "trajectories/random/round-4.json": "2c9e8afda864e6fba1b6d577deb7b44ac6e24a679326dfe65a36f88444c7d8e9"
+  },
+  "generation_slots": 64,
+  "sealed_unix": 1796110656.1866689,
+  "trajectory_sha256": "2155a3e50dc3e6f96ed5a8d43b14686ced2b4505938f8e8f5a58f5e3dc86739b"
+}

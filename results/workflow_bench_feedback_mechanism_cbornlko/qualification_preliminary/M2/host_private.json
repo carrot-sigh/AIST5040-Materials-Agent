@@ -1,0 +1,34 @@
+{
+  "family": "identity",
+  "overlap_with_prior_reported_cifs": {
+    "216a80868d938e2a60fb0c76fc838a53b8d5e378c0b599504c4efa1f87365c1f": [
+      "A1",
+      "A4"
+    ],
+    "d1954413da2eb73307613c511a4809c5ecfa1c33a5832e0f92df263aca1b8388": [
+      "A1",
+      "A4"
+    ]
+  },
+  "row": [
+    "M2",
+    "Q5931",
+    "identity",
+    77003,
+    "linucb",
+    13,
+    14
+  ],
+  "selection": {
+    "observations": [
+      {
+        "backend": "mattersim",
+        "method": "linucb",
+        "number": 4,
+        "seed": 77003,
+        "slot": 14
+      }
+    ]
+  },
+  "target": "216a80868d938e2a60fb0c76fc838a53b8d5e378c0b599504c4efa1f87365c1f"
+}

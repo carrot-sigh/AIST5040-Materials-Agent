@@ -1,0 +1,193 @@
+{
+  "effective_plan": {
+    "acquisition": {
+      "beta": 1.0,
+      "gamma": 2.0,
+      "lambda_0": 0.03,
+      "prior_normalization": "zscore_clip",
+      "prior_scope": "all_arms"
+    },
+    "action_space": {
+      "audit": "results/v3_preflight/action_space_coverage_audit.json",
+      "reference_action_pool": "results/v3_preflight/frozen_reference_inputs/action_pool_fa6d925dd022a6caaeca3601a35390be7d144f1358698f53a990ce85afcccc79.json",
+      "reference_action_pool_sha256": "f18754e773bda87aed31dec6dc5837ae429d5e39ed205333c0f66f034940f024",
+      "requested_systems": [
+        "B-C-Ti",
+        "B-C-V",
+        "B-C-Cr",
+        "B-C-Mo",
+        "B-C-Al",
+        "B-N-Ti",
+        "B-N-V",
+        "B-N-Cr",
+        "B-N-Mo",
+        "B-N-Al"
+      ],
+      "systems": [
+        "B-C-Ti",
+        "B-C-V",
+        "B-C-Cr",
+        "B-C-Mo",
+        "Al-B-C",
+        "B-N-Ti",
+        "B-N-V",
+        "B-Cr-N",
+        "B-Mo-N",
+        "Al-B-N"
+      ]
+    },
+    "api": {
+      "api_key_env": "MIXROUTE_API_KEY",
+      "base_url": "https://api.mixroute.ai/v1",
+      "connect_timeout_seconds": 10,
+      "model": "gpt-6-sol",
+      "proxy_url": "http://127.0.0.1:17897",
+      "read_timeout_seconds": 120,
+      "total_timeout_seconds": 150
+    },
+    "api_groups": {
+      "direct_llm_diagnostic": 1.5
+    },
+    "budget": {
+      "evaluation_per_round": 4,
+      "generation_per_round": 16,
+      "rounds": 4
+    },
+    "crn_enabled": true,
+    "diagnostic_prompt_version": "falsification_v2",
+    "diagnostic_short_evidence_ids": true,
+    "funnel_mode": "signed_sp_hull_v3",
+    "generator": {
+      "batch_size": 16,
+      "guidance_factor": 2.0,
+      "target_hull_ev_atom": 0.05
+    },
+    "plans": {
+      "77001": [
+        "random",
+        "linucb",
+        "non_llm_prior",
+        "direct_llm_diagnostic"
+      ],
+      "77002": [
+        "random",
+        "linucb",
+        "non_llm_prior",
+        "direct_llm_diagnostic"
+      ],
+      "77003": [
+        "random",
+        "linucb",
+        "non_llm_prior",
+        "direct_llm_diagnostic"
+      ],
+      "77004": [
+        "random",
+        "linucb",
+        "non_llm_prior",
+        "direct_llm_diagnostic"
+      ],
+      "77005": [
+        "random",
+        "linucb",
+        "non_llm_prior",
+        "direct_llm_diagnostic"
+      ]
+    },
+    "protocol": "v36_direct_rerank_isolation",
+    "require_non_flat_priors": true,
+    "reranker": {
+      "anchors": 1,
+      "max_replacements": 2,
+      "mode": "anchored"
+    },
+    "search_reward": {
+      "reward_mode": "margin_aware_v3"
+    },
+    "shared_generation_cache_dir": "_crn_pools"
+  },
+  "run_identity": "results/v36_crn_formal5/run_identity.json",
+  "source_identity_sha256": {
+    "benchmark/phase4-v2/frozen/benchmark.json": "71c81fd8ff683f26c1ea5fc0751e0e35e72859a17621cda16be4861a505b21f1",
+    "configs/v3_crn_dev.json": "70602590d09adcb0f01e205df4029fb8eaf88a9428dd5902869af565e3e24567",
+    "results/v3_preflight/action_space_coverage_audit.json": "ef4a94f72348eae380f4602928ba390bf020fc8d03479b3bf78382dd27bd593b",
+    "scripts/v3_crn_dev.py": "173c4021841d4bf69503f11ca51d1d62898ddfd47480947e70fff95df914edd8",
+    "src/materials_agent/evaluation/v3/__init__.py": "0109ba533b48246a886ce04703a78b74b8f735ab4ff0b8147871c3b53f28eae7",
+    "src/materials_agent/evaluation/v3/action_pool_pilot.py": "9e5e137a79e42600a5ab8066129bb0069f01405d9750fb33a0d6912d42bff2b9",
+    "src/materials_agent/evaluation/v3/benchmark.py": "19053cd71659eb524a6012ba935a1de0c81eef66f5b82361dafdf30fb951e20f",
+    "src/materials_agent/evaluation/v3/calibrate.py": "5b15822a88b8401542e6faf702cee9e08147e509120482381ce234de19f61e48",
+    "src/materials_agent/evaluation/v3/chemical_search_report.py": "841655e1bb1a9d968259a85ba9a9182c1bc6b0aa0d47f672211ca90a5c3c4491",
+    "src/materials_agent/evaluation/v3/cli.py": "0f57a4939780a0a11dbc727ce9b52590455718dd7a14ed74044dc65694541e60",
+    "src/materials_agent/evaluation/v3/constraints.py": "07b89c4d5203876eafb3bb2d595bf3f3fd6fb9b583753c8649e78cc8c758d66e",
+    "src/materials_agent/evaluation/v3/diagnostic_feedback.py": "90683cdca15daf1ae4f40565e71a0d78d7301758e9faa849c9f258b6963b4c56",
+    "src/materials_agent/evaluation/v3/discovery_pilot.py": "6d4ddec5bc09a08cd58208daa4787d6fb2d93288cdd068be6ff3818a7a60087a",
+    "src/materials_agent/evaluation/v3/eos.py": "f6d934ee0756dd98b0b6dfed22ff4777e849db32609637a4802d1cd292dfe315",
+    "src/materials_agent/evaluation/v3/local_hull.py": "f5265aba5b858f6681788332f113ffc5012a5550772d4530b08d48b4c410053f",
+    "src/materials_agent/evaluation/v3/local_reference.py": "88a8d156a2515b491373e37bd611d99f14af001f8ca2493a6a90f2d7e8e32b2f",
+    "src/materials_agent/evaluation/v3/margin_reward.py": "e02a9ca925b4bf5b819cdc818e0b7e67affa28d6b484b36c33df0201f028e606",
+    "src/materials_agent/evaluation/v3/paired_search.py": "419259ffca9139f9afac3b420400a5a20567cd3f00e81efa984f934754539762",
+    "src/materials_agent/evaluation/v3/phase21_report.py": "9ccd7296aafe3fff01dd66854302087dcb31d0ef0914b1b6a363b94882890c60",
+    "src/materials_agent/evaluation/v3/pilot_v31.py": "750202e090bfc13e8026a0b658327db02a832a43c9f64c91cbdf34a7c8f337d5",
+    "src/materials_agent/evaluation/v3/reference_cache.py": "4fbe0855e1f98c50d2320c17a04812da1b7982a6d21d9f42211b5a5aa9d4c279",
+    "src/materials_agent/evaluation/v3/remediation_pilot.py": "f258df56013a4001c70ae1ffdf219cb0f31d36aa1139ccf64918aeb2188f86f0",
+    "src/materials_agent/evaluation/v3/search_feedback_v3.py": "d3db71864e0c4fe40f99bf6771560529dbe5b4a2b4293ee299c8e249027cd516",
+    "src/materials_agent/evaluation/v3/search_reward.py": "b7a9a1c8f962d66ced54fb0dacc25e77a2897deb9a362b987212da71f9f4fdb7",
+    "src/materials_agent/search/__init__.py": "efd773c8d03069ee8fed4e5e193a880f9b4a873fe98f421edb8abcad92c20dc3",
+    "src/materials_agent/search/api_reliability.py": "4cd2d3277f285fa231237db8ac653979bbade96e50e363ea6eda21aa5d6ae22d",
+    "src/materials_agent/search/authorized_client.py": "5624b60624b0a73cd25777f31eaaf35d2ea97b41a8a802bef63d84a65839eae5",
+    "src/materials_agent/search/authorized_validation.py": "e2fcd90619202798854bae0db81afcb43b5143eb126aba836d852a38a767cc58",
+    "src/materials_agent/search/baseline_experiment.py": "b6151fb371a6406b98a0810dcae0f0e19742c70c6511a6ed2554cea56c9bc4fa",
+    "src/materials_agent/search/baseline_policies.py": "7014863267f003d02739309b6385e6cce2d236f817ab972b58252e47c26a0ca6",
+    "src/materials_agent/search/clean_experiment.py": "31ff0948a312645be8b473c1153eebff5c31208b659909928188be0adf7b7fb8",
+    "src/materials_agent/search/correction_v2.py": "56664e06e45758d0dc23fc4d2fee510c7056af6c145c1a361f00341b48e7ddab",
+    "src/materials_agent/search/crn_physics.py": "e3460184fe17e25a245ee6934c8feaf56be9009059f182fede60d3acaafc97f9",
+    "src/materials_agent/search/crn_pool.py": "babf01bc9a950772ed1aaad4a58cec434d1ed2a8a613b1aedc54a1b7ebfd55d2",
+    "src/materials_agent/search/diagnostic_short_ids.py": "435ffff1fa302ab5a15d5d82bafa0faed3723c5a2cad522d1e3d00ac87963b1f",
+    "src/materials_agent/search/dispatch_v2.py": "7e2bb99194c391d2846bf5f3ff169c33d1b5bae17a18db20187da00dafb3feca",
+    "src/materials_agent/search/evidence_v2.py": "5b6aa7351799fff1a8203907f891cb2c81bb5f27cd45cc0aae3091ac613802b9",
+    "src/materials_agent/search/experiment.py": "bcbd4135ec88b87c5b5f53465d10da701861bd1139a250b72fb4ca85dba50d35",
+    "src/materials_agent/search/grounded_planner.py": "6486e80a61c5db1c90abe3e5fb5ac45058edac8d6dfb5d0591ebf7c9c49758d9",
+    "src/materials_agent/search/grounded_planner_v11.py": "31e3a816f61eb4bdc011ecbc2a554f7fa52471b6cd17f93197806da2259984f0",
+    "src/materials_agent/search/hybrid_acquisition_v25.py": "b4668f8758f24c77e325aef0a44f78c68cc4a54de4b752801e2d5b259447a4c7",
+    "src/materials_agent/search/hybrid_bandit.py": "1348dd002a4bf0cac01d3a98fdd02f54ba9e7a95d06f1f9016f00e4fc795c5a3",
+    "src/materials_agent/search/hybrid_diagnostic_v25.py": "bd9af0328929e23fbea66d1f484fc13613e507f0362f262015a4b48094e15d86",
+    "src/materials_agent/search/hybrid_diagnostic_v26.py": "fe7f60135bc01ac54129b17a8e3da5d64c93ee44f5aada2bdfc9343a179a190b",
+    "src/materials_agent/search/hybrid_physics_v25.py": "f131037f344c62f139e5a116badfc9af829424b18ef06ccc5cf4b1dc408aaf45",
+    "src/materials_agent/search/hybrid_reasoner.py": "6206ed78637b59789f02a68db89f02ee3c00c39efe343060af9dab6e6e079f6f",
+    "src/materials_agent/search/hybrid_runner_crn.py": "76c1393cbd710d88387b3c9eb0ddb28075eeae3def2ba3411e1e08016c288b44",
+    "src/materials_agent/search/hybrid_runner_v25.py": "af250f0a85283fac85dc94f03d2dcbf9f453d90f15f9b47ff56393f951532d8c",
+    "src/materials_agent/search/hybrid_runner_v3.py": "24b1236158b5a5ef64a9358aaa9661d31597969855818bbe1b6e9a537dfaa4b1",
+    "src/materials_agent/search/hybrid_wire_v2.py": "ac4e96a5632123aeb688d63b1664d342844d3839d4df22411eeda82e4117651a",
+    "src/materials_agent/search/hybrid_worker.py": "6bb9aae715cf0d6c282b2427512210224eeef20c074f0e6ea01d92282f98c7b6",
+    "src/materials_agent/search/isolated_v2.py": "93e6562e4f6a2168d7413231e02fc207d936cbf671e637be15f4cb41fa441a60",
+    "src/materials_agent/search/journal.py": "cee8567ade61b4b47261a4c4ecd46871c3f5832f55b62aa8aa7de79c36720658",
+    "src/materials_agent/search/legacy_evidence_audit.py": "ee0f97907133614228dcf067008f675f336a81472211651a1f4478b3d7feed9c",
+    "src/materials_agent/search/openai_compatible_v3.py": "bc8dbb8facc10e0e1ddb429dd34b2f1bf86837eb017df5acebeae192c9733e97",
+    "src/materials_agent/search/physics.py": "5d8a159a5bfb7da39c9f8a2403423fe4d8703484cd97e7423a71b0f58fdf9538",
+    "src/materials_agent/search/policies.py": "1dbb0953da8331db57af524ad5202121d9823ac8cc2f3adc8559cd3cdb524019",
+    "src/materials_agent/search/prior_differentiation.py": "b20fa8323098e7befea4ccedd0078e9aeb3e377993242cbaf0d4ac79a998fddb",
+    "src/materials_agent/search/registry.py": "253a17fd2a2434bf18664fd4a180534ca77bfb890f1ec4960ab5c638b02986f9",
+    "src/materials_agent/search/report.py": "1fafd94546f83cb00761394e535242638d04eeb2d5bdf47828bc0d35c1765dfa",
+    "src/materials_agent/search/resilient_dispatch_v25.py": "a2ea250d6cacd502c988b73152e8a300e80dfa6d4a0bdd9811ab1e803ff6d329",
+    "src/materials_agent/search/resilient_dispatch_v3.py": "14ec47f21e6fd1e7280d7c9107d91becfbeed7444331b8c93bf001064fa78ff9",
+    "src/materials_agent/search/runtime.py": "37a31dfbad3975a5693fcf446a2cc17829a099f920c1faaa303bbc00c60623c5",
+    "src/materials_agent/search/schedule_v25.py": "52c1b770422ab3fbf575062f1fdb90843c4305df8788e57bacdcdda2867ecbd5",
+    "src/materials_agent/search/semantic_polarity_v11.py": "f27226fbe17c73c57cd20b20ef7c91da04fa32d7df9ab5847fae49377e18d3cc",
+    "src/materials_agent/search/v3_acquisition.py": "4bc1b825f2a13d053d92043e8f82d3322d9f9fc77e9c69fd186376659efb5a7f",
+    "src/materials_agent/search/v3_funnel.py": "6e4be3cc92b568c65a746dd21f9d83c157ce89726b02da5dc7bf61fc76d6a432",
+    "src/materials_agent/search/v3_reasoner.py": "df0a8658e373ddb7265cb11977cfda0a5f2a51afb1824bb3063c78cc064d1120",
+    "src/materials_agent/search/worker_v2.py": "55ee8e25f1f16a8f56cc2cf25e44c013bbb421ac9cabdfeb2176f47710014552"
+  },
+  "generator_config_hash": "6b650d4b383741ba745e7d825b17529c9a35b95b0e465864b43130d8d1d79203",
+  "external_pool_roots": [
+    "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v3_crn_dev/_crn_pools",
+    "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v35_crn_dev_plus/_crn_pools"
+  ],
+  "gpu_assignment": {
+    "77001": 0,
+    "77002": 1,
+    "77003": 0,
+    "77004": 1,
+    "77005": 0
+  }
+}

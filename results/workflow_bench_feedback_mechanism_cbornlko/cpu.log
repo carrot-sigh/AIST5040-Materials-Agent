@@ -1,0 +1,94 @@
+......EEE                                                                [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_method_claim_sequence_cannot_reference_a_tool_claim_list _
+
+    @pytest.fixture
+    def candidate_path():
+>       return Path(os.environ["WB_V2_VALIDATED"])
+
+results/workflow_bench_step2_candidate_Wy0R7VS9/candidate/workflow_bench/tests/test_report_bindings_v2.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = environ({'MPLCONFIGDIR': '/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cborn...rkflow_bench/tests/test_report_bindings_v2.py::test_method_claim_sequence_cannot_reference_a_tool_claim_list (setup)'})
+key = 'WB_V2_VALIDATED'
+
+    def __getitem__(self, key):
+        try:
+            value = self._data[self.encodekey(key)]
+        except KeyError:
+            # raise KeyError with the original key value
+>           raise KeyError(key) from None
+E           KeyError: 'WB_V2_VALIDATED'
+
+../../../.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/os.py:680: KeyError
+_ ERROR at setup of test_engine_preserves_wrong_backend_scalar_even_when_counts_equal _
+
+    @pytest.fixture
+    def candidate_path():
+>       return Path(os.environ["WB_V2_VALIDATED"])
+
+results/workflow_bench_step2_candidate_Wy0R7VS9/candidate/workflow_bench/tests/test_report_bindings_v2.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = environ({'MPLCONFIGDIR': '/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cborn...ow_bench/tests/test_report_bindings_v2.py::test_engine_preserves_wrong_backend_scalar_even_when_counts_equal (setup)'})
+key = 'WB_V2_VALIDATED'
+
+    def __getitem__(self, key):
+        try:
+            value = self._data[self.encodekey(key)]
+        except KeyError:
+            # raise KeyError with the original key value
+>           raise KeyError(key) from None
+E           KeyError: 'WB_V2_VALIDATED'
+
+../../../.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/os.py:680: KeyError
+_______ ERROR at setup of test_eos_uncertainty_and_unsupported_assertion _______
+
+    @pytest.fixture
+    def candidate_path():
+>       return Path(os.environ["WB_V2_VALIDATED"])
+
+results/workflow_bench_step2_candidate_Wy0R7VS9/candidate/workflow_bench/tests/test_report_bindings_v2.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = environ({'MPLCONFIGDIR': '/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cborn...S9/candidate/workflow_bench/tests/test_report_bindings_v2.py::test_eos_uncertainty_and_unsupported_assertion (setup)'})
+key = 'WB_V2_VALIDATED'
+
+    def __getitem__(self, key):
+        try:
+            value = self._data[self.encodekey(key)]
+        except KeyError:
+            # raise KeyError with the original key value
+>           raise KeyError(key) from None
+E           KeyError: 'WB_V2_VALIDATED'
+
+../../../.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/os.py:680: KeyError
+=============================== warnings summary ===============================
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+../.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_mathtext.py:45
+  /home/user/gxq/5040/.venvs/mattergen/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR results/workflow_bench_step2_candidate_Wy0R7VS9/candidate/workflow_bench/tests/test_report_bindings_v2.py::test_method_claim_sequence_cannot_reference_a_tool_claim_list
+ERROR results/workflow_bench_step2_candidate_Wy0R7VS9/candidate/workflow_bench/tests/test_report_bindings_v2.py::test_engine_preserves_wrong_backend_scalar_even_when_counts_equal
+ERROR results/workflow_bench_step2_candidate_Wy0R7VS9/candidate/workflow_bench/tests/test_report_bindings_v2.py::test_eos_uncertainty_and_unsupported_assertion
+6 passed, 13 warnings, 3 errors in 2.73s

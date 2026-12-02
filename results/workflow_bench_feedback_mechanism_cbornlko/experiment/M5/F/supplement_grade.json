@@ -1,0 +1,13 @@
+{
+  "contract": true,
+  "contract_issues": [],
+  "science_issues": [
+    {
+      "code": "case_conclusion_incorrect_or_missing",
+      "field": "archive_assessment"
+    }
+  ],
+  "scientific": false,
+  "strict": false,
+  "submitted": true
+}

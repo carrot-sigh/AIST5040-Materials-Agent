@@ -1,0 +1,29 @@
+data_image0
+_chemical_formula_structural       NBNB
+_chemical_formula_sum              "N2 B2"
+_cell_length_a       2.4970645682707953
+_cell_length_b       2.5033821354709858
+_cell_length_c       7.1127142906188965
+_cell_angle_alpha    89.5466350389127
+_cell_angle_beta     90.73846888235128
+_cell_angle_gamma    120.12264560719187
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  N   N1        1.0  0.5651547312736511  0.6723653674125671  0.6748216152191162  1.0000
+  B   B1        1.0  0.5629717707633972  0.6769046783447266  0.17546695470809937  1.0000
+  N   N2        1.0  0.8953253626823425  0.34397897124290466  0.17294007539749146  1.0000
+  B   B2        1.0  0.8967017531394958  0.3412112891674042  0.6751471757888794  1.0000

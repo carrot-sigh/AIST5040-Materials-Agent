@@ -1,0 +1,30 @@
+data_image0
+_chemical_formula_structural       Ti2NTiN
+_chemical_formula_sum              "Ti3 N2"
+_cell_length_a       3.0166424860740966
+_cell_length_b       3.0167674621830423
+_cell_length_c       7.46683406829834
+_cell_angle_alpha    78.31284480949475
+_cell_angle_beta     78.31555720055744
+_cell_angle_gamma    59.97528482699025
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ti  Ti1       1.0  0.15282878279685977  0.5478801727294922  0.501680850982666  1.0000
+  Ti  Ti2       1.0  0.3751981258392334  0.7709232568740845  0.8341624140739441  1.0000
+  N   N1        1.0  0.5436764955520629  0.9392507672309875  0.3280198276042938  1.0000
+  Ti  Ti3       1.0  0.9303290843963623  0.3257509171962738  0.16849839687347412  1.0000
+  N   N2        1.0  0.7615839838981628  0.15720365941524506  0.6749674081802368  1.0000

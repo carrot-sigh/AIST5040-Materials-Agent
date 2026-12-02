@@ -1,0 +1,13 @@
+case,contrast,valid_pair,strict_difference,scientific_difference,contract_difference
+M1,R-B,True,1,1,1
+M1,R-F,True,1,1,1
+M2,R-B,True,0,0,0
+M2,R-F,True,0,0,0
+M3,R-B,True,1,1,1
+M3,R-F,True,1,1,1
+M4,R-B,True,0,0,0
+M4,R-F,True,0,0,0
+M5,R-B,True,1,1,0
+M5,R-F,True,1,1,0
+M6,R-B,True,0,0,0
+M6,R-F,True,0,0,0

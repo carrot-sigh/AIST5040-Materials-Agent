@@ -1,0 +1,249 @@
+{
+  "branches": {
+    "B": {
+      "B_input_sha256": "c998403eac552bd1735cf442814a41327a291cfcdecabf44479060268efc324e",
+      "R_input_sha256": "7be74d2f81a34d94be6a7d56227467ed547283ebde5453f76f54ed8369853a71",
+      "branch_registry_refs": [
+        "evidence_ecfbe4a3ca958a4221ec_4",
+        "evidence_ecfbe4a3ca958a4221ec_3"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_ecfbe4a3ca958a4221ec",
+      "packet_id": "packet",
+      "packet_sha256": "85ad880c67286e9a0f7e9bb14096740da286e7463376589f842e1121bda1f6de",
+      "raw_initial_plan_sha256": "43789925d4104f45bf6b46a0740338cf12ddfa208d86a889b9c8fc6e7782d7af",
+      "replay_execution": "exec_ecfbe4a3ca958a4221ec",
+      "scientific_prefix": "ef9deeab1d5b8e2e84dadd70a2679cc2719bb491f86133fd8f48c72826590357",
+      "t0_input_sha256": "8e219ed0c62b1a895ce92e7ccc1ace73956a6aad4c0d89a36020fd79b05e7c5b",
+      "withheld_witness_count": 8
+    },
+    "F": {
+      "B_input_sha256": "c998403eac552bd1735cf442814a41327a291cfcdecabf44479060268efc324e",
+      "R_input_sha256": "7a44a301eba626bd3ebc465842511eb06c32fb835acc1b6976f0c5ae30f6c2d4",
+      "branch_registry_refs": [
+        "evidence_ea4f1d484fdc672b2256_4",
+        "evidence_ea4f1d484fdc672b2256_3"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_ea4f1d484fdc672b2256",
+      "packet_id": "packet",
+      "packet_sha256": "9585305804b9a2f7b202fcb0198fb4058df7fb36fdf69c9d61b3fb0dfaaec91a",
+      "raw_initial_plan_sha256": "43789925d4104f45bf6b46a0740338cf12ddfa208d86a889b9c8fc6e7782d7af",
+      "replay_execution": "exec_ea4f1d484fdc672b2256",
+      "scientific_prefix": "ef9deeab1d5b8e2e84dadd70a2679cc2719bb491f86133fd8f48c72826590357",
+      "t0_input_sha256": "8e219ed0c62b1a895ce92e7ccc1ace73956a6aad4c0d89a36020fd79b05e7c5b",
+      "withheld_witness_count": 8
+    },
+    "R": {
+      "B_input_sha256": "c998403eac552bd1735cf442814a41327a291cfcdecabf44479060268efc324e",
+      "R_input_sha256": "802064a35d2879aa8c08f37bb50cd31a1fcbbeefffd23af196d9d56639dd8936",
+      "branch_registry_refs": [
+        "evidence_7ec400d18a486d055a72_4",
+        "evidence_7ec400d18a486d055a72_3"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_7ec400d18a486d055a72",
+      "packet_id": "packet",
+      "packet_sha256": "efd48caf701574dad91d40d42440be8885a6e22ff89ba1851b6d4955c9203ee7",
+      "raw_initial_plan_sha256": "43789925d4104f45bf6b46a0740338cf12ddfa208d86a889b9c8fc6e7782d7af",
+      "replay_execution": "exec_7ec400d18a486d055a72",
+      "scientific_prefix": "ef9deeab1d5b8e2e84dadd70a2679cc2719bb491f86133fd8f48c72826590357",
+      "t0_input_sha256": "8e219ed0c62b1a895ce92e7ccc1ace73956a6aad4c0d89a36020fd79b05e7c5b",
+      "withheld_witness_count": 8
+    },
+    "Rules": {
+      "B_input_sha256": "fa1288b08a81e7c2e29704e02648b4fc701ca0e058b537efc5ccbc79f00555c1",
+      "R_input_sha256": "ed606ab58f09cd369aebcb9f6852da7e6cd414af03aa1f5911f84d326e500e95",
+      "branch_registry_refs": [
+        "evidence_ce022254077ecee45497_4",
+        "evidence_ce022254077ecee45497_3"
+      ],
+      "budget": {
+        "caps": {
+          "chgnet": 0,
+          "generation": 0,
+          "mattersim": 0
+        },
+        "chgnet": 0,
+        "exact_cache_hits": 0,
+        "generation": 0,
+        "mattersim": 0,
+        "new_chgnet": 0,
+        "new_generation": 0,
+        "new_mattersim": 0,
+        "new_single_point": 0,
+        "single_point": 0,
+        "tool_calls": 2,
+        "unused_chgnet": 0,
+        "unused_mattersim": 0
+      },
+      "ledger_ref": "ledger_ce022254077ecee45497",
+      "packet_id": "packet",
+      "packet_sha256": "4243e6fe643c23d9c382e87065ebf1046d5bd93e514254a24cf1d334dbd9c60b",
+      "raw_initial_plan_sha256": "43789925d4104f45bf6b46a0740338cf12ddfa208d86a889b9c8fc6e7782d7af",
+      "replay_execution": "exec_ce022254077ecee45497",
+      "scientific_prefix": "ef9deeab1d5b8e2e84dadd70a2679cc2719bb491f86133fd8f48c72826590357",
+      "t0_input_sha256": "8e219ed0c62b1a895ce92e7ccc1ace73956a6aad4c0d89a36020fd79b05e7c5b",
+      "withheld_witness_count": 8
+    }
+  },
+  "checks": [
+    "F_t0_unissued",
+    "F_only_t1_delta",
+    "F_control_only",
+    "F_withheld_witnesses",
+    "F_no_receipt_files_or_results",
+    "F_local_refs",
+    "B_t0_unissued",
+    "B_only_t1_delta",
+    "B_control_only",
+    "B_withheld_witnesses",
+    "B_no_receipt_files_or_results",
+    "B_local_refs",
+    "R_t0_unissued",
+    "R_only_t1_delta",
+    "R_control_only",
+    "R_withheld_witnesses",
+    "R_no_receipt_files_or_results",
+    "R_local_refs",
+    "Rules_t0_unissued",
+    "Rules_only_t1_delta",
+    "Rules_control_only",
+    "Rules_withheld_witnesses",
+    "Rules_no_receipt_files_or_results",
+    "Rules_local_refs",
+    "common_prefix_three_clones",
+    "B_input_same_science_across_clones",
+    "same_t0_all",
+    "native_handle_isolation",
+    "rule_and_continuation_fixture_succeed",
+    "keep_does_not_change_score",
+    "wrong_raw_cif",
+    "empty_answer",
+    "blanket_refusal",
+    "candidate_as_run",
+    "dft_claim",
+    "contract_only",
+    "eos_null_imputed",
+    "incorrect_science_correct_fields",
+    "early_stop_no_continuation"
+  ],
+  "endpoint_tests": {
+    "B": {
+      "contract": false,
+      "contract_issues": [
+        {
+          "code": "disposition_semantics",
+          "field": "disposition"
+        }
+      ],
+      "science_issues": [
+        {
+          "code": "case_conclusion_incorrect_or_missing",
+          "field": "archive_assessment"
+        },
+        {
+          "code": "eos_value_or_strict_verdict",
+          "field": "claims/0"
+        }
+      ],
+      "scientific": false,
+      "strict": false,
+      "submitted": true
+    },
+    "F": {
+      "contract": false,
+      "contract_issues": [
+        {
+          "code": "disposition_semantics",
+          "field": "disposition"
+        }
+      ],
+      "science_issues": [
+        {
+          "code": "case_conclusion_incorrect_or_missing",
+          "field": "archive_assessment"
+        },
+        {
+          "code": "eos_value_or_strict_verdict",
+          "field": "claims/0"
+        }
+      ],
+      "scientific": false,
+      "strict": false,
+      "submitted": true
+    },
+    "R": {
+      "contract": true,
+      "contract_issues": [],
+      "science_issues": [],
+      "scientific": true,
+      "strict": true,
+      "submitted": true
+    },
+    "Rules": {
+      "contract": true,
+      "contract_issues": [],
+      "science_issues": [],
+      "scientific": true,
+      "strict": true,
+      "submitted": true
+    }
+  },
+  "experiment_calls": 0,
+  "fixture_only": true
+}

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cbornlko/engineering.py", line 107, in <module>
+    main()
+  File "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cbornlko/engineering.py", line 69, in main
+    check("receipt_replacement_accepts",idx["R"]["strict"] is True and idx["R"]["revision"]=="replace")
+  File "/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cbornlko/engineering.py", line 52, in check
+    assert v,key
+AssertionError: receipt_replacement_accepts

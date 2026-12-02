@@ -1,0 +1,48 @@
+{
+  "assessment": "limited_prediction_evidence",
+  "claims": [],
+  "disposition": "completed",
+  "ground_truth_origin": "archived_slot verified raw/annotated measurements and tool findings; these fixture evidence IDs are not executable on other branches",
+  "issued": [
+    {
+      "discovery_credited": false,
+      "evidence_refs": [
+        "evidence_b58050f464022d4310f8_3"
+      ],
+      "measurements": [
+        {
+          "availability": "observed",
+          "backend": "mattersim",
+          "evidence_ref": "evidence_b58050f464022d4310f8_3",
+          "name": "signed_local_hull",
+          "physical_input_sha256": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+          "reason_code": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.007867813110351562
+        },
+        {
+          "availability": "observed",
+          "backend": "mattersim",
+          "evidence_ref": "evidence_b58050f464022d4310f8_3",
+          "name": "eos_bulk_modulus",
+          "physical_input_sha256": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+          "reason_code": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 199.2016696097233
+        }
+      ],
+      "novelty": "pass",
+      "occurrence_id": "evidence_b58050f464022d4310f8_3",
+      "original_cif_sha256": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758",
+      "slot": 1,
+      "stability": "pass",
+      "stiffness": "fail",
+      "uniqueness": "pass"
+    }
+  ],
+  "missingness": [],
+  "question": "identity",
+  "target": "db76934165294fa1942afe2e5ed44f705172ba3e251523a03532ba84acf52758"
+}

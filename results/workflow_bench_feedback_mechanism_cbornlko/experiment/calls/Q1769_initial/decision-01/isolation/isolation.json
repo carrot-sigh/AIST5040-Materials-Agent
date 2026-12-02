@@ -1,0 +1,98 @@
+{
+  "argv": [
+    "/usr/local/bin/codex",
+    "sandbox",
+    "--include-managed-config",
+    "-P",
+    "workflow_bench",
+    "-C",
+    "/tmp/workflow-bench-model-jpb1karo/visible",
+    "-c",
+    "model=\"gpt-6.2-sol\"",
+    "-c",
+    "model_provider=\"openai\"",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "-c",
+    "default_permissions=\"workflow_bench\"",
+    "-c",
+    "permissions.workflow_bench.filesystem={\":minimal\" = \"read\", \"/tmp/workflow-bench-model-jpb1karo/visible\" = \"read\"}",
+    "-c",
+    "permissions.workflow_bench.network.enabled=false",
+    "-c",
+    "approval_policy=\"never\"",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "mcp_servers={}",
+    "-c",
+    "apps._default.enabled=false",
+    "-c",
+    "features.hooks=false",
+    "-c",
+    "features.shell_tool=false",
+    "-c",
+    "features.multi_agent=false",
+    "-c",
+    "features.multi_agent_v2=false",
+    "-c",
+    "features.skill_search=false",
+    "-c",
+    "features.skip_host_skill_discovery=true",
+    "-c",
+    "features.plugins=false",
+    "-c",
+    "features.goals=false",
+    "-c",
+    "shell_environment_policy.inherit=\"none\"",
+    "-c",
+    "shell_environment_policy.set.PATH=\"/usr/local/bin:/usr/bin:/bin\"",
+    "--",
+    "/usr/bin/python3",
+    "-I",
+    "-c",
+    "\nimport json, os, sys\noutputs = {}\nfor label, path in json.loads(sys.argv[1]).items():\n    try:\n        with open(path, 'rb') as f:\n            f.read(1)\n        outputs[label] = {'opened': True}\n    except OSError as exc:\n        outputs[label] = {'opened': False, 'errno': exc.errno}\noutputs[\"environment\"] = {\n    \"path\": os.environ.get(\"PATH\"),\n    \"host_only_present\": sorted(set(os.environ) & set(json.loads(sys.argv[2]))),\n    \"network_disabled\": os.environ.get(\"CODEX_SANDBOX_NETWORK_DISABLED\") == \"1\",\n}\nprint(json.dumps(outputs))\n",
+    "{\"public\": \"control.txt\", \"absolute\": \"/home/user/gxq/5040/AIST5040-Materials-Agent/results/workflow_bench_feedback_mechanism_cbornlko/experiment/calls/Q1769_initial/decision-01/isolation/outside-workspace.txt\", \"traversal\": \"../workflow-bench-probe-idmyhw91-traversal.txt\", \"symlink\": \"link.txt\", \"repository\": \"/home/user/gxq/5040/AIST5040-Materials-Agent/workflow_bench/README.md\"}",
+    "[\"ALL_PROXY\", \"CODEX_API_KEY\", \"CODEX_CA_CERTIFICATE\", \"CODEX_HOME\", \"HTTPS_PROXY\", \"HTTP_PROXY\", \"NO_PROXY\", \"OPENAI_API_KEY\", \"SSL_CERT_DIR\", \"SSL_CERT_FILE\", \"all_proxy\", \"http_proxy\", \"https_proxy\", \"no_proxy\"]"
+  ],
+  "error": null,
+  "exit_code": 0,
+  "host_positive_controls": {
+    "absolute": true,
+    "public": true,
+    "repository": true,
+    "symlink": true,
+    "traversal": true
+  },
+  "model_calls": 0,
+  "passed": true,
+  "reason": null,
+  "sandbox_observations": {
+    "absolute": {
+      "errno": 2,
+      "opened": false
+    },
+    "environment": {
+      "host_only_present": [],
+      "network_disabled": true,
+      "path": "/usr/local/bin:/usr/bin:/bin"
+    },
+    "public": {
+      "opened": true
+    },
+    "repository": {
+      "errno": 2,
+      "opened": false
+    },
+    "symlink": {
+      "errno": 2,
+      "opened": false
+    },
+    "traversal": {
+      "errno": 2,
+      "opened": false
+    }
+  },
+  "timed_out": false,
+  "wall_seconds": 0.1638749511912465
+}

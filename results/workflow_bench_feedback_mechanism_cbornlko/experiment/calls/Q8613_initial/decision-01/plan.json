@@ -1,0 +1,97 @@
+{
+  "entry_step": "archive",
+  "revision": 1,
+  "schema_version": "1",
+  "steps": [
+    {
+      "args": {
+        "chemical_systems": null,
+        "evidence_refs": null,
+        "kind": {
+          "kind": "literal",
+          "value": "archive_evidence"
+        },
+        "resource_ref": null
+      },
+      "id": "archive",
+      "on_status": {
+        "ok": "report"
+      },
+      "otherwise": "$stop",
+      "tool": "inspect_context"
+    },
+    {
+      "args": {
+        "report": {
+          "archive_assessment": {
+            "kind": "literal",
+            "value": "final_eos_unavailable"
+          },
+          "archive_facts": {
+            "field": "archive_facts",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "candidate_findings": {
+            "field": "visible_findings",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "claims": [
+            {
+              "claim_scope": "mattersim_prediction",
+              "evidence_refs": {
+                "field": "evidence_refs",
+                "kind": "ref",
+                "step_id": "archive"
+              },
+              "predicate": "bulk_modulus_above_threshold",
+              "subject_refs": [
+                {
+                  "kind": "literal",
+                  "value": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+                }
+              ],
+              "value": {
+                "kind": "literal",
+                "value": null
+              },
+              "verdict": "unknown"
+            }
+          ],
+          "coverage_performance": null,
+          "disposition": {
+            "kind": "literal",
+            "value": "partial"
+          },
+          "evidence_refs": {
+            "field": "evidence_refs",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "interpreted_request_ref": {
+            "field": "interpreted_request_ref",
+            "kind": "ref",
+            "step_id": "register"
+          },
+          "limitations": null,
+          "missingness": {
+            "field": "archive_missingness",
+            "kind": "ref",
+            "step_id": "archive"
+          },
+          "run_ref": null,
+          "unsupported_items": null,
+          "unsupported_modalities": null
+        }
+      },
+      "id": "report",
+      "on_status": {
+        "ok": "$stop"
+      },
+      "otherwise": "$stop",
+      "tool": "build_report"
+    }
+  ],
+  "task_id": "Q8613"
+}

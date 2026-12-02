@@ -1,0 +1,50 @@
+{
+  "condition": "F",
+  "contract": false,
+  "contract_issues": [
+    {
+      "code": "disposition_semantics",
+      "field": "disposition"
+    }
+  ],
+  "ending": "report_submitted",
+  "ledger": {
+    "caps": {
+      "chgnet": 0,
+      "generation": 0,
+      "mattersim": 0
+    },
+    "chgnet": 0,
+    "exact_cache_hits": 0,
+    "generation": 0,
+    "ledger_ref": "ledger_2dce14b366a90bbe67e5",
+    "mattersim": 0,
+    "new_chgnet": 0,
+    "new_generation": 0,
+    "new_mattersim": 0,
+    "new_single_point": 0,
+    "outer_decisions": 1,
+    "single_point": 0,
+    "tool_calls": 4,
+    "unused_chgnet": 0,
+    "unused_mattersim": 0
+  },
+  "logical_calls": [
+    "Q5931_initial"
+  ],
+  "logical_execute": true,
+  "reached_checkpoint": true,
+  "report_exists": true,
+  "revision": null,
+  "science_issues": [
+    {
+      "code": "case_conclusion_incorrect_or_missing",
+      "field": "archive_assessment"
+    }
+  ],
+  "scientific": false,
+  "scorable": true,
+  "status": "submitted",
+  "strict": false,
+  "submitted": true
+}

@@ -1,0 +1,12 @@
+{
+  "forbidden_calls": [],
+  "guards": [
+    "process creation",
+    "network connections and resolution",
+    "torch constructors and loading",
+    "CUDA initialization",
+    "project generator",
+    "project calculator"
+  ],
+  "live_adapter_present": false
+}

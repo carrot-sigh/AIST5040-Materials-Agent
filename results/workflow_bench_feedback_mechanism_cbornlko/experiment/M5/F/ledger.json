@@ -1,0 +1,21 @@
+{
+  "caps": {
+    "chgnet": 0,
+    "generation": 0,
+    "mattersim": 0
+  },
+  "chgnet": 0,
+  "exact_cache_hits": 0,
+  "generation": 0,
+  "ledger_ref": "ledger_d447fee830dd0e612cd6",
+  "mattersim": 0,
+  "new_chgnet": 0,
+  "new_generation": 0,
+  "new_mattersim": 0,
+  "new_single_point": 0,
+  "outer_decisions": 1,
+  "single_point": 0,
+  "tool_calls": 3,
+  "unused_chgnet": 0,
+  "unused_mattersim": 0
+}

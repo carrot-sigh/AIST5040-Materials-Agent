@@ -1,0 +1,27 @@
+{
+  "family": "eos",
+  "overlap_with_prior_reported_cifs": {
+    "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310": []
+  },
+  "row": [
+    "M4",
+    "Q8613",
+    "eos",
+    77001,
+    "random",
+    3,
+    3
+  ],
+  "selection": {
+    "observations": [
+      {
+        "backend": "mattersim",
+        "method": "random",
+        "number": 1,
+        "seed": 77001,
+        "slot": 3
+      }
+    ]
+  },
+  "target": "aaf258a614768a2b6d024126cd7db3d68cbf34352d43c0065169090a55241310"
+}

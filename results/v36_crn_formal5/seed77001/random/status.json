@@ -1,0 +1,16 @@
+{
+  "evaluation_eligible": true,
+  "evaluation_failure": null,
+  "evaluation_status": "completed",
+  "method": "random",
+  "pair_status": "not_applicable",
+  "primary_endpoints": {
+    "conservative_sunp": null,
+    "operational_nAUC": 0.04411764705882353,
+    "operational_sunp": 2
+  },
+  "seal_status": "sealed",
+  "search_failure": null,
+  "search_status": "completed",
+  "seed": 77001
+}

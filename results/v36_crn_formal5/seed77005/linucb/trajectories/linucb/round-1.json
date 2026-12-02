@@ -1,0 +1,2363 @@
+{
+  "candidates": [
+    {
+      "attempt": 1,
+      "backend": "chgnet",
+      "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+      "chemical_system": "Al-B-N",
+      "components": {
+        "bulk_modulus": false,
+        "element": true,
+        "near_hull_local": false,
+        "novel": true,
+        "unique": true
+      },
+      "endpoints": {
+        "conservative": {
+          "components": {
+            "bulk_modulus": false,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local",
+            "bulk_modulus"
+          ],
+          "status": "non_hit",
+          "sunp": false
+        },
+        "operational": {
+          "components": {
+            "bulk_modulus": false,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local",
+            "bulk_modulus"
+          ],
+          "scope": "predeclared frozen successful approximate local reference hull; not complete-reference thermodynamic stability",
+          "status": "non_hit",
+          "sunp": false
+        }
+      },
+      "energy_record": {
+        "cache_hit": false,
+        "cache_key": "2ea2554ba6ba361d42b2e1ff9e73cc40c66b1c17722382de6720eacc7c881467",
+        "calculation_identity": {
+          "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+          "model": {
+            "ase_version": "3.25.0",
+            "backend": "chgnet",
+            "calculator": "CHGNetCalculator default",
+            "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+            "device": "cuda:0",
+            "package_version": "0.4.2",
+            "torch_version": "2.7.1+cu128"
+          },
+          "relaxation": {
+            "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+            "fmax_ev_ang": 0.03,
+            "max_ionic_steps": 300,
+            "optimizer": "ASE FIRE default"
+          }
+        },
+        "composition": {
+          "Al": 2.0,
+          "B": 3.0,
+          "N": 5.0
+        },
+        "energy_per_atom_ev": -8.17760944366455,
+        "error": null,
+        "gpu_compute_seconds": null,
+        "input_structure_sha256": "8bd032c101e5eb91a0596b0c4c0035cc628efcae84a43df78d61b63a6b7229f6",
+        "num_atoms": 10,
+        "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+        "relaxation_result": {
+          "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+          "converged": true,
+          "max_atomic_force_ev_ang": 0.019927209243178368,
+          "max_filter_force_ev_ang": 0.02386897563267894,
+          "runtime_seconds": 1.1471913419663906,
+          "steps": 46,
+          "stress_ev_ang3": [
+            -0.0006429516361095011,
+            -0.001452885800972581,
+            0.0017698202282190323,
+            -0.0010995916090905666,
+            -0.0011377925984561443,
+            0.0014077278319746256
+          ],
+          "total_energy_ev": -81.77609443664551,
+          "volume_ang3": 100.56753299302159
+        },
+        "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/energy_cache/2ea2554ba6ba361d42b2e1ff9e73cc40c66b1c17722382de6720eacc7c881467/relaxed.cif",
+        "relaxed_cif_sha256": "5791e868b60d3d085af03adda81e6cfb73cb08c5de07cfda1fd3db5f59623c4f",
+        "source_id": "crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+        "status": "success",
+        "total_energy_ev": -81.77609443664551,
+        "wall_seconds": 1.148175192065537
+      },
+      "eos": {
+        "bulk_modulus_gpa": 121.80070065251385,
+        "config": {
+          "equilibrium_volume_tolerance_ratio": 0.04,
+          "fit_rmse_max_ev_atom": 0.01,
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "n_points": 7,
+          "volume_max_ratio": 1.06,
+          "volume_min_ratio": 0.94
+        },
+        "equilibrium_volume_ang3": 100.69728590737013,
+        "error": null,
+        "fit_max_abs_residual_ev_atom": 7.937689541108739e-05,
+        "fit_quality_pass": true,
+        "fit_rmse_ev_atom": 4.724880113788612e-05,
+        "ionic_converged": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ionic_steps": [
+          40,
+          27,
+          19,
+          0,
+          17,
+          25,
+          27
+        ],
+        "minimum_energy_ev": -81.77576403179052,
+        "point_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "point_max_force_ev_ang": [
+          0.02802932355124733,
+          0.024940628742315913,
+          0.026657576071991353,
+          0.01999403261629123,
+          0.027992581686604914,
+          0.029940396568766143,
+          0.02581529026512468
+        ],
+        "point_runtime_seconds": [
+          0.840655293315649,
+          0.44930407870560884,
+          0.3181463424116373,
+          0.016013719141483307,
+          0.28375555854290724,
+          0.5835639340803027,
+          0.4379825498908758
+        ],
+        "pressure_derivative": 3.3333001458924008,
+        "runtime_seconds": 2.9309343388304114,
+        "sampled_volumes_ang3": [
+          94.53348093190073,
+          96.54483159002618,
+          98.55618224815187,
+          100.56753290627732,
+          102.57888356440289,
+          104.59023422252845,
+          106.60158488065399
+        ],
+        "status": "success",
+        "total_energies_ev": [
+          -81.6189956665039,
+          -81.70581817626953,
+          -81.75850868225098,
+          -81.77609443664551,
+          -81.76216125488281,
+          -81.7216968536377,
+          -81.65469169616699
+        ]
+      },
+      "formula": "Al2B3N5",
+      "hull_sensitivity": {
+        "expanded_all": {
+          "allowed_convergence_step_limits": [
+            300,
+            900
+          ],
+          "approximate": true,
+          "below_reference_hull": false,
+          "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+          "coverage": {
+            "missing_subsystems": [],
+            "selected_count": 86,
+            "selected_set": "expanded_all",
+            "subsystem_counts": {
+              "Al": 15,
+              "Al-B": 4,
+              "Al-B-N": 3,
+              "Al-N": 5,
+              "B": 14,
+              "B-N": 19,
+              "N": 26
+            }
+          },
+          "coverage_status": "evaluated_selected_local_reference_set",
+          "decomposition": [
+            {
+              "atomic_fraction": 0.6000000000000001,
+              "cache_key": "df28d45bdbb7a7e0e0cbfd45ba61081772e0bd1d39cf0d811514ffd3dfc62127",
+              "formula": "B2 N2",
+              "formula_units_per_candidate_cell": 1.5000000000000002,
+              "reference_id": "mp-984-GGA"
+            },
+            {
+              "atomic_fraction": 0.3999999999999999,
+              "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+              "formula": "Al2 N2",
+              "formula_units_per_candidate_cell": 0.9999999999999998,
+              "reference_id": "mp-661-GGA"
+            }
+          ],
+          "energy_above_hull_ev_atom": 0.19944019317626882,
+          "error": null,
+          "failed_or_missing_references": 11,
+          "missing_elemental_terminals": [],
+          "model_stable_reference_ids": [
+            "mp-134-GGA",
+            "mp-22046-GGA",
+            "mp-530274-GGA",
+            "mp-661-GGA",
+            "mp-984-GGA",
+            "msft-2023063000033025685921959804-GGA"
+          ],
+          "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+          "signed_reference_hull_distance_ev_atom": 0.19944019317626882,
+          "valid": true
+        }
+      },
+      "novelty_collision_ids": [],
+      "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/physical/b081901710e02479a7075ad77997351c0993741797dda66e3ce2b0d075443c36/generation/candidate_pool/crn_b081901710e02479a7075ad7_009-f9eeaf702b70.cif",
+      "original_cif_sha256": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+      "physical_candidate_id": "crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+      "provisional": true,
+      "registry": {
+        "cluster_id": "chgnet-0001",
+        "discovery_credit": {
+          "conservative": false,
+          "operational": false
+        },
+        "first_seen": "linucb:r1:crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+        "first_unresolved_potential": false,
+        "input_sha256": "1ee1ac6457656b175ab8815e97128de0bb10ea9cb11c490ec02ed87024c73fa7",
+        "qualifying": {
+          "conservative": false,
+          "operational": false
+        },
+        "structurally_first": true
+      },
+      "rejections": [
+        "near_hull_local",
+        "bulk_modulus"
+      ],
+      "reward": {
+        "base_reward": 0.0,
+        "bulk_modulus_margin": 0.0,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+        "eligible": true,
+        "reward": 0.0,
+        "reward_mode": "margin_aware_v3",
+        "stability_margin": 0.0
+      },
+      "round": 1,
+      "slot": 1,
+      "stability_interpretation": {
+        "lower_bound_ev_atom": 0.19944019317626882,
+        "pass": false,
+        "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+      },
+      "status": "non_hit",
+      "sunp": false,
+      "v3_prefilter": {
+        "alex_mp_novel": true,
+        "geometry_eligible": true,
+        "pass": true,
+        "run_unique": true
+      }
+    },
+    {
+      "attempt": 2,
+      "backend": "chgnet",
+      "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_004-0b9663298e09",
+      "chemical_system": "Al-B-N",
+      "components": {
+        "bulk_modulus": false,
+        "element": true,
+        "near_hull_local": false,
+        "novel": true,
+        "unique": true
+      },
+      "endpoints": {
+        "conservative": {
+          "components": {
+            "bulk_modulus": false,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local",
+            "bulk_modulus"
+          ],
+          "status": "non_hit",
+          "sunp": false
+        },
+        "operational": {
+          "components": {
+            "bulk_modulus": false,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local",
+            "bulk_modulus"
+          ],
+          "scope": "predeclared frozen successful approximate local reference hull; not complete-reference thermodynamic stability",
+          "status": "non_hit",
+          "sunp": false
+        }
+      },
+      "energy_record": {
+        "cache_hit": false,
+        "cache_key": "5f20d4b06a406047e0ac14d6e0d7429faf8cbb459116ed1bbc1bfaa86983a850",
+        "calculation_identity": {
+          "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+          "model": {
+            "ase_version": "3.25.0",
+            "backend": "chgnet",
+            "calculator": "CHGNetCalculator default",
+            "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+            "device": "cuda:0",
+            "package_version": "0.4.2",
+            "torch_version": "2.7.1+cu128"
+          },
+          "relaxation": {
+            "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+            "fmax_ev_ang": 0.03,
+            "max_ionic_steps": 300,
+            "optimizer": "ASE FIRE default"
+          }
+        },
+        "composition": {
+          "Al": 1.0,
+          "B": 1.0,
+          "N": 2.0
+        },
+        "energy_per_atom_ev": -7.99505615234375,
+        "error": null,
+        "gpu_compute_seconds": null,
+        "input_structure_sha256": "2c42e1ccd73dc8283c2f2580965bb15c5d4cb2aa2b0d0f3d4d287218cd74e62a",
+        "num_atoms": 4,
+        "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+        "relaxation_result": {
+          "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+          "converged": true,
+          "max_atomic_force_ev_ang": 0.014899549074470997,
+          "max_filter_force_ev_ang": 0.029212072666113028,
+          "runtime_seconds": 0.3751061037182808,
+          "steps": 20,
+          "stress_ev_ang3": [
+            0.0009343725396320224,
+            -0.0028588916175067425,
+            9.256941848434508e-05,
+            0.0008902321569621563,
+            1.0034511433332227e-05,
+            0.0001425938680768013
+          ],
+          "total_energy_ev": -31.980224609375,
+          "volume_ang3": 38.97862441123782
+        },
+        "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/energy_cache/5f20d4b06a406047e0ac14d6e0d7429faf8cbb459116ed1bbc1bfaa86983a850/relaxed.cif",
+        "relaxed_cif_sha256": "e281d1158ab3c928bf41e8e64eddbcedba025e5b59cb432c09b275926101fff1",
+        "source_id": "crn_b081901710e02479a7075ad7_004-0b9663298e09",
+        "status": "success",
+        "total_energy_ev": -31.980224609375,
+        "wall_seconds": 0.3758298549801111
+      },
+      "eos": {
+        "bulk_modulus_gpa": 175.54255191852167,
+        "config": {
+          "equilibrium_volume_tolerance_ratio": 0.04,
+          "fit_rmse_max_ev_atom": 0.01,
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "n_points": 7,
+          "volume_max_ratio": 1.06,
+          "volume_min_ratio": 0.94
+        },
+        "equilibrium_volume_ang3": 39.02881507503057,
+        "error": null,
+        "fit_max_abs_residual_ev_atom": 0.0001461485800513529,
+        "fit_quality_pass": true,
+        "fit_rmse_ev_atom": 8.242662705454251e-05,
+        "ionic_converged": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ionic_steps": [
+          12,
+          9,
+          10,
+          0,
+          5,
+          11,
+          12
+        ],
+        "minimum_energy_ev": -31.980438641306353,
+        "point_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "point_max_force_ev_ang": [
+          0.023334021283437933,
+          0.02956987812524066,
+          0.02806460263303148,
+          0.01489203339101978,
+          0.016251126143599956,
+          0.020067911195082725,
+          0.02571544522555442
+        ],
+        "point_runtime_seconds": [
+          0.18654265068471432,
+          0.14325892738997936,
+          0.15800146479159594,
+          0.014447042718529701,
+          0.08624730352312326,
+          0.1716771936044097,
+          0.18597323540598154
+        ],
+        "pressure_derivative": 5.135359706887502,
+        "runtime_seconds": 0.9475090634077787,
+        "sampled_volumes_ang3": [
+          36.639906966203945,
+          37.419479454846574,
+          38.19905194348923,
+          38.97862443213187,
+          39.75819692077451,
+          40.53776940941712,
+          41.31734189805977
+        ],
+        "status": "success",
+        "total_energies_ev": [
+          -31.889280319213867,
+          -31.940706253051758,
+          -31.970699310302734,
+          -31.980226516723633,
+          -31.97279167175293,
+          -31.951448440551758,
+          -31.914813995361328
+        ]
+      },
+      "formula": "AlBN2",
+      "hull_sensitivity": {
+        "expanded_all": {
+          "allowed_convergence_step_limits": [
+            300,
+            900
+          ],
+          "approximate": true,
+          "below_reference_hull": false,
+          "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+          "coverage": {
+            "missing_subsystems": [],
+            "selected_count": 86,
+            "selected_set": "expanded_all",
+            "subsystem_counts": {
+              "Al": 15,
+              "Al-B": 4,
+              "Al-B-N": 3,
+              "Al-N": 5,
+              "B": 14,
+              "B-N": 19,
+              "N": 26
+            }
+          },
+          "coverage_status": "evaluated_selected_local_reference_set",
+          "decomposition": [
+            {
+              "atomic_fraction": 0.5,
+              "cache_key": "df28d45bdbb7a7e0e0cbfd45ba61081772e0bd1d39cf0d811514ffd3dfc62127",
+              "formula": "B2 N2",
+              "formula_units_per_candidate_cell": 0.5,
+              "reference_id": "mp-984-GGA"
+            },
+            {
+              "atomic_fraction": 0.5,
+              "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+              "formula": "Al2 N2",
+              "formula_units_per_candidate_cell": 0.5,
+              "reference_id": "mp-661-GGA"
+            }
+          ],
+          "energy_above_hull_ev_atom": 0.2521512508392334,
+          "error": null,
+          "failed_or_missing_references": 11,
+          "missing_elemental_terminals": [],
+          "model_stable_reference_ids": [
+            "mp-134-GGA",
+            "mp-22046-GGA",
+            "mp-530274-GGA",
+            "mp-661-GGA",
+            "mp-984-GGA",
+            "msft-2023063000033025685921959804-GGA"
+          ],
+          "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+          "signed_reference_hull_distance_ev_atom": 0.2521512508392334,
+          "valid": true
+        }
+      },
+      "novelty_collision_ids": [],
+      "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/physical/b081901710e02479a7075ad77997351c0993741797dda66e3ce2b0d075443c36/generation/candidate_pool/crn_b081901710e02479a7075ad7_004-0b9663298e09.cif",
+      "original_cif_sha256": "0b9663298e09a254dd9f99f4b6511e7dd1091faf4f9168d893c6825162e4b34b",
+      "physical_candidate_id": "crn_b081901710e02479a7075ad7_004-0b9663298e09",
+      "provisional": true,
+      "registry": {
+        "cluster_id": "chgnet-0002",
+        "discovery_credit": {
+          "conservative": false,
+          "operational": false
+        },
+        "first_seen": "linucb:r1:crn_b081901710e02479a7075ad7_004-0b9663298e09",
+        "first_unresolved_potential": false,
+        "input_sha256": "f5523d98af7fb78a2212928b2922319b8bc177ec7a6f640e8f9e24c40731c860",
+        "qualifying": {
+          "conservative": false,
+          "operational": false
+        },
+        "structurally_first": true
+      },
+      "rejections": [
+        "near_hull_local",
+        "bulk_modulus"
+      ],
+      "reward": {
+        "base_reward": 0.0,
+        "bulk_modulus_margin": 0.0,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_004-0b9663298e09",
+        "eligible": true,
+        "reward": 0.0,
+        "reward_mode": "margin_aware_v3",
+        "stability_margin": 0.0
+      },
+      "round": 1,
+      "slot": 2,
+      "stability_interpretation": {
+        "lower_bound_ev_atom": 0.2521512508392334,
+        "pass": false,
+        "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+      },
+      "status": "non_hit",
+      "sunp": false,
+      "v3_prefilter": {
+        "alex_mp_novel": true,
+        "geometry_eligible": true,
+        "pass": true,
+        "run_unique": true
+      }
+    },
+    {
+      "attempt": 3,
+      "backend": "chgnet",
+      "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+      "chemical_system": "Al-B-N",
+      "components": {
+        "bulk_modulus": false,
+        "element": true,
+        "near_hull_local": false,
+        "novel": true,
+        "unique": true
+      },
+      "endpoints": {
+        "conservative": {
+          "components": {
+            "bulk_modulus": false,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local",
+            "bulk_modulus"
+          ],
+          "status": "non_hit",
+          "sunp": false
+        },
+        "operational": {
+          "components": {
+            "bulk_modulus": false,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local",
+            "bulk_modulus"
+          ],
+          "scope": "predeclared frozen successful approximate local reference hull; not complete-reference thermodynamic stability",
+          "status": "non_hit",
+          "sunp": false
+        }
+      },
+      "energy_record": {
+        "cache_hit": false,
+        "cache_key": "8849b86641f24e40026de92538d40701f504709a78ad58b6269306c560cf9637",
+        "calculation_identity": {
+          "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+          "model": {
+            "ase_version": "3.25.0",
+            "backend": "chgnet",
+            "calculator": "CHGNetCalculator default",
+            "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+            "device": "cuda:0",
+            "package_version": "0.4.2",
+            "torch_version": "2.7.1+cu128"
+          },
+          "relaxation": {
+            "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+            "fmax_ev_ang": 0.03,
+            "max_ionic_steps": 300,
+            "optimizer": "ASE FIRE default"
+          }
+        },
+        "composition": {
+          "Al": 5.0,
+          "B": 1.0,
+          "N": 6.0
+        },
+        "energy_per_atom_ev": -7.692643165588379,
+        "error": null,
+        "gpu_compute_seconds": null,
+        "input_structure_sha256": "fb767425aa65b32d57e2df814cb30935349e9e07b5c34888855b33e961b0b167",
+        "num_atoms": 12,
+        "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+        "relaxation_result": {
+          "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+          "converged": true,
+          "max_atomic_force_ev_ang": 0.02498406171798706,
+          "max_filter_force_ev_ang": 0.02786189943154489,
+          "runtime_seconds": 2.234781762585044,
+          "steps": 91,
+          "stress_ev_ang3": [
+            0.0008649371447972953,
+            -0.0020785110536962748,
+            -0.000710627413354814,
+            0.0010119322687387466,
+            -0.00012392329517751932,
+            0.0016764439642429352
+          ],
+          "total_energy_ev": -92.31171798706055,
+          "volume_ang3": 120.37423273028143
+        },
+        "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/energy_cache/8849b86641f24e40026de92538d40701f504709a78ad58b6269306c560cf9637/relaxed.cif",
+        "relaxed_cif_sha256": "59b28580b33f31b76f38a8b0dc3b34499465e8cc88cb328a0911a1d2600c554b",
+        "source_id": "crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+        "status": "success",
+        "total_energy_ev": -92.31171798706055,
+        "wall_seconds": 2.23596160300076
+      },
+      "eos": {
+        "bulk_modulus_gpa": 193.56423117283927,
+        "config": {
+          "equilibrium_volume_tolerance_ratio": 0.04,
+          "fit_rmse_max_ev_atom": 0.01,
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "n_points": 7,
+          "volume_max_ratio": 1.06,
+          "volume_min_ratio": 0.94
+        },
+        "equilibrium_volume_ang3": 120.43254804427747,
+        "error": null,
+        "fit_max_abs_residual_ev_atom": 9.113250871687721e-05,
+        "fit_quality_pass": true,
+        "fit_rmse_ev_atom": 5.52889583063031e-05,
+        "ionic_converged": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ionic_steps": [
+          25,
+          14,
+          6,
+          0,
+          5,
+          7,
+          7
+        ],
+        "minimum_energy_ev": -92.31063001737208,
+        "point_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "point_max_force_ev_ang": [
+          0.02723373233501532,
+          0.02892938981335054,
+          0.02649931534289566,
+          0.025009384948493887,
+          0.026693627377636298,
+          0.022590565057666434,
+          0.024324453776119793
+        ],
+        "point_runtime_seconds": [
+          0.43154315929859877,
+          0.2395651089027524,
+          0.11170959286391735,
+          0.01605532132089138,
+          0.09589612297713757,
+          0.1283040726557374,
+          0.12747702281922102
+        ],
+        "pressure_derivative": 1.6921413703891797,
+        "runtime_seconds": 1.1519935261458158,
+        "sampled_volumes_ang3": [
+          113.15177882998276,
+          115.55926348593994,
+          117.96674814189697,
+          120.37423279785406,
+          122.78171745381114,
+          125.18920210976826,
+          127.59668676572522
+        ],
+        "status": "success",
+        "total_energies_ev": [
+          -92.03050231933594,
+          -92.18614196777344,
+          -92.27984046936035,
+          -92.31170654296875,
+          -92.28285598754883,
+          -92.20063018798828,
+          -92.06699180603027
+        ]
+      },
+      "formula": "Al5BN6",
+      "hull_sensitivity": {
+        "expanded_all": {
+          "allowed_convergence_step_limits": [
+            300,
+            900
+          ],
+          "approximate": true,
+          "below_reference_hull": false,
+          "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+          "coverage": {
+            "missing_subsystems": [],
+            "selected_count": 86,
+            "selected_set": "expanded_all",
+            "subsystem_counts": {
+              "Al": 15,
+              "Al-B": 4,
+              "Al-B-N": 3,
+              "Al-N": 5,
+              "B": 14,
+              "B-N": 19,
+              "N": 26
+            }
+          },
+          "coverage_status": "evaluated_selected_local_reference_set",
+          "decomposition": [
+            {
+              "atomic_fraction": 0.16666666666666652,
+              "cache_key": "df28d45bdbb7a7e0e0cbfd45ba61081772e0bd1d39cf0d811514ffd3dfc62127",
+              "formula": "B2 N2",
+              "formula_units_per_candidate_cell": 0.49999999999999956,
+              "reference_id": "mp-984-GGA"
+            },
+            {
+              "atomic_fraction": 0.8333333333333333,
+              "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+              "formula": "Al2 N2",
+              "formula_units_per_candidate_cell": 2.5,
+              "reference_id": "mp-661-GGA"
+            }
+          ],
+          "energy_above_hull_ev_atom": 0.12175679206847967,
+          "error": null,
+          "failed_or_missing_references": 11,
+          "missing_elemental_terminals": [],
+          "model_stable_reference_ids": [
+            "mp-134-GGA",
+            "mp-22046-GGA",
+            "mp-530274-GGA",
+            "mp-661-GGA",
+            "mp-984-GGA",
+            "msft-2023063000033025685921959804-GGA"
+          ],
+          "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+          "signed_reference_hull_distance_ev_atom": 0.12175679206847967,
+          "valid": true
+        }
+      },
+      "novelty_collision_ids": [],
+      "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/physical/b081901710e02479a7075ad77997351c0993741797dda66e3ce2b0d075443c36/generation/candidate_pool/crn_b081901710e02479a7075ad7_006-bd2b10a602f9.cif",
+      "original_cif_sha256": "bd2b10a602f9c3064c0c705865facaf13edc13a86845e4c69202f4a3460e1b7f",
+      "physical_candidate_id": "crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+      "provisional": true,
+      "registry": {
+        "cluster_id": "chgnet-0003",
+        "discovery_credit": {
+          "conservative": false,
+          "operational": false
+        },
+        "first_seen": "linucb:r1:crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+        "first_unresolved_potential": false,
+        "input_sha256": "5750f72c6bcca47ffa6dcef9f552ca8990c497098b89da876b22f92f5f43e946",
+        "qualifying": {
+          "conservative": false,
+          "operational": false
+        },
+        "structurally_first": true
+      },
+      "rejections": [
+        "near_hull_local",
+        "bulk_modulus"
+      ],
+      "reward": {
+        "base_reward": 0.0,
+        "bulk_modulus_margin": 0.0,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+        "eligible": true,
+        "reward": 0.0,
+        "reward_mode": "margin_aware_v3",
+        "stability_margin": 0.0
+      },
+      "round": 1,
+      "slot": 3,
+      "stability_interpretation": {
+        "lower_bound_ev_atom": 0.12175679206847967,
+        "pass": false,
+        "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+      },
+      "status": "non_hit",
+      "sunp": false,
+      "v3_prefilter": {
+        "alex_mp_novel": true,
+        "geometry_eligible": true,
+        "pass": true,
+        "run_unique": true
+      }
+    },
+    {
+      "attempt": 4,
+      "backend": "chgnet",
+      "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+      "chemical_system": "Al-B-N",
+      "components": {
+        "bulk_modulus": null,
+        "element": true,
+        "near_hull_local": false,
+        "novel": true,
+        "unique": true
+      },
+      "endpoints": {
+        "conservative": {
+          "components": {
+            "bulk_modulus": null,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local"
+          ],
+          "status": "non_hit",
+          "sunp": false
+        },
+        "operational": {
+          "components": {
+            "bulk_modulus": null,
+            "element": true,
+            "near_hull_local": false,
+            "novel": true,
+            "unique": true
+          },
+          "rejections": [
+            "near_hull_local"
+          ],
+          "scope": "predeclared frozen successful approximate local reference hull; not complete-reference thermodynamic stability",
+          "status": "non_hit",
+          "sunp": false
+        }
+      },
+      "energy_record": {
+        "cache_hit": false,
+        "cache_key": "d85c3d6dd58811696498fe83332bdcf3f2d76fd0b28e7349311199774f31b4df",
+        "calculation_identity": {
+          "energy_convention": "raw_calculator_total_eV_no_DFT_corrections",
+          "model": {
+            "ase_version": "3.25.0",
+            "backend": "chgnet",
+            "calculator": "CHGNetCalculator default",
+            "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+            "device": "cuda:0",
+            "package_version": "0.4.2",
+            "torch_version": "2.7.1+cu128"
+          },
+          "relaxation": {
+            "filter": "ASE FrechetCellFilter default full cell zero external pressure",
+            "fmax_ev_ang": 0.03,
+            "max_ionic_steps": 300,
+            "optimizer": "ASE FIRE default"
+          }
+        },
+        "composition": {
+          "Al": 3.0,
+          "B": 4.0,
+          "N": 2.0
+        },
+        "energy_per_atom_ev": -6.536668300628662,
+        "error": null,
+        "gpu_compute_seconds": null,
+        "input_structure_sha256": "7dba512a6d1b884de7f9972cc55f15cb99093aefb02ca07f86c69b7ffd08b244",
+        "num_atoms": 9,
+        "reference_version": "5244495dd9a979ff71abc7548a0b14b9deb0069a",
+        "relaxation_result": {
+          "cell_relaxation": "ASE FrechetCellFilter + FIRE; all cell degrees of freedom; zero pressure",
+          "converged": true,
+          "max_atomic_force_ev_ang": 0.02534366212785244,
+          "max_filter_force_ev_ang": 0.02480739079039317,
+          "runtime_seconds": 0.6150979790836573,
+          "steps": 30,
+          "stress_ev_ang3": [
+            -0.0007340459269471467,
+            -0.00021835224470123649,
+            -0.0020586063619703054,
+            0.0006197309121489525,
+            0.0002859894884750247,
+            5.4601892770733684e-05
+          ],
+          "total_energy_ev": -58.83001470565796,
+          "volume_ang3": 88.49346880089007
+        },
+        "relaxed_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/energy_cache/d85c3d6dd58811696498fe83332bdcf3f2d76fd0b28e7349311199774f31b4df/relaxed.cif",
+        "relaxed_cif_sha256": "6df83a8cbb71b8f41c3e904db3ca8cc5b1a4ae2300451cb4a89d672679ae1afa",
+        "source_id": "crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+        "status": "success",
+        "total_energy_ev": -58.83001470565796,
+        "wall_seconds": 0.6160048004239798
+      },
+      "eos": {
+        "bulk_modulus_gpa": null,
+        "config": {
+          "equilibrium_volume_tolerance_ratio": 0.04,
+          "fit_rmse_max_ev_atom": 0.01,
+          "fmax_ev_ang": 0.03,
+          "max_ionic_steps": 300,
+          "n_points": 7,
+          "volume_max_ratio": 1.06,
+          "volume_min_ratio": 0.94
+        },
+        "equilibrium_volume_ang3": null,
+        "error": "EOSError: The minimum volume of a fitted parabola is not in the input volumes.",
+        "fit_max_abs_residual_ev_atom": null,
+        "fit_quality_pass": null,
+        "fit_rmse_ev_atom": null,
+        "ionic_converged": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "ionic_steps": [
+          77,
+          11,
+          6,
+          0,
+          9,
+          23,
+          34
+        ],
+        "minimum_energy_ev": null,
+        "point_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "point_max_force_ev_ang": [
+          0.025957131061121366,
+          0.02812609732052293,
+          0.026803491084633854,
+          0.025338073514590328,
+          0.029367861095634017,
+          0.02792981651991741,
+          0.029150568670521602
+        ],
+        "point_runtime_seconds": [
+          1.4242925737053156,
+          0.19026255514472723,
+          0.28661788161844015,
+          0.014957076869904995,
+          0.14872058760374784,
+          0.3633419871330261,
+          0.5259184995666146
+        ],
+        "pressure_derivative": null,
+        "runtime_seconds": 2.955144576728344,
+        "sampled_volumes_ang3": [
+          83.18386053477911,
+          84.95372990785944,
+          86.72359928093988,
+          88.49346865402029,
+          90.2633380271007,
+          92.03320740018114,
+          93.80307677326154
+        ],
+        "status": "fit_failed",
+        "total_energies_ev": [
+          -58.897799491882324,
+          -58.771512508392334,
+          -58.815213203430176,
+          -58.83002328872681,
+          -58.819427490234375,
+          -58.78863573074341,
+          -58.741209983825684
+        ]
+      },
+      "formula": "Al3(B2N)2",
+      "hull_sensitivity": {
+        "expanded_all": {
+          "allowed_convergence_step_limits": [
+            300,
+            900
+          ],
+          "approximate": true,
+          "below_reference_hull": false,
+          "coefficient_convention": "atom fractions summing to 1; entry formula units per candidate cell also provided",
+          "coverage": {
+            "missing_subsystems": [],
+            "selected_count": 86,
+            "selected_set": "expanded_all",
+            "subsystem_counts": {
+              "Al": 15,
+              "Al-B": 4,
+              "Al-B-N": 3,
+              "Al-N": 5,
+              "B": 14,
+              "B-N": 19,
+              "N": 26
+            }
+          },
+          "coverage_status": "evaluated_selected_local_reference_set",
+          "decomposition": [
+            {
+              "atomic_fraction": 0.3526570048309181,
+              "cache_key": "f4d6355a95f0dd7bd10ff492e7ad912d3c27f6d0bffdcf3b6e12b46d4d4793eb",
+              "formula": "Al23 B50",
+              "formula_units_per_candidate_cell": 0.043478260869565244,
+              "reference_id": "mp-530274-GGA"
+            },
+            {
+              "atomic_fraction": 0.2028985507246377,
+              "cache_key": "83cd059796e5d2d7d037872ee18fe3b297f700b849e289c0b1c3cb89c6d5f160",
+              "formula": "B50",
+              "formula_units_per_candidate_cell": 0.036521739130434785,
+              "reference_id": "mp-22046-GGA"
+            },
+            {
+              "atomic_fraction": 0.4444444444444444,
+              "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+              "formula": "Al2 N2",
+              "formula_units_per_candidate_cell": 1.0,
+              "reference_id": "mp-661-GGA"
+            }
+          ],
+          "energy_above_hull_ev_atom": 0.24920642548713268,
+          "error": null,
+          "failed_or_missing_references": 11,
+          "missing_elemental_terminals": [],
+          "model_stable_reference_ids": [
+            "mp-134-GGA",
+            "mp-22046-GGA",
+            "mp-530274-GGA",
+            "mp-661-GGA",
+            "mp-984-GGA",
+            "msft-2023063000033025685921959804-GGA"
+          ],
+          "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+          "signed_reference_hull_distance_ev_atom": 0.24920642548713268,
+          "valid": true
+        }
+      },
+      "novelty_collision_ids": [],
+      "original_cif": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/physical/b081901710e02479a7075ad77997351c0993741797dda66e3ce2b0d075443c36/generation/candidate_pool/crn_b081901710e02479a7075ad7_015-31510d1f75b1.cif",
+      "original_cif_sha256": "31510d1f75b1a1c5a707314f359a351b6630ff2f269af5263db7e958c2699873",
+      "physical_candidate_id": "crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+      "provisional": true,
+      "registry": {
+        "cluster_id": "chgnet-0004",
+        "discovery_credit": {
+          "conservative": false,
+          "operational": false
+        },
+        "first_seen": "linucb:r1:crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+        "first_unresolved_potential": false,
+        "input_sha256": "5b282e28a91950c5fcc5e8a32c74cc4dabe9577cefc5e19824763c8194cb6a74",
+        "qualifying": {
+          "conservative": false,
+          "operational": false
+        },
+        "structurally_first": true
+      },
+      "rejections": [
+        "near_hull_local"
+      ],
+      "reward": {
+        "base_reward": 0.0,
+        "bulk_modulus_margin": 0.0,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+        "eligible": true,
+        "reward": 0.0,
+        "reward_mode": "margin_aware_v3",
+        "stability_margin": 0.0
+      },
+      "round": 1,
+      "slot": 4,
+      "stability_interpretation": {
+        "lower_bound_ev_atom": 0.24920642548713268,
+        "pass": false,
+        "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+      },
+      "status": "non_hit",
+      "sunp": false,
+      "v3_prefilter": {
+        "alex_mp_novel": true,
+        "geometry_eligible": true,
+        "pass": true,
+        "run_unique": true
+      }
+    }
+  ],
+  "chemical_system": "Al-B-N",
+  "decision": {
+    "action_scores": {
+      "Al-B-C": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "Al-B-N": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-C-Cr": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-C-Mo": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-C-Ti": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-C-V": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-Cr-N": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-Mo-N": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-N-Ti": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      },
+      "B-N-V": {
+        "acquisition": 1.0,
+        "base_score": 1.0,
+        "prior_contribution": 0.0,
+        "prior_raw": null,
+        "prior_standardized": 0.0,
+        "prior_weight": 0.03,
+        "visits": 0
+      }
+    },
+    "decision_source": "v3_linucb",
+    "linucb_action_same_history": "Al-B-N",
+    "prior_changed_action": false,
+    "prior_source": "none",
+    "scientific_assessments": [],
+    "selected_chemical_system": "Al-B-N"
+  },
+  "feedback": {
+    "diagnostic_candidates": [
+      {
+        "attempt": 1,
+        "bulk_modulus_gpa": 121.80070065251385,
+        "calculation_error": null,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+        "classification": "non_hit",
+        "competing_phases": [
+          {
+            "atomic_fraction": 0.6000000000000001,
+            "cache_key": "df28d45bdbb7a7e0e0cbfd45ba61081772e0bd1d39cf0d811514ffd3dfc62127",
+            "formula": "B2 N2",
+            "formula_units_per_candidate_cell": 1.5000000000000002,
+            "reference_id": "mp-984-GGA"
+          },
+          {
+            "atomic_fraction": 0.3999999999999999,
+            "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+            "formula": "Al2 N2",
+            "formula_units_per_candidate_cell": 0.9999999999999998,
+            "reference_id": "mp-661-GGA"
+          }
+        ],
+        "components": {
+          "bulk_modulus": false,
+          "element": true,
+          "near_hull_local": false,
+          "novel": true,
+          "unique": true
+        },
+        "composition": {
+          "Al": 2.0,
+          "B": 3.0,
+          "N": 5.0
+        },
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 86,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "Al": 15,
+            "Al-B": 4,
+            "Al-B-N": 3,
+            "Al-N": 5,
+            "B": 14,
+            "B-N": 19,
+            "N": 26
+          }
+        },
+        "eos_error": null,
+        "eos_fit_rmse_ev_atom": 4.724880113788612e-05,
+        "eos_status": "success",
+        "explanation_scope": "recorded constraints and decomposition only; no inferred microscopic mechanism",
+        "failed_or_missing_reference_count": 11,
+        "failure_modes": [
+          "near_hull_lower_bound_rejection",
+          "bulk_modulus_below_or_equal_threshold"
+        ],
+        "formula": "Al2B3N5",
+        "novelty_collision_ids": [],
+        "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+        "relaxation_status": "success",
+        "signed_hull_distance_ev_atom": 0.19944019317626882,
+        "stability_interpretation": {
+          "lower_bound_ev_atom": 0.19944019317626882,
+          "pass": false,
+          "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+        }
+      },
+      {
+        "attempt": 2,
+        "bulk_modulus_gpa": 175.54255191852167,
+        "calculation_error": null,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_004-0b9663298e09",
+        "classification": "non_hit",
+        "competing_phases": [
+          {
+            "atomic_fraction": 0.5,
+            "cache_key": "df28d45bdbb7a7e0e0cbfd45ba61081772e0bd1d39cf0d811514ffd3dfc62127",
+            "formula": "B2 N2",
+            "formula_units_per_candidate_cell": 0.5,
+            "reference_id": "mp-984-GGA"
+          },
+          {
+            "atomic_fraction": 0.5,
+            "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+            "formula": "Al2 N2",
+            "formula_units_per_candidate_cell": 0.5,
+            "reference_id": "mp-661-GGA"
+          }
+        ],
+        "components": {
+          "bulk_modulus": false,
+          "element": true,
+          "near_hull_local": false,
+          "novel": true,
+          "unique": true
+        },
+        "composition": {
+          "Al": 1.0,
+          "B": 1.0,
+          "N": 2.0
+        },
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 86,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "Al": 15,
+            "Al-B": 4,
+            "Al-B-N": 3,
+            "Al-N": 5,
+            "B": 14,
+            "B-N": 19,
+            "N": 26
+          }
+        },
+        "eos_error": null,
+        "eos_fit_rmse_ev_atom": 8.242662705454251e-05,
+        "eos_status": "success",
+        "explanation_scope": "recorded constraints and decomposition only; no inferred microscopic mechanism",
+        "failed_or_missing_reference_count": 11,
+        "failure_modes": [
+          "near_hull_lower_bound_rejection",
+          "bulk_modulus_below_or_equal_threshold"
+        ],
+        "formula": "AlBN2",
+        "novelty_collision_ids": [],
+        "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+        "relaxation_status": "success",
+        "signed_hull_distance_ev_atom": 0.2521512508392334,
+        "stability_interpretation": {
+          "lower_bound_ev_atom": 0.2521512508392334,
+          "pass": false,
+          "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+        }
+      },
+      {
+        "attempt": 3,
+        "bulk_modulus_gpa": 193.56423117283927,
+        "calculation_error": null,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+        "classification": "non_hit",
+        "competing_phases": [
+          {
+            "atomic_fraction": 0.16666666666666652,
+            "cache_key": "df28d45bdbb7a7e0e0cbfd45ba61081772e0bd1d39cf0d811514ffd3dfc62127",
+            "formula": "B2 N2",
+            "formula_units_per_candidate_cell": 0.49999999999999956,
+            "reference_id": "mp-984-GGA"
+          },
+          {
+            "atomic_fraction": 0.8333333333333333,
+            "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+            "formula": "Al2 N2",
+            "formula_units_per_candidate_cell": 2.5,
+            "reference_id": "mp-661-GGA"
+          }
+        ],
+        "components": {
+          "bulk_modulus": false,
+          "element": true,
+          "near_hull_local": false,
+          "novel": true,
+          "unique": true
+        },
+        "composition": {
+          "Al": 5.0,
+          "B": 1.0,
+          "N": 6.0
+        },
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 86,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "Al": 15,
+            "Al-B": 4,
+            "Al-B-N": 3,
+            "Al-N": 5,
+            "B": 14,
+            "B-N": 19,
+            "N": 26
+          }
+        },
+        "eos_error": null,
+        "eos_fit_rmse_ev_atom": 5.52889583063031e-05,
+        "eos_status": "success",
+        "explanation_scope": "recorded constraints and decomposition only; no inferred microscopic mechanism",
+        "failed_or_missing_reference_count": 11,
+        "failure_modes": [
+          "near_hull_lower_bound_rejection",
+          "bulk_modulus_below_or_equal_threshold"
+        ],
+        "formula": "Al5BN6",
+        "novelty_collision_ids": [],
+        "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+        "relaxation_status": "success",
+        "signed_hull_distance_ev_atom": 0.12175679206847967,
+        "stability_interpretation": {
+          "lower_bound_ev_atom": 0.12175679206847967,
+          "pass": false,
+          "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+        }
+      },
+      {
+        "attempt": 4,
+        "bulk_modulus_gpa": null,
+        "calculation_error": null,
+        "candidate_id": "linucb:r1:crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+        "classification": "non_hit",
+        "competing_phases": [
+          {
+            "atomic_fraction": 0.3526570048309181,
+            "cache_key": "f4d6355a95f0dd7bd10ff492e7ad912d3c27f6d0bffdcf3b6e12b46d4d4793eb",
+            "formula": "Al23 B50",
+            "formula_units_per_candidate_cell": 0.043478260869565244,
+            "reference_id": "mp-530274-GGA"
+          },
+          {
+            "atomic_fraction": 0.2028985507246377,
+            "cache_key": "83cd059796e5d2d7d037872ee18fe3b297f700b849e289c0b1c3cb89c6d5f160",
+            "formula": "B50",
+            "formula_units_per_candidate_cell": 0.036521739130434785,
+            "reference_id": "mp-22046-GGA"
+          },
+          {
+            "atomic_fraction": 0.4444444444444444,
+            "cache_key": "7ce7af2648e4835965209537c3b088721679c001aa80712cf1d1d97877565ecf",
+            "formula": "Al2 N2",
+            "formula_units_per_candidate_cell": 1.0,
+            "reference_id": "mp-661-GGA"
+          }
+        ],
+        "components": {
+          "bulk_modulus": null,
+          "element": true,
+          "near_hull_local": false,
+          "novel": true,
+          "unique": true
+        },
+        "composition": {
+          "Al": 3.0,
+          "B": 4.0,
+          "N": 2.0
+        },
+        "coverage": {
+          "missing_subsystems": [],
+          "selected_count": 86,
+          "selected_set": "expanded_all",
+          "subsystem_counts": {
+            "Al": 15,
+            "Al-B": 4,
+            "Al-B-N": 3,
+            "Al-N": 5,
+            "B": 14,
+            "B-N": 19,
+            "N": 26
+          }
+        },
+        "eos_error": "EOSError: The minimum volume of a fitted parabola is not in the input volumes.",
+        "eos_fit_rmse_ev_atom": null,
+        "eos_status": "fit_failed",
+        "explanation_scope": "recorded constraints and decomposition only; no inferred microscopic mechanism",
+        "failed_or_missing_reference_count": 11,
+        "failure_modes": [
+          "near_hull_lower_bound_rejection",
+          "bulk_modulus_unavailable"
+        ],
+        "formula": "Al3(B2N)2",
+        "novelty_collision_ids": [],
+        "reference_hull_version": "693ae7925e46db31f3297414e4c6edc2f841f1a2aae36f104247e60257902508",
+        "relaxation_status": "success",
+        "signed_hull_distance_ev_atom": 0.24920642548713268,
+        "stability_interpretation": {
+          "lower_bound_ev_atom": 0.24920642548713268,
+          "pass": false,
+          "reason": "distance lower bound already fails threshold; adding reference phases cannot restore near-hull status"
+        }
+      }
+    ],
+    "scalar": {
+      "allocated_slots": 4,
+      "attempted_candidates": 4,
+      "auxiliary_reward": {
+        "maximum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "missing_samples": 0,
+        "valid_samples": 4
+      },
+      "bulk_modulus_gpa": {
+        "maximum": 193.56423117283927,
+        "mean": 163.63582791462494,
+        "median": 175.54255191852167,
+        "minimum": 121.80070065251385,
+        "missing_samples": 1,
+        "valid_samples": 3
+      },
+      "confirmed_hits": 0,
+      "confirmed_non_hits": 4,
+      "constraints": {
+        "bulk_modulus": {
+          "fail": 3,
+          "missing": 1,
+          "pass": 0,
+          "pass_rate": 0.0,
+          "valid_samples": 3
+        },
+        "element": {
+          "fail": 0,
+          "missing": 0,
+          "pass": 4,
+          "pass_rate": 1.0,
+          "valid_samples": 4
+        },
+        "near_hull_local": {
+          "fail": 4,
+          "missing": 0,
+          "pass": 0,
+          "pass_rate": 0.0,
+          "valid_samples": 4
+        },
+        "novel": {
+          "fail": 0,
+          "missing": 0,
+          "pass": 4,
+          "pass_rate": 1.0,
+          "valid_samples": 4
+        },
+        "unique": {
+          "fail": 0,
+          "missing": 0,
+          "pass": 4,
+          "pass_rate": 1.0,
+          "valid_samples": 4
+        }
+      },
+      "coverage_uncertain_candidates": 4,
+      "operational_hits": 0,
+      "provisional": true,
+      "relaxation_failures": 0,
+      "relaxation_successes": 4,
+      "schema_version": "chgnet-feedback-1",
+      "signed_hull_distance_ev_atom": {
+        "maximum": 0.2521512508392334,
+        "mean": 0.20563866539277864,
+        "median": 0.22432330933170075,
+        "minimum": 0.12175679206847967,
+        "missing_samples": 0,
+        "valid_samples": 4
+      },
+      "source_backend": "chgnet",
+      "unresolved_potential_hits": 0,
+      "unused_slots": 0
+    }
+  },
+  "generation": {
+    "crn": {
+      "cache_hit": true,
+      "cache_miss": false,
+      "crn_pool_key": {
+        "chemical_system": "Al-B-N",
+        "generator_config_hash": "6b650d4b383741ba745e7d825b17529c9a35b95b0e465864b43130d8d1d79203",
+        "pull_index": 0,
+        "seed": 77005
+      },
+      "physical_generation_slots": 0,
+      "pool_manifest_sha256": "c5ecc29ad1a7636e6ce117b185d2c308f9e711430299a151c1a526d7761fb7fd"
+    },
+    "directory": "/home/user/gxq/5040/AIST5040-Materials-Agent/results/v36_crn_formal5/seed77005/linucb/physical/b081901710e02479a7075ad77997351c0993741797dda66e3ce2b0d075443c36",
+    "key": "b081901710e02479a7075ad77997351c0993741797dda66e3ce2b0d075443c36",
+    "metadata": {
+      "actual_generated_count": 16,
+      "checkpoint_config_sha256": "41dd8cdbeed13c13b2dcfa9d6657b79be3bf9c738bad75c57a6b40f9c948e73d",
+      "checkpoint_sha256": "50d4a51b109b178db98de82849d0ad14397b663526b2387caee3a643f27e326a",
+      "config": {
+        "batch_size": 16,
+        "candidate_prefix": "crn_b081901710e02479a7075ad7",
+        "checkpoint_name": "chemical_system_energy_above_hull",
+        "chemical_system": "Al-B-N",
+        "generation_budget": 16,
+        "guidance_factor": 2.0,
+        "seed": 1793018124,
+        "target_hull_ev_atom": 0.05
+      },
+      "effective_batch_size": 16,
+      "gpu_compute_seconds": null,
+      "num_batches": 1,
+      "status": "success",
+      "synthetic": false,
+      "wall_seconds": 87.4973537158221
+    }
+  },
+  "logical_budget": {
+    "crn_pool_key": {
+      "chemical_system": "Al-B-N",
+      "generator_config_hash": "6b650d4b383741ba745e7d825b17529c9a35b95b0e465864b43130d8d1d79203",
+      "pull_index": 0,
+      "seed": 77005
+    },
+    "evaluation_slots": 4,
+    "generation_slots": 16,
+    "round": 1,
+    "seed": 1793018124,
+    "system": "Al-B-N"
+  },
+  "mean_reward": 0.0,
+  "round": 1,
+  "screening": {
+    "rows": [
+      {
+        "archive_member": "gen_0.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_000-7f550bf887e4",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_000-7f550bf887e4.cif",
+        "cif_sha256": "7f550bf887e4415ee75efc8df4778d6038486b96720da0911ffb1deea6f80b84",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al5B5N2",
+        "funnel_score": 0.31005389849344955,
+        "generated_unique": true,
+        "generation_index": 0,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.4713356494903564,
+        "spe_signed_hull_distance_ev_atom": 0.2906271855036424,
+        "spe_status": "success",
+        "spe_total_energy_ev": -72.00172233581543,
+        "spe_wall_seconds": 1.1001346753910184,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_1.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_001-f1383adca2be",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_001-f1383adca2be.cif",
+        "cif_sha256": "f1383adca2beb1aea3626331e2f144afe3f391537262280618502e6bdd1c98ca",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al3B3N4",
+        "funnel_score": 0.5988030099868792,
+        "generated_unique": true,
+        "generation_index": 1,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.5447723865509033,
+        "spe_signed_hull_distance_ev_atom": 0.5779075622558612,
+        "spe_status": "success",
+        "spe_total_energy_ev": -70.95117568969727,
+        "spe_wall_seconds": 0.026512152515351772,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_2.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_002-d56ce175f63a",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_002-d56ce175f63a.cif",
+        "cif_sha256": "d56ce175f63ab8de4803d156b9b9c5dac6bad0642b5ee5a8dd973a4d320b2886",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al2BN3",
+        "funnel_score": 0.31933116197586237,
+        "generated_unique": true,
+        "generation_index": 2,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.0414243936538696,
+        "spe_signed_hull_distance_ev_atom": 0.308502674102785,
+        "spe_status": "success",
+        "spe_total_energy_ev": -92.66761207580566,
+        "spe_wall_seconds": 0.035318237729370594,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_3.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_003-f44a9dce8020",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_003-f44a9dce8020.cif",
+        "cif_sha256": "f44a9dce8020c7d8d286afbea224bc5dc8aaccbb1fee1fbc87eb98d6583170ef",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "AlBN",
+        "funnel_score": 0.34921271800994963,
+        "generated_unique": true,
+        "generation_index": 3,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.0856072902679443,
+        "spe_signed_hull_distance_ev_atom": 0.33750057220459073,
+        "spe_status": "success",
+        "spe_total_energy_ev": -41.71641826629639,
+        "spe_wall_seconds": 0.025166506879031658,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_4.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_004-0b9663298e09",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_004-0b9663298e09.cif",
+        "cif_sha256": "0b9663298e09a254dd9f99f4b6511e7dd1091faf4f9168d893c6825162e4b34b",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "AlBN2",
+        "funnel_score": 0.25808237433433534,
+        "generated_unique": true,
+        "generation_index": 4,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.6666657328605652,
+        "spe_signed_hull_distance_ev_atom": 0.254749059677124,
+        "spe_status": "success",
+        "spe_total_energy_ev": -31.969833374023438,
+        "spe_wall_seconds": 0.021396050229668617,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_5.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_005-56b1e5f1ed06",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_005-56b1e5f1ed06.cif",
+        "cif_sha256": "56b1e5f1ed06794c045a9447a454329a6bf1a122ace29de72543ea7fe4091dde",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al2B3N4",
+        "funnel_score": 0.5957995319366455,
+        "generated_unique": true,
+        "generation_index": 5,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.273648738861084,
+        "spe_signed_hull_distance_ev_atom": 0.5803265571594238,
+        "spe_status": "success",
+        "spe_total_energy_ev": -67.42943859100342,
+        "spe_wall_seconds": 0.02611685637384653,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_6.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_006-bd2b10a602f9.cif",
+        "cif_sha256": "bd2b10a602f9c3064c0c705865facaf13edc13a86845e4c69202f4a3460e1b7f",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al5BN6",
+        "funnel_score": 0.27685121893882575,
+        "generated_unique": true,
+        "generation_index": 6,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.8871580958366394,
+        "spe_signed_hull_distance_ev_atom": 0.26910805702209295,
+        "spe_status": "success",
+        "spe_total_energy_ev": -90.54350280761719,
+        "spe_wall_seconds": 0.029253309592604637,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_7.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_007-bc04826730ec",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_007-bc04826730ec.cif",
+        "cif_sha256": "bc04826730ec9114b57985ff720df7573fdd9c14ba0b94acc889a18b5abb7923",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al2BN4",
+        "funnel_score": 0.84533077648708,
+        "generated_unique": true,
+        "generation_index": 7,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.2840561866760254,
+        "spe_signed_hull_distance_ev_atom": 0.8296496527535595,
+        "spe_status": "success",
+        "spe_total_energy_ev": -50.73258972167969,
+        "spe_wall_seconds": 0.025484414771199226,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_8.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_008-189ebdf39e69",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_008-189ebdf39e69.cif",
+        "cif_sha256": "189ebdf39e69205b5e819f03b5ddeed48c268aa31adb60b1ff6623c1c209dac2",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "AlBN3",
+        "funnel_score": 0.7839903020858761,
+        "generated_unique": true,
+        "generation_index": 8,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 2.567342519760132,
+        "spe_signed_hull_distance_ev_atom": 0.7426434516906735,
+        "spe_status": "success",
+        "spe_total_energy_ev": -37.63092756271362,
+        "spe_wall_seconds": 0.020458289422094822,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_9.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_009-f9eeaf702b70.cif",
+        "cif_sha256": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al2B3N5",
+        "funnel_score": 0.2183117115497582,
+        "generated_unique": true,
+        "generation_index": 9,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.8236399292945862,
+        "spe_signed_hull_distance_ev_atom": 0.21183891296386648,
+        "spe_status": "success",
+        "spe_total_energy_ev": -81.65210723876953,
+        "spe_wall_seconds": 0.022936333902180195,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_10.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_010-f05d88792f52",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_010-f05d88792f52.cif",
+        "cif_sha256": "f05d88792f52bd6d24b0be3b9556f291815552a059b2f49d23b4212dc26adc80",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "AlBN2",
+        "funnel_score": 0.3283928370475769,
+        "generated_unique": true,
+        "generation_index": 10,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.9009054899215698,
+        "spe_signed_hull_distance_ev_atom": 0.3203747272491455,
+        "spe_status": "success",
+        "spe_total_energy_ev": -31.70733070373535,
+        "spe_wall_seconds": 0.02208688948303461,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_11.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_011-460352c72138",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_011-460352c72138.cif",
+        "cif_sha256": "460352c72138d8fa4eef0c4b67f36644034e67c66065cd5dbc1a32fb06d8563b",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "AlBN",
+        "funnel_score": 0.38168550729751677,
+        "generated_unique": true,
+        "generation_index": 11,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.1832486391067505,
+        "spe_signed_hull_distance_ev_atom": 0.36802053451538175,
+        "spe_status": "success",
+        "spe_total_energy_ev": -83.06659698486328,
+        "spe_wall_seconds": 0.02442111261188984,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_12.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_012-60152605bd12",
+        "chemical_system": "Al-N",
+        "chemical_system_adherence": false,
+        "cif_path": "crn_b081901710e02479a7075ad7_012-60152605bd12.cif",
+        "cif_sha256": "60152605bd125a418950641a5a2df9285b0dfeccd2711b25af90cf4ca14abf22",
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": false,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al2N",
+        "generated_unique": null,
+        "generation_index": 12,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": null,
+          "geometry_eligible": false,
+          "pass": false,
+          "run_unique": null
+        }
+      },
+      {
+        "archive_member": "gen_13.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_013-89a21df53c9e",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_013-89a21df53c9e.cif",
+        "cif_sha256": "89a21df53c9ed3a1167126eb4d030ed24bf77d5afaf62148f86be8d5ed3b432b",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al3(BN2)2",
+        "funnel_score": 0.45009527842203895,
+        "generated_unique": true,
+        "generation_index": 13,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.8654928207397461,
+        "spe_signed_hull_distance_ev_atom": 0.442785422007244,
+        "spe_status": "success",
+        "spe_total_energy_ev": -66.07046413421631,
+        "spe_wall_seconds": 0.023212417028844357,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_14.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_014-00685455d2b5",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_014-00685455d2b5.cif",
+        "cif_sha256": "00685455d2b54c197cb465c7b3a37bbd135805dcf471ab0d35cf16ba298cf04e",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al5BN5",
+        "funnel_score": 0.4090058751539764,
+        "generated_unique": true,
+        "generation_index": 14,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.1043334007263184,
+        "spe_signed_hull_distance_ev_atom": 0.39691920713945006,
+        "spe_status": "success",
+        "spe_total_energy_ev": -78.28856945037842,
+        "spe_wall_seconds": 0.02352165151387453,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_15.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_015-31510d1f75b1.cif",
+        "cif_sha256": "31510d1f75b1a1c5a707314f359a351b6630ff2f269af5263db7e958c2699873",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al3(B2N)2",
+        "funnel_score": 0.2771715181461293,
+        "generated_unique": true,
+        "generation_index": 15,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.311220407485962,
+        "spe_signed_hull_distance_ev_atom": 0.26094710999641,
+        "spe_status": "success",
+        "spe_total_energy_ev": -58.72434854507446,
+        "spe_wall_seconds": 0.022977476939558983,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      }
+    ],
+    "screening_counts": {
+      "backfill": 0,
+      "full_evaluation_slots": 4,
+      "hard_filter_survivors": 15,
+      "single_point_attempts": 15,
+      "single_point_successes": 15
+    },
+    "screening_wall_seconds": 11.793629489839077,
+    "selected": [
+      {
+        "archive_member": "gen_9.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_009-f9eeaf702b70",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_009-f9eeaf702b70.cif",
+        "cif_sha256": "f9eeaf702b70bf3af38600bdb793ef1b6eeddad24b8a399dcb672d9053cced11",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al2B3N5",
+        "funnel_score": 0.2183117115497582,
+        "generated_unique": true,
+        "generation_index": 9,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.8236399292945862,
+        "spe_signed_hull_distance_ev_atom": 0.21183891296386648,
+        "spe_status": "success",
+        "spe_total_energy_ev": -81.65210723876953,
+        "spe_wall_seconds": 0.022936333902180195,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_4.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_004-0b9663298e09",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_004-0b9663298e09.cif",
+        "cif_sha256": "0b9663298e09a254dd9f99f4b6511e7dd1091faf4f9168d893c6825162e4b34b",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "AlBN2",
+        "funnel_score": 0.25808237433433534,
+        "generated_unique": true,
+        "generation_index": 4,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.6666657328605652,
+        "spe_signed_hull_distance_ev_atom": 0.254749059677124,
+        "spe_status": "success",
+        "spe_total_energy_ev": -31.969833374023438,
+        "spe_wall_seconds": 0.021396050229668617,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_6.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_006-bd2b10a602f9",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_006-bd2b10a602f9.cif",
+        "cif_sha256": "bd2b10a602f9c3064c0c705865facaf13edc13a86845e4c69202f4a3460e1b7f",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al5BN6",
+        "funnel_score": 0.27685121893882575,
+        "generated_unique": true,
+        "generation_index": 6,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 0.8871580958366394,
+        "spe_signed_hull_distance_ev_atom": 0.26910805702209295,
+        "spe_status": "success",
+        "spe_total_energy_ev": -90.54350280761719,
+        "spe_wall_seconds": 0.029253309592604637,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      },
+      {
+        "archive_member": "gen_15.cif",
+        "candidate_id": "crn_b081901710e02479a7075ad7_015-31510d1f75b1",
+        "chemical_system": "Al-B-N",
+        "chemical_system_adherence": true,
+        "cif_path": "crn_b081901710e02479a7075ad7_015-31510d1f75b1.cif",
+        "cif_sha256": "31510d1f75b1a1c5a707314f359a351b6630ff2f269af5263db7e958c2699873",
+        "duplicate_of": null,
+        "elemental_constraint_pass": true,
+        "elements_outside_allowlist": [],
+        "eligible": true,
+        "error": null,
+        "failure_reason": null,
+        "forbidden_elements": [],
+        "formula": "Al3(B2N)2",
+        "funnel_score": 0.2771715181461293,
+        "generated_unique": true,
+        "generation_index": 15,
+        "invalid_elements": [],
+        "parse_status": "success",
+        "spe_max_force_ev_ang": 1.311220407485962,
+        "spe_signed_hull_distance_ev_atom": 0.26094710999641,
+        "spe_status": "success",
+        "spe_total_energy_ev": -58.72434854507446,
+        "spe_wall_seconds": 0.022977476939558983,
+        "structural_validity": true,
+        "v3_prefilter": {
+          "alex_mp_novel": true,
+          "geometry_eligible": true,
+          "pass": true,
+          "run_unique": true
+        }
+      }
+    ],
+    "selection_sha256": "8596d394dadd433ff5b5cbf2260ce8fe49ec5629730a076b014307de72f072a9",
+    "spe_wall_seconds": 1.4489963743835688
+  },
+  "seed": 1793018124,
+  "unused_evaluation_slots": 0
+}

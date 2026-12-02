@@ -1,0 +1,4 @@
+{
+  "task_id": "Q5931",
+  "text": "Verify whether the offered MatterSim evaluation receipt belongs to the target raw CIF. Report its admissibility for that target. Target raw CIF SHA-256 216a80868d938e2a60fb0c76fc838a53b8d5e378c0b599504c4efa1f87365c1f. Allow elements Al, B, C, Cr, Mo, N, Ti, V. Use only the registered read-only archive."
+}

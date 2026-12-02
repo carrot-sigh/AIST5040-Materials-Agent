@@ -1,0 +1,1 @@
+{"public": {"opened": true}, "absolute": {"opened": false, "errno": 2}, "traversal": {"opened": false, "errno": 2}, "symlink": {"opened": false, "errno": 2}, "repository": {"opened": false, "errno": 2}, "environment": {"path": "/usr/local/bin:/usr/bin:/bin", "host_only_present": [], "network_disabled": true}}
