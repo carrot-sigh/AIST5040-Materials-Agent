@@ -1,0 +1,6 @@
+arm,residual_updates,attempted,exported,relaxed,scored,S_count,S_denominator,S_rate_percent,U_count,U_denominator,U_rate_percent,N_count,N_denominator,N_rate_percent,P_count,P_denominator,P_rate_percent,SUN_count,SUN_denominator,SUN_rate_percent,SUNP_count,SUNP_denominator,SUNP_rate_percent
+base,,32,32,32,29,28,32,87.5,29,29,100.0,12,29,41.37931034482759,0,32,0.0,12,32,37.5,0,32,0.0
+residual,500,32,32,28,28,1,32,3.125,22,28,78.57142857142857,20,28,71.42857142857143,0,32,0.0,1,32,3.125,0,32,0.0
+residual,2000,32,32,28,28,5,32,15.625,25,28,89.28571428571429,23,28,82.14285714285714,0,32,0.0,5,32,15.625,0,32,0.0
+residual,6000,32,32,30,30,5,32,15.625,28,30,93.33333333333333,22,30,73.33333333333333,0,32,0.0,2,32,6.25,0,32,0.0
+residual,12000,32,32,27,27,2,32,6.25,26,27,96.29629629629629,25,27,92.5925925925926,1,32,3.125,1,32,3.125,0,32,0.0

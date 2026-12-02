@@ -1,5 +1,7 @@
 # AIST5040 Materials Agent
 
+[GLASS Flow-GRPO 5k experiment results](experiments/glass_grpo_5k/README.md)
+
 Research software for budget-constrained, physics-guided crystal discovery. The project compares candidate search policies using a fixed MatterGen generation pool and explicit CHGNet scoring and relaxation budgets.
 
 The current internal baseline is an **adapted MatterGen + Fixed CHGNet Ranking** workflow. It ranks valid, unique candidates by the maximum atomic-force norm from an unrelaxed CHGNet single-point calculation, then relaxes a fixed Top-K. This is not a full reproduction of MADE and the force score is not a thermodynamic stability metric.

@@ -1,0 +1,7 @@
+method,raw_proposals,admitted,exact_system,extra_prescreen_spe,candidate_pool_seconds,CHGNet_Operational_SUNP,MatterSim_Operational_SUNP,MatterSim_slots,MatterSim_relaxed,MatterSim_valid_EOS,MatterSim_local_hull_pass,MatterSim_K_pass
+MatterGen conditional,64,64,56,0,551.7960384711623,4,2,16,16,16,4,12
+GLASS hard decode,64,64,64,0,0.5401072558015585,3,1,16,14,13,1,4
+GLASS fixed occupancy,64,64,64,0,3.8634784501045942,3,1,16,15,14,1,5
+GLASS fixed occupancy + latent guidance,64,64,64,0,5.338457943871617,1,1,16,13,13,1,5
+GLASS guided + geometry shortlist,4096,64,64,0,17.89,2,1,16,16,16,1,6
+GLASS guided + CHGNet SPE shortlist,4096,64,64,1024,30.27,1,1,16,16,16,1,7
