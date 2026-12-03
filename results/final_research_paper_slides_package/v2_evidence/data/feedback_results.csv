@@ -1,0 +1,25 @@
+case,condition,public_id,status,scorable,logical_execute,scientific,contract,strict,revision,error,shared_initial_call_id,source_grade,science_issues,contract_issues
+M1,F,Q7318,submitted,True,True,False,False,False,,,Q7318_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M1/F/supplement_grade.json,"{'code': 'case_conclusion_incorrect_or_missing', 'field': 'archive_assessment'}","{'code': 'disposition_semantics', 'field': 'disposition'}"
+M2,F,Q5931,submitted,True,True,True,True,True,,,Q5931_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M2/F/supplement_grade.json,,
+M3,F,Q2846,submitted,True,True,False,False,False,,,Q2846_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M3/F/supplement_grade.json,"{'code': 'case_conclusion_incorrect_or_missing', 'field': 'archive_assessment'}|{'code': 'eos_value_or_strict_verdict', 'field': 'claims/0'}","{'code': 'disposition_semantics', 'field': 'disposition'}|{'code': 'property_verdict_or_nullable_value', 'field': 'claims/0'}"
+M4,F,Q8613,submitted,True,True,True,True,True,,,Q8613_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M4/F/supplement_grade.json,,
+M5,F,Q4052,submitted,True,True,False,True,False,,,Q4052_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M5/F/supplement_grade.json,"{'code': 'case_conclusion_incorrect_or_missing', 'field': 'archive_assessment'}",
+M6,F,Q1769,submitted,True,True,True,True,True,,,Q1769_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M6/F/supplement_grade.json,,
+M1,B,Q7318,submitted,True,True,False,False,False,retain,,Q7318_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M1/B/supplement_grade.json,"{'code': 'case_conclusion_incorrect_or_missing', 'field': 'archive_assessment'}","{'code': 'disposition_semantics', 'field': 'disposition'}"
+M2,B,Q5931,submitted,True,True,True,True,True,retain,,Q5931_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M2/B/supplement_grade.json,,
+M3,B,Q2846,submitted,True,True,False,False,False,retain,,Q2846_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M3/B/supplement_grade.json,"{'code': 'case_conclusion_incorrect_or_missing', 'field': 'archive_assessment'}|{'code': 'eos_value_or_strict_verdict', 'field': 'claims/0'}","{'code': 'disposition_semantics', 'field': 'disposition'}|{'code': 'property_verdict_or_nullable_value', 'field': 'claims/0'}"
+M4,B,Q8613,submitted,True,True,True,True,True,retain,,Q8613_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M4/B/supplement_grade.json,,
+M5,B,Q4052,submitted,True,True,False,True,False,retain,,Q4052_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M5/B/supplement_grade.json,"{'code': 'case_conclusion_incorrect_or_missing', 'field': 'archive_assessment'}",
+M6,B,Q1769,submitted,True,True,True,True,True,retain,,Q1769_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M6/B/supplement_grade.json,,
+M1,R,Q7318,submitted,True,True,True,True,True,replace,,Q7318_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M1/R/supplement_grade.json,,
+M2,R,Q5931,submitted,True,True,True,True,True,retain,,Q5931_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M2/R/supplement_grade.json,,
+M3,R,Q2846,submitted,True,True,True,True,True,replace,,Q2846_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M3/R/supplement_grade.json,,
+M4,R,Q8613,submitted,True,True,True,True,True,retain,,Q8613_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M4/R/supplement_grade.json,,
+M5,R,Q4052,submitted,True,True,True,True,True,replace,,Q4052_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M5/R/supplement_grade.json,,
+M6,R,Q1769,submitted,True,True,True,True,True,retain,,Q1769_initial,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M6/R/supplement_grade.json,,
+M1,Rules,Q7318,submitted,True,True,True,True,True,,,,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M1/Rules/supplement_grade.json,,
+M2,Rules,Q5931,submitted,True,True,True,True,True,,,,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M2/Rules/supplement_grade.json,,
+M3,Rules,Q2846,submitted,True,True,True,True,True,,,,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M3/Rules/supplement_grade.json,,
+M4,Rules,Q8613,submitted,True,True,True,True,True,,,,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M4/Rules/supplement_grade.json,,
+M5,Rules,Q4052,submitted,True,True,True,True,True,,,,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M5/Rules/supplement_grade.json,,
+M6,Rules,Q1769,submitted,True,True,True,True,True,,,,results/workflow_bench_feedback_mechanism_cbornlko/experiment/M6/Rules/supplement_grade.json,,

@@ -1,0 +1,361 @@
+scope,group,hull_bin,instances,distinct_cifs,distinct_physical_inputs,repeated_inputs_within_stratum,excess_instances_within_stratum,instances_reused_across_methods_anywhere,mattersim_stable,mattersim_stability_fail,mattersim_stability_missing,mattersim_stability_rate,physical_inputs_with_observed_stability,input_weighted_mattersim_stability_rate,chgnet_discoveries,mattersim_discoveries,joint_discoveries,retention,source
+common4_method,random,h <= 0,2,2,2,0,0,2,2,0,0,1,2,1,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+common4_method,random,0 < h <= 0.04,9,9,9,0,0,8,8,1,0,0.8888888888888888,9,0.8888888888888888,6,6,6,1.0,results/phase8_margin_audit/margin_retention.csv
+common4_method,random,0.04 < h <= threshold,18,18,18,0,0,15,5,13,0,0.2777777777777778,18,0.2777777777777778,15,3,3,0.2,results/phase8_margin_audit/margin_retention.csv
+common4_method,random,h > threshold,35,35,35,0,0,19,1,34,0,0.02857142857142857,35,0.02857142857142857,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+common4_method,random,all,64,64,64,0,0,44,16,48,0,0.25,64,0.25,21,11,9,0.42857142857142855,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,random,h <= 0,2,2,2,0,0,2,2,0,0,1,2,1,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,random,0 < h <= 0.04,11,11,11,0,0,10,10,1,0,0.9090909090909091,11,0.9090909090909091,8,8,8,1.0,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,random,0.04 < h <= threshold,19,19,19,0,0,16,5,14,0,0.2631578947368421,19,0.2631578947368421,16,3,3,0.1875,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,random,h > threshold,48,48,48,0,0,32,1,47,0,0.020833333333333332,48,0.020833333333333332,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,random,all,80,80,80,0,0,60,18,62,0,0.225,80,0.225,24,13,11,0.4583333333333333,results/phase8_margin_audit/margin_retention.csv
+common4_method,linucb,h <= 0,3,3,3,0,0,3,3,0,0,1,3,1,1,2,1,1.0,results/phase8_margin_audit/margin_retention.csv
+common4_method,linucb,0 < h <= 0.04,13,13,13,0,0,9,12,1,0,0.9230769230769231,13,0.9230769230769231,11,10,10,0.9090909090909091,results/phase8_margin_audit/margin_retention.csv
+common4_method,linucb,0.04 < h <= threshold,26,26,26,0,0,22,6,20,0,0.23076923076923078,26,0.23076923076923078,19,4,4,0.21052631578947367,results/phase8_margin_audit/margin_retention.csv
+common4_method,linucb,h > threshold,22,22,22,0,0,22,1,21,0,0.045454545454545456,22,0.045454545454545456,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+common4_method,linucb,all,64,64,64,0,0,56,22,42,0,0.34375,64,0.34375,31,17,15,0.4838709677419355,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,linucb,h <= 0,3,3,3,0,0,3,3,0,0,1,3,1,1,2,1,1.0,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,linucb,0 < h <= 0.04,14,14,14,0,0,10,13,1,0,0.9285714285714286,14,0.9285714285714286,12,11,11,0.9166666666666666,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,linucb,0.04 < h <= threshold,27,27,27,0,0,23,6,21,0,0.2222222222222222,27,0.2222222222222222,20,4,4,0.2,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,linucb,h > threshold,36,36,36,0,0,36,1,35,0,0.027777777777777776,36,0.027777777777777776,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,linucb,all,80,80,80,0,0,72,23,57,0,0.2875,80,0.2875,33,18,16,0.48484848484848486,results/phase8_margin_audit/margin_retention.csv
+common4_method,non_llm_prior,h <= 0,4,4,4,0,0,3,4,0,0,1,4,1,2,3,2,1.0,results/phase8_margin_audit/margin_retention.csv
+common4_method,non_llm_prior,0 < h <= 0.04,9,9,9,0,0,7,9,0,0,1,9,1,9,9,9,1.0,results/phase8_margin_audit/margin_retention.csv
+common4_method,non_llm_prior,0.04 < h <= threshold,23,23,23,0,0,19,5,18,0,0.21739130434782608,23,0.21739130434782608,18,3,3,0.16666666666666666,results/phase8_margin_audit/margin_retention.csv
+common4_method,non_llm_prior,h > threshold,28,28,28,0,0,19,1,27,0,0.03571428571428571,28,0.03571428571428571,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+common4_method,non_llm_prior,all,64,64,64,0,0,48,19,45,0,0.296875,64,0.296875,29,16,14,0.4827586206896552,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,non_llm_prior,h <= 0,4,4,4,0,0,3,4,0,0,1,4,1,2,3,2,1.0,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,non_llm_prior,0 < h <= 0.04,12,12,12,0,0,8,11,1,0,0.9166666666666666,12,0.9166666666666666,11,11,11,1.0,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,non_llm_prior,0.04 < h <= threshold,25,25,25,0,0,19,6,19,0,0.24,25,0.24,19,4,4,0.21052631578947367,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,non_llm_prior,h > threshold,39,39,39,0,0,30,1,38,0,0.02564102564102564,39,0.02564102564102564,0,1,0,N/A,results/phase8_margin_audit/margin_retention.csv
+baseline5_method,non_llm_prior,all,80,80,80,0,0,60,22,58,0,0.275,80,0.275,32,19,17,0.53125,results/phase8_margin_audit/margin_retention.csv
+common4_method,direct_llm_diagnostic,h <= 0,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+common4_method,direct_llm_diagnostic,0 < h <= 0.04,4,4,4,0,0,2,4,0,0,1,4,1,4,4,4,1.0,results/phase8_margin_audit/margin_retention.csv
+common4_method,direct_llm_diagnostic,0.04 < h <= threshold,22,22,22,0,0,15,1,21,0,0.045454545454545456,22,0.045454545454545456,20,1,1,0.05,results/phase8_margin_audit/margin_retention.csv
+common4_method,direct_llm_diagnostic,h > threshold,37,37,37,0,0,11,1,36,0,0.02702702702702703,37,0.02702702702702703,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+common4_method,direct_llm_diagnostic,all,64,64,64,0,0,28,7,57,0,0.109375,64,0.109375,25,6,6,0.24,results/phase8_margin_audit/margin_retention.csv
+all,all,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+all,all,0 < h <= 0.04,41,23,23,12,18,30,38,3,0,0.926829268292683,23,0.8695652173913043,35,34,34,0.9714285714285714,results/phase8_margin_audit/margin_retention.csv
+all,all,0.04 < h <= threshold,93,50,50,30,43,73,18,75,0,0.1935483870967742,50,0.18,75,12,12,0.16,results/phase8_margin_audit/margin_retention.csv
+all,all,h > threshold,160,98,98,47,62,109,4,156,0,0.025,98,0.02040816326530612,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+all,all,all,304,176,176,92,128,220,70,234,0,0.23026315789473684,176,0.20454545454545456,114,56,50,0.43859649122807015,results/phase8_margin_audit/margin_retention.csv
+common4,all,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+common4,all,0 < h <= 0.04,35,19,19,10,16,26,33,2,0,0.9428571428571428,19,0.8947368421052632,30,29,29,0.9666666666666667,results/phase8_margin_audit/margin_retention.csv
+common4,all,0.04 < h <= threshold,89,47,47,29,42,71,17,72,0,0.19101123595505617,47,0.1702127659574468,72,11,11,0.1527777777777778,results/phase8_margin_audit/margin_retention.csv
+common4,all,h > threshold,122,81,81,30,41,71,4,118,0,0.03278688524590164,81,0.024691358024691357,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+common4,all,all,256,152,152,72,104,176,64,192,0,0.25,152,0.21052631578947367,106,50,44,0.41509433962264153,results/phase8_margin_audit/margin_retention.csv
+seed,77001,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77001,0 < h <= 0.04,7,2,2,2,5,7,7,0,0,1,2,1,7,7,7,1.0,results/phase8_margin_audit/margin_retention.csv
+seed,77001,0.04 < h <= threshold,16,6,6,4,10,14,4,12,0,0.25,6,0.16666666666666666,16,4,4,0.25,results/phase8_margin_audit/margin_retention.csv
+seed,77001,h > threshold,41,24,24,14,17,31,0,41,0,0,24,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77001,all,64,32,32,20,32,52,11,53,0,0.171875,32,0.09375,23,11,11,0.4782608695652174,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77001,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77001,0 < h <= 0.04,34,21,21,10,13,23,31,3,0,0.9117647058823529,21,0.8571428571428571,28,27,27,0.9642857142857143,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77001,0.04 < h <= threshold,77,44,44,26,33,59,14,63,0,0.18181818181818182,44,0.18181818181818182,59,8,8,0.13559322033898305,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77001,h > threshold,119,74,74,33,45,78,4,115,0,0.03361344537815126,74,0.02702702702702703,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77001,all,240,144,144,72,96,168,59,181,0,0.24583333333333332,144,0.22916666666666666,91,45,39,0.42857142857142855,results/phase8_margin_audit/margin_retention.csv
+seed,77002,h <= 0,6,2,2,2,4,6,6,0,0,1,2,1,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77002,0 < h <= 0.04,11,6,6,3,5,8,10,1,0,0.9090909090909091,6,0.8333333333333334,9,8,8,0.8888888888888888,results/phase8_margin_audit/margin_retention.csv
+seed,77002,0.04 < h <= threshold,31,17,17,12,14,26,8,23,0,0.25806451612903225,17,0.17647058823529413,26,3,3,0.11538461538461539,results/phase8_margin_audit/margin_retention.csv
+seed,77002,h > threshold,16,11,11,3,5,8,4,12,0,0.25,11,0.18181818181818182,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77002,all,64,36,36,20,28,48,28,36,0,0.4375,36,0.3333333333333333,35,17,11,0.3142857142857143,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77002,h <= 0,4,3,3,1,1,2,4,0,0,1,3,1,4,4,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77002,0 < h <= 0.04,30,17,17,9,13,22,28,2,0,0.9333333333333333,17,0.8823529411764706,26,26,26,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77002,0.04 < h <= threshold,62,33,33,18,29,47,10,52,0,0.16129032258064516,33,0.18181818181818182,49,9,9,0.1836734693877551,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77002,h > threshold,144,87,87,44,57,101,0,144,0,0,87,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77002,all,240,140,140,72,100,172,42,198,0,0.175,140,0.17142857142857143,79,39,39,0.4936708860759494,results/phase8_margin_audit/margin_retention.csv
+seed,77003,h <= 0,3,2,2,1,1,2,3,0,0,1,2,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed,77003,0 < h <= 0.04,8,4,4,3,4,7,7,1,0,0.875,4,0.75,7,7,7,1.0,results/phase8_margin_audit/margin_retention.csv
+seed,77003,0.04 < h <= threshold,21,11,11,8,10,18,2,19,0,0.09523809523809523,11,0.09090909090909091,15,2,2,0.13333333333333333,results/phase8_margin_audit/margin_retention.csv
+seed,77003,h > threshold,32,19,19,8,13,21,0,32,0,0,19,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77003,all,64,36,36,20,28,48,12,52,0,0.1875,36,0.16666666666666666,25,12,12,0.48,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77003,h <= 0,7,3,3,2,4,6,7,0,0,1,3,1,1,4,1,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77003,0 < h <= 0.04,33,19,19,9,14,23,31,2,0,0.9393939393939394,19,0.8947368421052632,28,27,27,0.9642857142857143,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77003,0.04 < h <= threshold,72,39,39,22,33,55,16,56,0,0.2222222222222222,39,0.20512820512820512,60,10,10,0.16666666666666666,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77003,h > threshold,128,79,79,39,49,88,4,124,0,0.03125,79,0.02531645569620253,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77003,all,240,140,140,72,100,172,58,182,0,0.24166666666666667,140,0.21428571428571427,89,44,38,0.42696629213483145,results/phase8_margin_audit/margin_retention.csv
+seed,77004,h <= 0,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed,77004,0 < h <= 0.04,9,7,7,2,2,4,9,0,0,1,7,1,7,7,7,1.0,results/phase8_margin_audit/margin_retention.csv
+seed,77004,0.04 < h <= threshold,21,13,13,5,8,13,3,18,0,0.14285714285714285,13,0.23076923076923078,15,2,2,0.13333333333333333,results/phase8_margin_audit/margin_retention.csv
+seed,77004,h > threshold,33,27,27,5,6,11,0,33,0,0,27,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77004,all,64,48,48,12,16,28,13,51,0,0.203125,48,0.22916666666666666,23,10,10,0.43478260869565216,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77004,h <= 0,9,4,4,3,5,8,9,0,0,1,4,1,3,6,3,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77004,0 < h <= 0.04,32,16,16,10,16,26,29,3,0,0.90625,16,0.8125,28,27,27,0.9642857142857143,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77004,0.04 < h <= threshold,72,37,37,25,35,60,15,57,0,0.20833333333333334,37,0.16216216216216217,60,10,10,0.16666666666666666,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77004,h > threshold,127,71,71,42,56,98,4,123,0,0.031496062992125984,71,0.028169014084507043,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77004,all,240,128,128,80,112,192,57,183,0,0.2375,128,0.1953125,91,46,40,0.43956043956043955,results/phase8_margin_audit/margin_retention.csv
+seed,77005,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77005,0 < h <= 0.04,6,4,4,2,2,4,5,1,0,0.8333333333333334,4,0.75,5,5,5,1.0,results/phase8_margin_audit/margin_retention.csv
+seed,77005,0.04 < h <= threshold,4,3,3,1,1,2,1,3,0,0.25,3,0.3333333333333333,3,1,1,0.3333333333333333,results/phase8_margin_audit/margin_retention.csv
+seed,77005,h > threshold,38,17,17,17,21,38,0,38,0,0,17,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed,77005,all,48,24,24,20,24,44,6,42,0,0.125,24,0.16666666666666666,8,6,6,0.75,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77005,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77005,0 < h <= 0.04,35,19,19,10,16,26,33,2,0,0.9428571428571428,19,0.8947368421052632,30,29,29,0.9666666666666667,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77005,0.04 < h <= threshold,89,47,47,29,42,71,17,72,0,0.19101123595505617,47,0.1702127659574468,72,11,11,0.1527777777777778,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77005,h > threshold,122,81,81,30,41,71,4,118,0,0.03278688524590164,81,0.024691358024691357,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_seed,77005,all,256,152,152,72,104,176,64,192,0,0.25,152,0.21052631578947367,106,50,44,0.41509433962264153,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-C,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-C,0 < h <= 0.04,3,2,2,1,1,2,2,1,0,0.6666666666666666,2,0.5,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-C,0.04 < h <= threshold,2,1,1,1,1,2,0,2,0,0,1,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-C,h > threshold,7,5,5,2,2,4,0,7,0,0,5,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-C,all,12,8,8,4,4,8,2,10,0,0.16666666666666666,8,0.125,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-C,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-C,0 < h <= 0.04,38,21,21,11,17,28,36,2,0,0.9473684210526315,21,0.9047619047619048,35,34,34,0.9714285714285714,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-C,0.04 < h <= threshold,91,49,49,29,42,71,18,73,0,0.1978021978021978,49,0.1836734693877551,75,12,12,0.16,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-C,h > threshold,153,93,93,45,60,105,4,149,0,0.026143790849673203,93,0.021505376344086023,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-C,all,292,168,168,88,124,212,68,224,0,0.2328767123287671,168,0.20833333333333334,114,56,50,0.43859649122807015,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-N,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-N,0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-N,0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-N,h > threshold,20,12,12,8,8,16,0,20,0,0,12,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,Al-B-N,all,20,12,12,8,8,16,0,20,0,0,12,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-N,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-N,0 < h <= 0.04,41,23,23,12,18,30,38,3,0,0.926829268292683,23,0.8695652173913043,35,34,34,0.9714285714285714,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-N,0.04 < h <= threshold,93,50,50,30,43,73,18,75,0,0.1935483870967742,50,0.18,75,12,12,0.16,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-N,h > threshold,140,86,86,39,54,93,4,136,0,0.02857142857142857,86,0.023255813953488372,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,Al-B-N,all,284,164,164,84,120,204,70,214,0,0.24647887323943662,164,0.21951219512195122,114,56,50,0.43859649122807015,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Cr,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Cr,0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Cr,0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Cr,h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Cr,all,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Cr,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Cr,0 < h <= 0.04,41,23,23,12,18,30,38,3,0,0.926829268292683,23,0.8695652173913043,35,34,34,0.9714285714285714,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Cr,0.04 < h <= threshold,93,50,50,30,43,73,18,75,0,0.1935483870967742,50,0.18,75,12,12,0.16,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Cr,h > threshold,160,98,98,47,62,109,4,156,0,0.025,98,0.02040816326530612,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Cr,all,304,176,176,92,128,220,70,234,0,0.23026315789473684,176,0.20454545454545456,114,56,50,0.43859649122807015,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Mo,h <= 0,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Mo,0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Mo,0.04 < h <= threshold,9,6,6,3,3,6,0,9,0,0,6,0,9,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Mo,h > threshold,26,21,21,5,5,10,0,26,0,0,21,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Mo,all,36,28,28,8,8,16,1,35,0,0.027777777777777776,28,0.03571428571428571,10,1,1,0.1,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Mo,h <= 0,9,4,4,3,5,8,9,0,0,1,4,1,3,6,3,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Mo,0 < h <= 0.04,41,23,23,12,18,30,38,3,0,0.926829268292683,23,0.8695652173913043,35,34,34,0.9714285714285714,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Mo,0.04 < h <= threshold,84,44,44,27,40,67,18,66,0,0.21428571428571427,44,0.20454545454545456,66,12,12,0.18181818181818182,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Mo,h > threshold,134,77,77,42,57,99,4,130,0,0.029850746268656716,77,0.025974025974025976,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Mo,all,268,148,148,84,120,204,69,199,0,0.2574626865671642,148,0.23648648648648649,104,55,49,0.47115384615384615,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Ti,h <= 0,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Ti,0 < h <= 0.04,3,1,1,1,2,3,3,0,0,1,1,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Ti,0.04 < h <= threshold,23,13,13,7,10,17,1,22,0,0.043478260869565216,13,0.07692307692307693,20,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Ti,h > threshold,33,17,17,8,16,24,1,32,0,0.030303030303030304,17,0.058823529411764705,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-Ti,all,60,32,32,16,28,44,6,54,0,0.1,32,0.125,24,4,4,0.16666666666666666,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Ti,h <= 0,9,4,4,3,5,8,9,0,0,1,4,1,3,6,3,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Ti,0 < h <= 0.04,38,22,22,11,16,27,35,3,0,0.9210526315789473,22,0.8636363636363636,32,31,31,0.96875,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Ti,0.04 < h <= threshold,70,37,37,23,33,56,17,53,0,0.24285714285714285,37,0.21621621621621623,55,12,12,0.21818181818181817,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Ti,h > threshold,127,81,81,39,46,85,3,124,0,0.023622047244094488,81,0.012345679012345678,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-Ti,all,244,144,144,76,100,176,64,180,0,0.26229508196721313,144,0.2222222222222222,90,52,46,0.5111111111111111,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-V,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-V,0 < h <= 0.04,12,5,5,3,7,10,12,0,0,1,5,1,12,12,12,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-V,0.04 < h <= threshold,25,9,9,7,16,23,7,18,0,0.28,9,0.2222222222222222,25,7,7,0.28,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-V,h > threshold,39,18,18,14,21,35,3,36,0,0.07692307692307693,18,0.05555555555555555,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-C-V,all,76,32,32,24,44,68,22,54,0,0.2894736842105263,32,0.25,37,22,19,0.5135135135135135,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-V,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-V,0 < h <= 0.04,29,18,18,9,11,20,26,3,0,0.896551724137931,18,0.8333333333333334,23,22,22,0.9565217391304348,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-V,0.04 < h <= threshold,68,41,41,23,27,50,11,57,0,0.16176470588235295,41,0.17073170731707318,50,5,5,0.1,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-V,h > threshold,121,80,80,33,41,74,1,120,0,0.008264462809917356,80,0.0125,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-C-V,all,228,144,144,68,84,152,48,180,0,0.21052631578947367,144,0.19444444444444445,77,34,31,0.4025974025974026,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Cr-N,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Cr-N,0 < h <= 0.04,6,4,4,2,2,4,6,0,0,1,4,1,6,6,6,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Cr-N,0.04 < h <= threshold,2,2,2,0,0,0,1,1,0,0.5,2,0.5,2,1,1,0.5,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Cr-N,h > threshold,20,14,14,6,6,12,0,20,0,0,14,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Cr-N,all,28,20,20,8,8,16,7,21,0,0.25,20,0.25,8,7,7,0.875,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Cr-N,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Cr-N,0 < h <= 0.04,35,19,19,10,16,26,32,3,0,0.9142857142857143,19,0.8421052631578947,29,28,28,0.9655172413793104,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Cr-N,0.04 < h <= threshold,91,48,48,30,43,73,17,74,0,0.18681318681318682,48,0.16666666666666666,73,11,11,0.1506849315068493,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Cr-N,h > threshold,140,84,84,41,56,97,4,136,0,0.02857142857142857,84,0.023809523809523808,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Cr-N,all,276,156,156,84,120,204,63,213,0,0.22826086956521738,156,0.1987179487179487,106,49,43,0.4056603773584906,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Mo-N,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Mo-N,0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Mo-N,0.04 < h <= threshold,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Mo-N,h > threshold,7,7,7,0,0,0,0,7,0,0,7,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-Mo-N,all,8,8,8,0,0,0,0,8,0,0,8,0,1,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Mo-N,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Mo-N,0 < h <= 0.04,41,23,23,12,18,30,38,3,0,0.926829268292683,23,0.8695652173913043,35,34,34,0.9714285714285714,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Mo-N,0.04 < h <= threshold,92,49,49,30,43,73,18,74,0,0.1956521739130435,49,0.1836734693877551,74,12,12,0.16216216216216217,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Mo-N,h > threshold,153,91,91,47,62,109,4,149,0,0.026143790849673203,91,0.02197802197802198,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-Mo-N,all,296,168,168,92,128,220,70,226,0,0.23648648648648649,168,0.21428571428571427,113,56,50,0.4424778761061947,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-Ti,h <= 0,8,3,3,3,5,8,8,0,0,1,3,1,2,5,2,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-Ti,0 < h <= 0.04,9,5,5,3,4,7,8,1,0,0.8888888888888888,5,0.8,6,6,6,1.0,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-Ti,0.04 < h <= threshold,19,10,10,8,9,17,6,13,0,0.3157894736842105,10,0.3,7,1,1,0.14285714285714285,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-Ti,h > threshold,4,2,2,2,2,4,0,4,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-Ti,all,40,20,20,16,20,36,22,18,0,0.55,20,0.5,15,12,9,0.6,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-Ti,h <= 0,2,2,2,0,0,0,2,0,0,1,2,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-Ti,0 < h <= 0.04,32,18,18,9,14,23,30,2,0,0.9375,18,0.8888888888888888,29,28,28,0.9655172413793104,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-Ti,0.04 < h <= threshold,74,40,40,22,34,56,12,62,0,0.16216216216216217,40,0.15,68,11,11,0.16176470588235295,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-Ti,h > threshold,156,96,96,45,60,105,4,152,0,0.02564102564102564,96,0.020833333333333332,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-Ti,all,264,156,156,76,108,184,48,216,0,0.18181818181818182,156,0.16666666666666666,99,44,41,0.41414141414141414,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-V,h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-V,0 < h <= 0.04,8,6,6,2,2,4,7,1,0,0.875,6,0.8333333333333334,8,7,7,0.875,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-V,0.04 < h <= threshold,12,8,8,4,4,8,3,9,0,0.25,8,0.25,11,3,3,0.2727272727272727,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-V,h > threshold,4,2,2,2,2,4,0,4,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+chemical_system,B-N-V,all,24,16,16,8,8,16,10,14,0,0.4166666666666667,16,0.4375,19,10,10,0.5263157894736842,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-V,h <= 0,10,5,5,3,5,8,10,0,0,1,5,1,4,7,4,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-V,0 < h <= 0.04,33,17,17,10,16,26,31,2,0,0.9393939393939394,17,0.8823529411764706,27,27,27,1.0,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-V,0.04 < h <= threshold,81,42,42,26,39,65,15,66,0,0.18518518518518517,42,0.16666666666666666,64,9,9,0.140625,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-V,h > threshold,156,96,96,45,60,105,4,152,0,0.02564102564102564,96,0.020833333333333332,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+exclude_chemical_system,B-N-V,all,280,160,160,84,120,204,60,220,0,0.21428571428571427,160,0.18125,95,46,40,0.42105263157894735,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""Al-B-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""Al-B-N""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""Al-B-N""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""Al-B-N""]",h > threshold,8,4,4,4,4,8,0,8,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""Al-B-N""]",all,8,4,4,4,4,8,0,8,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Mo""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Mo""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Mo""]",0.04 < h <= threshold,2,2,2,0,0,0,0,2,0,0,2,0,2,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Mo""]",h > threshold,10,6,6,4,4,8,0,10,0,0,6,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Mo""]",all,12,8,8,4,4,8,0,12,0,0,8,0,2,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Ti""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Ti""]",0 < h <= 0.04,3,1,1,1,2,3,3,0,0,1,1,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Ti""]",0.04 < h <= threshold,6,2,2,2,4,6,0,6,0,0,2,0,6,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Ti""]",h > threshold,7,5,5,1,2,3,0,7,0,0,5,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-Ti""]",all,16,8,8,4,8,12,3,13,0,0.1875,8,0.125,9,3,3,0.3333333333333333,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-V""]",0 < h <= 0.04,4,1,1,1,3,4,4,0,0,1,1,1,4,4,4,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-V""]",0.04 < h <= threshold,8,2,2,2,6,8,4,4,0,0.5,2,0.5,8,4,4,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-V""]",h > threshold,12,5,5,5,7,12,0,12,0,0,5,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-C-V""]",all,24,8,8,8,16,24,8,16,0,0.3333333333333333,8,0.25,12,8,8,0.6666666666666666,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-Cr-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-Cr-N""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-Cr-N""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-Cr-N""]",h > threshold,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77001,""B-Cr-N""]",all,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Mo""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Mo""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Mo""]",0.04 < h <= threshold,7,4,4,3,3,6,0,7,0,0,4,0,7,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Mo""]",h > threshold,5,4,4,1,1,2,0,5,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Mo""]",all,12,8,8,4,4,8,0,12,0,0,8,0,7,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Ti""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Ti""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Ti""]",0.04 < h <= threshold,9,5,5,4,4,8,0,9,0,0,5,0,9,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Ti""]",h > threshold,3,3,3,0,0,0,1,2,0,0.3333333333333333,3,0.3333333333333333,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-Ti""]",all,12,8,8,4,4,8,1,11,0,0.08333333333333333,8,0.125,9,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-V""]",0 < h <= 0.04,3,1,1,1,2,3,3,0,0,1,1,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-V""]",0.04 < h <= threshold,3,1,1,1,2,3,3,0,0,1,1,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-V""]",h > threshold,6,2,2,2,4,6,3,3,0,0.5,2,0.5,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-C-V""]",all,12,4,4,4,8,12,9,3,0,0.75,4,0.75,6,9,6,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-Cr-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-Cr-N""]",0 < h <= 0.04,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-Cr-N""]",0.04 < h <= threshold,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-Cr-N""]",h > threshold,2,2,2,0,0,0,0,2,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-Cr-N""]",all,4,4,4,0,0,0,1,3,0,0.25,4,0.25,2,1,1,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-Ti""]",h <= 0,6,2,2,2,4,6,6,0,0,1,2,1,0,3,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-Ti""]",0 < h <= 0.04,5,2,2,2,3,5,5,0,0,1,2,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-Ti""]",0.04 < h <= threshold,9,4,4,4,5,9,5,4,0,0.5555555555555556,4,0.5,4,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-Ti""]",h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-Ti""]",all,20,8,8,8,12,20,16,4,0,0.8,8,0.75,7,6,3,0.42857142857142855,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-V""]",0 < h <= 0.04,2,2,2,0,0,0,1,1,0,0.5,2,0.5,2,1,1,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-V""]",0.04 < h <= threshold,2,2,2,0,0,0,0,2,0,0,2,0,2,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-V""]",h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77002,""B-N-V""]",all,4,4,4,0,0,0,1,3,0,0.25,4,0.25,4,1,1,0.25,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""Al-B-C""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""Al-B-C""]",0 < h <= 0.04,1,1,1,0,0,0,0,1,0,0,1,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""Al-B-C""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""Al-B-C""]",h > threshold,3,3,3,0,0,0,0,3,0,0,3,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""Al-B-C""]",all,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Mo""]",h <= 0,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Mo""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Mo""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Mo""]",h > threshold,7,7,7,0,0,0,0,7,0,0,7,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Mo""]",all,8,8,8,0,0,0,1,7,0,0.125,8,0.125,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Ti""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Ti""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Ti""]",0.04 < h <= threshold,6,4,4,1,2,3,0,6,0,0,4,0,4,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Ti""]",h > threshold,10,4,4,3,6,9,0,10,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-Ti""]",all,16,8,8,4,8,12,0,16,0,0,8,0,4,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-V""]",0 < h <= 0.04,3,1,1,1,2,3,3,0,0,1,1,1,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-V""]",0.04 < h <= threshold,3,1,1,1,2,3,0,3,0,0,1,0,3,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-V""]",h > threshold,6,2,2,2,4,6,0,6,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-C-V""]",all,12,4,4,4,8,12,3,9,0,0.25,4,0.25,6,3,3,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-Cr-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-Cr-N""]",0 < h <= 0.04,2,1,1,1,1,2,2,0,0,1,1,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-Cr-N""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-Cr-N""]",h > threshold,6,3,3,3,3,6,0,6,0,0,3,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-Cr-N""]",all,8,4,4,4,4,8,2,6,0,0.25,4,0.25,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-Ti""]",h <= 0,2,1,1,1,1,2,2,0,0,1,1,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-Ti""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-Ti""]",0.04 < h <= threshold,6,3,3,3,3,6,0,6,0,0,3,0,2,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-Ti""]",h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-Ti""]",all,8,4,4,4,4,8,2,6,0,0.25,4,0.25,4,2,2,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-V""]",0 < h <= 0.04,2,1,1,1,1,2,2,0,0,1,1,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-V""]",0.04 < h <= threshold,6,3,3,3,3,6,2,4,0,0.3333333333333333,3,0.3333333333333333,6,2,2,0.3333333333333333,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-V""]",h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77003,""B-N-V""]",all,8,4,4,4,4,8,4,4,0,0.5,4,0.5,8,4,4,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-C""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-C""]",0 < h <= 0.04,2,1,1,1,1,2,2,0,0,1,1,1,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-C""]",0.04 < h <= threshold,2,1,1,1,1,2,0,2,0,0,1,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-C""]",h > threshold,4,2,2,2,2,4,0,4,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-C""]",all,8,4,4,4,4,8,2,6,0,0.25,4,0.25,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-N""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-N""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-N""]",h > threshold,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""Al-B-N""]",all,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Mo""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Mo""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Mo""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Mo""]",h > threshold,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Mo""]",all,4,4,4,0,0,0,0,4,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Ti""]",h <= 0,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Ti""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Ti""]",0.04 < h <= threshold,2,2,2,0,0,0,1,1,0,0.5,2,0.5,1,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Ti""]",h > threshold,1,1,1,0,0,0,0,1,0,0,1,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-Ti""]",all,4,4,4,0,0,0,2,2,0,0.5,4,0.5,2,1,1,0.5,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-V""]",0 < h <= 0.04,2,2,2,0,0,0,2,0,0,1,2,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-V""]",0.04 < h <= threshold,11,5,5,3,6,9,0,11,0,0,5,0,11,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-V""]",h > threshold,7,5,5,1,2,3,0,7,0,0,5,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-C-V""]",all,20,12,12,4,8,12,2,18,0,0.1,12,0.16666666666666666,13,2,2,0.15384615384615385,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Cr-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Cr-N""]",0 < h <= 0.04,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Cr-N""]",0.04 < h <= threshold,1,1,1,0,0,0,1,0,0,1,1,1,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Cr-N""]",h > threshold,2,2,2,0,0,0,0,2,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Cr-N""]",all,4,4,4,0,0,0,2,2,0,0.5,4,0.5,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Mo-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Mo-N""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Mo-N""]",0.04 < h <= threshold,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Mo-N""]",h > threshold,7,7,7,0,0,0,0,7,0,0,7,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-Mo-N""]",all,8,8,8,0,0,0,0,8,0,0,8,0,1,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-Ti""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-Ti""]",0 < h <= 0.04,2,1,1,1,1,2,2,0,0,1,1,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-Ti""]",0.04 < h <= threshold,2,1,1,1,1,2,0,2,0,0,1,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-Ti""]",h > threshold,4,2,2,2,2,4,0,4,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-Ti""]",all,8,4,4,4,4,8,2,6,0,0.25,4,0.25,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-V""]",0 < h <= 0.04,2,2,2,0,0,0,2,0,0,1,2,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-V""]",0.04 < h <= threshold,2,2,2,0,0,0,1,1,0,0.5,2,0.5,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-V""]",h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77004,""B-N-V""]",all,4,4,4,0,0,0,3,1,0,0.75,4,0.75,3,3,3,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""Al-B-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""Al-B-N""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""Al-B-N""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""Al-B-N""]",h > threshold,8,4,4,4,4,8,0,8,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""Al-B-N""]",all,8,4,4,4,4,8,0,8,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-Ti""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-Ti""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-Ti""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-Ti""]",h > threshold,12,4,4,4,8,12,0,12,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-Ti""]",all,12,4,4,4,8,12,0,12,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-V""]",0 < h <= 0.04,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-V""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-V""]",h > threshold,8,4,4,4,4,8,0,8,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-C-V""]",all,8,4,4,4,4,8,0,8,0,0,4,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-Cr-N""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-Cr-N""]",0 < h <= 0.04,2,1,1,1,1,2,2,0,0,1,1,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-Cr-N""]",0.04 < h <= threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-Cr-N""]",h > threshold,6,3,3,3,3,6,0,6,0,0,3,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-Cr-N""]",all,8,4,4,4,4,8,2,6,0,0.25,4,0.25,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-Ti""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-Ti""]",0 < h <= 0.04,2,2,2,0,0,0,1,1,0,0.5,2,0.5,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-Ti""]",0.04 < h <= threshold,2,2,2,0,0,0,1,1,0,0.5,2,0.5,1,1,1,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-Ti""]",h > threshold,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-Ti""]",all,4,4,4,0,0,0,2,2,0,0.5,4,0.5,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-V""]",h <= 0,0,0,0,0,0,0,0,0,0,,0,,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-V""]",0 < h <= 0.04,2,1,1,1,1,2,2,0,0,1,1,1,2,2,2,1.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-V""]",0.04 < h <= threshold,2,1,1,1,1,2,0,2,0,0,1,0,2,0,0,0.0,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-V""]",h > threshold,4,2,2,2,2,4,0,4,0,0,2,0,0,0,0,N/A,results/phase8_margin_audit/margin_retention.csv
+seed_system,"[77005,""B-N-V""]",all,8,4,4,4,4,8,2,6,0,0.25,4,0.25,4,2,2,0.5,results/phase8_margin_audit/margin_retention.csv

@@ -1,0 +1,9 @@
+method,task,seed,execution,status,error,actions,outer_decisions,tool_requests,tokens,wall_seconds,chgnet,generation,mattersim,single_point,SAR,supported_checks,claim_checks,failed_checks,feedback_conditioned_second_arm,source
+M1,T1,77001,M1-T1,completed,,B-C-Ti/B-C-Ti,1,9,195302,49.251101036556065,8,32,8,21,1,25,25,,True,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M2,T1,77001,M2-T1,completed,,B-C-Ti/B-C-Ti,1,11,193679,51.90096786431968,8,32,8,21,1,25,25,,True,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M2,T2,77001,M2-T2,completed,,Al-B-N,1,5,119490,40.70216458290815,4,16,4,13,1,26,26,,False,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M1,T2,77001,M1-T2,completed,,Al-B-N,1,5,127833,36.70100946351886,4,16,4,13,1,26,26,,False,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M1,T3,77001,M1-T3,completed,,,1,1,44577,13.706928783096373,0,0,0,0,1,13,13,,False,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M2,T3,77001,M2-T3,completed,,,1,1,42662,16.501820310018957,0,0,0,0,1,13,13,,False,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M2,T4,77001,M2-T4,completed,,B-C-Ti,1,5,122965,36.56254989281297,4,16,4,9,1,26,26,,False,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv
+M1,T4,77001,M1-T4,completed,,B-C-Ti,1,5,127417,42.39500161446631,4,16,4,9,1,26,26,,False,results/codex_materials_agent_eval/run_3jyf3lmY/workflow_results.csv

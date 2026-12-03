@@ -1,0 +1,17 @@
+x,y,title,description,source
+0.15,0.65,A · Search,"Phase 8 · fixed-budget
+CRN search and MLIP transfer",data/original_search_results.csv
+0.39,0.65,B · Workflows,"Frozen reports and
+scientific acceptance",data/workflow_results.csv
+0.63,0.65,C · Feedback,"Controlled information
+at matched checkpoints",data/feedback_results.csv
+0.87,0.65,D · Native tools,"Codex MCP tools and
+Skill/no-Skill replay",data/codex_replay_search.csv
+0.15,0.28,E · Dual gen.,"Shared buffer and
+live artifact-level audit",data/multigenerator_pilot.csv
+0.39,0.28,F · Original V2,"Live, independent @16
+validation and sealing",data/v2_results.csv
+0.63,0.28,G · Extension,"Matched random, ReAct
+and revised Skill @16",data/v2_extension_results.csv
+0.87,0.28,H · Scaling,"Separate @50 snapshot
+coverage varies by method",data/budget50_snapshot_separate.csv

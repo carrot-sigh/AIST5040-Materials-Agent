@@ -1,0 +1,7 @@
+step,event,source,candidate,generator,formula,attempts,eligible_in_receipt,batch,hull,bulk,original_cif_sha256
+evaluate,92,results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/events.jsonl,c003_015,,,,,,0.001529693603515625,249.20116356531238,
+generate,132,results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/events.jsonl,,chemeleon,V3BN,8,4,37,,,
+generate,164,results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/events.jsonl,,mattergen,,16,13,47,,,
+evaluate,204,results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/events.jsonl,c037_006,,,,,,0.06519508361816406,242.5375469455679,
+seal,276,results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/events.jsonl,,,,,,,,,
+terminal_slot_8,,results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/science/evidence/mattersim/c037_006.json,c037_006,chemeleon,V3BN,,,37,0.09467252095539891,255.7132247791884,6c3728eb26687af58d0381ecd9c280afae6c8f8005d52b838088be40af7d1451

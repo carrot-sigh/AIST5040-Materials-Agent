@@ -1,0 +1,17 @@
+scope,stage,trajectory_slots,exact_original_cif_hashes
+original_v2,terminal,370,370
+original_v2,valid_eos,363,363
+original_v2,hull_pass,50,50
+original_v2,k_pass,201,201
+original_v2,joint_pass,47,47
+original_v2,novel_joint,47,47
+original_v2,operational_credit,47,47
+original_v2,conservative_credit,0,0
+all_methods,terminal,660,584
+all_methods,valid_eos,647,571
+all_methods,hull_pass,77,74
+all_methods,k_pass,360,325
+all_methods,joint_pass,71,68
+all_methods,novel_joint,71,68
+all_methods,operational_credit,71,68
+all_methods,conservative_credit,0,0

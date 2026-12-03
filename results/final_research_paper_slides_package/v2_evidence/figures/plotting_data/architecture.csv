@@ -1,0 +1,17 @@
+x,y,title,description,control
+0.12,0.69,Objective,"Chemistry · stiffness
+near-hull · novelty",environment
+0.36,0.69,Codex + Skill,"Choose tool, budget,
+chemistry and CIF",agent
+0.61,0.69,Generators,"MatterGen explores
+Chemeleon refines ratios",environment
+0.86,0.69,Candidate Buffer,"CIF hash · identity
+shared retained inventory",environment
+0.86,0.3,CHGNet SPE,"Screen eligible CIFs
+and expose evidence",environment
+0.62,0.3,CHGNet full,"Selected CIF · relax
+signed hull · EOS",environment
+0.37,0.3,Irreversible seal,"Freeze purchased CIFs
+and terminal order",boundary
+0.12,0.3,MatterSim,"Re-evaluate original CIFs
+credit qualifying clusters",boundary

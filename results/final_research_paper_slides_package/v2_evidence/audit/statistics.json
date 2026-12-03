@@ -1,0 +1,127 @@
+{
+  "status_counts": {
+    "COMPLETED_AND_SCORED": 45
+  },
+  "methods": {
+    "M1": {
+      "n": 5,
+      "sunp": 2.4,
+      "hits": 12,
+      "nauc": 0.1661764705882353
+    },
+    "M2": {
+      "n": 5,
+      "sunp": 0,
+      "hits": 0,
+      "nauc": 0.0
+    },
+    "M3": {
+      "n": 5,
+      "sunp": 2.6,
+      "hits": 13,
+      "nauc": 0.17352941176470588
+    },
+    "M4": {
+      "n": 5,
+      "sunp": 2,
+      "hits": 10,
+      "nauc": 0.175
+    },
+    "M5": {
+      "n": 5,
+      "sunp": 2.4,
+      "hits": 12,
+      "nauc": 0.2161764705882353
+    },
+    "R-MG": {
+      "n": 5,
+      "sunp": 0.6,
+      "hits": 3,
+      "nauc": 0.03676470588235294
+    },
+    "R-CH": {
+      "n": 5,
+      "sunp": 0,
+      "hits": 0,
+      "nauc": 0.0
+    },
+    "M7": {
+      "n": 5,
+      "sunp": 2,
+      "hits": 10,
+      "nauc": 0.18823529411764706
+    },
+    "M8": {
+      "n": 5,
+      "sunp": 2.2,
+      "hits": 11,
+      "nauc": 0.21911764705882353
+    }
+  },
+  "discoveries": {
+    "original_v2": {
+      "terminal": 370,
+      "credits": 47,
+      "credited_systems": {
+        "B-N-V": 47
+      },
+      "exact_credited_original_cifs": 47,
+      "distinct_relaxed_structure_clusters": 18,
+      "conservative_confirmed": 0,
+      "conservative_status": {
+        "unresolved": 47
+      },
+      "operational_credit_missing_subsystems": {
+        "": 47
+      },
+      "failed_or_missing_references_on_credits": {
+        "10": 47
+      }
+    },
+    "all_methods": {
+      "terminal": 660,
+      "credits": 71,
+      "credited_systems": {
+        "B-N-V": 71
+      },
+      "exact_credited_original_cifs": 68,
+      "distinct_relaxed_structure_clusters": 22,
+      "conservative_confirmed": 0,
+      "conservative_status": {
+        "unresolved": 71
+      },
+      "operational_credit_missing_subsystems": {
+        "": 71
+      },
+      "failed_or_missing_references_on_credits": {
+        "10": 71
+      }
+    }
+  },
+  "matcher": {
+    "allow_subset": false,
+    "angle_tol": 5,
+    "attempt_supercell": false,
+    "ltol": 0.2,
+    "primitive_cell": true,
+    "scale": true,
+    "stol": 0.3
+  },
+  "checkpoints": {
+    "mattergen": [
+      "50d4a51b109b178db98de82849d0ad14397b663526b2387caee3a643f27e326a"
+    ],
+    "chemeleon": [
+      "95edad24886fb401f4d3c29b1561ebd76dc5d7428029e8103349d91dd1837a3b"
+    ]
+  },
+  "exact_match_pairs_by_property": {
+    "hull": 583,
+    "bulk": 554
+  },
+  "manifest_diffs": {
+    "original": [],
+    "extension": []
+  },
+  "issues": []
+}

@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="737.28pt" height="372.312pt" viewBox="0 0 737.28 372.312" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T11:25:31.921043</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 372.312 
+L 737.28 372.312 
+L 737.28 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.23264 154.022976 
+L 157.22496 154.022976 
+Q 168.6528 154.022976 168.6528 148.434624 
+L 168.6528 91.154016 
+Q 168.6528 85.565664 157.22496 85.565664 
+L 37.23264 85.565664 
+Q 25.8048 85.565664 25.8048 91.154016 
+L 25.8048 148.434624 
+Q 25.8048 154.022976 37.23264 154.022976 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #26445b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 208.65024 154.022976 
+L 328.64256 154.022976 
+Q 340.0704 154.022976 340.0704 148.434624 
+L 340.0704 91.154016 
+Q 340.0704 85.565664 328.64256 85.565664 
+L 208.65024 85.565664 
+Q 197.2224 85.565664 197.2224 91.154016 
+L 197.2224 148.434624 
+Q 197.2224 154.022976 208.65024 154.022976 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #007c83; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 387.21024 154.022976 
+L 507.20256 154.022976 
+Q 518.6304 154.022976 518.6304 148.434624 
+L 518.6304 91.154016 
+Q 518.6304 85.565664 507.20256 85.565664 
+L 387.21024 85.565664 
+Q 375.7824 85.565664 375.7824 91.154016 
+L 375.7824 148.434624 
+Q 375.7824 154.022976 387.21024 154.022976 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #26445b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 565.77024 154.022976 
+L 685.76256 154.022976 
+Q 697.1904 154.022976 697.1904 148.434624 
+L 697.1904 91.154016 
+Q 697.1904 85.565664 685.76256 85.565664 
+L 565.77024 85.565664 
+Q 554.3424 85.565664 554.3424 91.154016 
+L 554.3424 148.434624 
+Q 554.3424 154.022976 565.77024 154.022976 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #26445b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 565.77024 290.239056 
+L 685.76256 290.239056 
+Q 697.1904 290.239056 697.1904 284.650704 
+L 697.1904 227.370096 
+Q 697.1904 221.781744 685.76256 221.781744 
+L 565.77024 221.781744 
+Q 554.3424 221.781744 554.3424 227.370096 
+L 554.3424 284.650704 
+Q 554.3424 290.239056 565.77024 290.239056 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #26445b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 394.35264 290.239056 
+L 514.34496 290.239056 
+Q 525.7728 290.239056 525.7728 284.650704 
+L 525.7728 227.370096 
+Q 525.7728 221.781744 514.34496 221.781744 
+L 394.35264 221.781744 
+Q 382.9248 221.781744 382.9248 227.370096 
+L 382.9248 284.650704 
+Q 382.9248 290.239056 394.35264 290.239056 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #26445b; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 215.79264 290.239056 
+L 335.78496 290.239056 
+Q 347.2128 290.239056 347.2128 284.650704 
+L 347.2128 227.370096 
+Q 347.2128 221.781744 335.78496 221.781744 
+L 215.79264 221.781744 
+Q 204.3648 221.781744 204.3648 227.370096 
+L 204.3648 284.650704 
+Q 204.3648 290.239056 215.79264 290.239056 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #b34b45; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 37.23264 290.239056 
+L 157.22496 290.239056 
+Q 168.6528 290.239056 168.6528 284.650704 
+L 168.6528 227.370096 
+Q 168.6528 221.781744 157.22496 221.781744 
+L 37.23264 221.781744 
+Q 25.8048 221.781744 25.8048 227.370096 
+L 25.8048 284.650704 
+Q 25.8048 290.239056 37.23264 290.239056 
+z
+" clip-path="url(#pc259e74653)" style="fill: #ffffff; stroke: #b34b45; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #15243b; font: 700 22px 'DejaVu Sans'; text-anchor: start" x="32.9472" y="38.714723" transform="rotate(-0 32.9472 38.714723)">A budgeted discovery loop</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #4a5a71; font: 11.3px 'DejaVu Sans'; text-anchor: start" x="33.66144" y="56.430522" transform="rotate(-0 33.66144 56.430522)">The policy chooses scientific actions. The environment charges slots, controls evidence and scores the sealed path.</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #26445b; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="97.2288" y="109.487125" transform="rotate(-0 97.2288 109.487125)">Objective</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(50.315034 127.467375)">Chemistry · stiffness</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(55.774296 138.825785)">near-hull · novelty</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #007c83; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="268.6464" y="109.529703" transform="rotate(-0 268.6464 109.529703)">Codex + Skill</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(221.054963 127.467375)">Choose tool, budget,</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(227.232642 138.825785)">chemistry and CIF</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #26445b; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="447.2064" y="109.529703" transform="rotate(-0 447.2064 109.529703)">Generators</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(402.065447 127.467375)">MatterGen explores</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(389.829466 138.825785)">Chemeleon refines ratios</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #26445b; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="625.7664" y="109.529703" transform="rotate(-0 625.7664 109.529703)">Candidate Buffer</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(584.333341 127.467375)">CIF hash · identity</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(566.420787 138.825785)">shared retained inventory</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #26445b; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="625.7664" y="245.745783" transform="rotate(-0 625.7664 245.745783)">CHGNet SPE</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(581.049349 263.683455)">Screen eligible CIFs</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(577.162744 275.041865)">and expose evidence</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #26445b; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="454.3488" y="245.745783" transform="rotate(-0 454.3488 245.745783)">CHGNet full</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(410.147866 263.683455)">Selected CIF · relax</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(415.617851 275.041865)">signed hull · EOS</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #b34b45; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="275.7888" y="245.745783" transform="rotate(-0 275.7888 245.745783)">Irreversible seal</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(224.495187 263.683455)">Freeze purchased CIFs</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(232.962511 275.041865)">and terminal order</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #b34b45; font: 700 10.9px 'DejaVu Sans'; text-anchor: middle" x="97.2288" y="245.745783" transform="rotate(-0 97.2288 245.745783)">MatterSim</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(40.313655 263.683455)">Re-evaluate original CIFs</text>
+    <text style="fill: #15243b; font: 9.15px 'DejaVu Sans'" transform="translate(40.839066 275.041865)">credit qualifying clusters</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 169.36704 119.79432 
+Q 182.22336 119.79432 193.536793 119.79432 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 189.136793 117.59432 
+L 193.536793 119.79432 
+L 189.136793 121.99432 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 340.0704 119.79432 
+Q 357.21216 119.79432 372.811033 119.79432 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 368.411033 117.59432 
+L 372.811033 119.79432 
+L 368.411033 121.99432 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 518.6304 119.79432 
+Q 535.41504 119.79432 550.656793 119.79432 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 546.256793 117.59432 
+L 550.656793 119.79432 
+L 546.256793 121.99432 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 625.7664 155.769336 
+Q 625.7664 187.90236 625.7664 218.492497 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 627.9664 214.092497 
+L 625.7664 218.492497 
+L 623.5664 214.092497 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 551.48544 256.0104 
+Q 540.0576 256.0104 530.172647 256.0104 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 534.572647 258.2104 
+L 530.172647 256.0104 
+L 534.572647 253.8104 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 381.49632 256.0104 
+Q 365.78304 256.0104 351.612647 256.0104 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 356.012647 258.2104 
+L 351.612647 256.0104 
+L 356.012647 253.8104 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 202.22208 256.0104 
+Q 186.15168 256.0104 171.624167 256.0104 
+" style="fill: none; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 176.024167 258.2104 
+L 171.624167 256.0104 
+L 176.024167 253.8104 
+z
+" style="fill: #26445b; stroke: #26445b; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 432.9216 219.686112 
+Q 365.0688 187.553088 298.610427 156.080422 
+" style="fill: none; stroke: #007c83; stroke-width: 1.38; stroke-linecap: round"/>
+    <path d="M 301.645446 159.951941 
+L 298.610427 156.080422 
+L 303.528654 155.975319 
+z
+" style="fill: #007c83; stroke: #007c83; stroke-width: 1.38; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="fill: #007c83; font: 10.2px 'DejaVu Sans'" transform="translate(304.109036 153.703773) rotate(-338)">CHGNet feedback</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #b34b45; font: 10px 'DejaVu Sans'; text-anchor: start" x="161.5104" y="324.11844" transform="rotate(-0 161.5104 324.11844)">Red outline marks the seal boundary and terminal evaluation.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc259e74653">
+   <rect x="11.52" y="11.52" width="714.24" height="349.272"/>
+  </clipPath>
+ </defs>
+</svg>

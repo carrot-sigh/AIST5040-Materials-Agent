@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-12-03T11:38:55+08:00",
+  "published_csv_sha256": "c75e4b14edd2dd414999143067b4bb2959a15140cf086473d32111c14e97665b",
+  "states": {
+    "COMPLETED_AND_VERIFIED": 14,
+    "PENDING": 31
+  },
+  "published_source": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget50/results.csv"
+}

@@ -1,0 +1,188 @@
+{
+  "Phase 8": {
+    "random": {
+      "n": 5,
+      "total": 13,
+      "mean": 2.6,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 5
+      }
+    },
+    "linucb": {
+      "n": 5,
+      "total": 18,
+      "mean": 3.6,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 5
+      }
+    },
+    "non_llm_prior": {
+      "n": 5,
+      "total": 19,
+      "mean": 3.8,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 5
+      }
+    },
+    "direct_llm_diagnostic": {
+      "n": 4,
+      "total": 6,
+      "mean": 1.5,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 4,
+        "FAILED": 1
+      }
+    },
+    "direct_llm_oneshot": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "SKIPPED": 5
+      }
+    },
+    "direct_llm_scalar": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "SKIPPED": 5
+      }
+    }
+  },
+  "Workflow": {
+    "rules": {
+      "n": 12,
+      "total": 12,
+      "mean": 1,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 12
+      }
+    },
+    "one-shot": {
+      "n": 12,
+      "total": 6,
+      "mean": 0.5,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 12
+      }
+    },
+    "agent": {
+      "n": 12,
+      "total": 6,
+      "mean": 0.5,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 12
+      }
+    }
+  },
+  "Feedback": {
+    "F": {
+      "n": 6,
+      "total": 3,
+      "mean": 0.5,
+      "states": {
+        "submitted": 6
+      }
+    },
+    "B": {
+      "n": 6,
+      "total": 3,
+      "mean": 0.5,
+      "states": {
+        "submitted": 6
+      }
+    },
+    "R": {
+      "n": 6,
+      "total": 6,
+      "mean": 1,
+      "states": {
+        "submitted": 6
+      }
+    },
+    "Rules": {
+      "n": 6,
+      "total": 6,
+      "mean": 1,
+      "states": {
+        "submitted": 6
+      }
+    }
+  },
+  "Budget 50 snapshot": {
+    "M1": {
+      "n": 5,
+      "total": 22,
+      "mean": 4.4,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 5
+      }
+    },
+    "M2": {
+      "n": 5,
+      "total": 0,
+      "mean": 0,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 5
+      }
+    },
+    "M3": {
+      "n": 4,
+      "total": 10,
+      "mean": 2.5,
+      "states": {
+        "COMPLETED_AND_VERIFIED": 4,
+        "PENDING": 1
+      }
+    },
+    "R-MG": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "PENDING": 5
+      }
+    },
+    "R-CH": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "PENDING": 5
+      }
+    },
+    "M4": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "PENDING": 5
+      }
+    },
+    "M5": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "PENDING": 5
+      }
+    },
+    "M8": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "PENDING": 5
+      }
+    },
+    "M7": {
+      "n": 0,
+      "total": null,
+      "mean": null,
+      "states": {
+        "PENDING": 5
+      }
+    }
+  }
+}

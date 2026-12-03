@@ -1,0 +1,55 @@
+{
+  "verified_at16": 45,
+  "budget50_snapshot_terminal_verified": 14,
+  "compatible_terminal_observations": 660,
+  "workflow_grades": 36,
+  "feedback_grades": 24,
+  "illustration_pixels": {
+    "A_architecture": [
+      3072,
+      1551
+    ],
+    "B_discovery_curves": [
+      3466,
+      1784
+    ],
+    "B_discovery_curves_all": [
+      3482,
+      1784
+    ],
+    "C_physics_funnel": [
+      3623,
+      1796
+    ],
+    "D_bulk_slide": [
+      1515,
+      1602
+    ],
+    "D_chgnet_vs_mattersim": [
+      3355,
+      1602
+    ],
+    "D_hull_slide": [
+      1500,
+      1602
+    ],
+    "E_method_ablation": [
+      3710,
+      1663
+    ],
+    "F_research_evolution": [
+      3284,
+      1551
+    ],
+    "G_agent_trajectory": [
+      3078,
+      1551
+    ]
+  },
+  "main_latex_tables": 4,
+  "latex_engine_validation": "structural checks only; no TeX engine",
+  "bibliography_entries": 9,
+  "portable_markdown_links": "verified",
+  "original_paths_indexed": 5371,
+  "credential_scan": "file allowlist and common secret formats checked; no credential sources in export"
+}

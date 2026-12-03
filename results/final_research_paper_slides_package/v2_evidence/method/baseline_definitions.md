@@ -1,0 +1,11 @@
+# Baseline families and comparison units
+
+**Phase 8.** Random selection, LinUCB and non-LLM Prior are archive-matched comparator families for Direct LLM Diagnostic. One-shot and scalar rows are intentionally recorded as unscheduled. Analyze seed-matched verified pairs only. Read the full per-seed Phase 8 archive and status fields in ../data/original_search_results.csv.
+
+**Workflow and feedback.** Rules execute typed policies, One-Shot supplies one plan, and Agent may have a budget for continuation. In the frozen scored tasks the executed initial plan ended at the completed report before any realized fresh Agent revision. Conditions F, B and R in the later supplement are the initial plan, an extra inference without the designated new observation, and an extra inference with it. Rules is a deterministic reference on the same selected cases. These tasks are not yield experiments.
+
+**V2.** M1 is MatterGen deterministic, M2 Chemeleon deterministic, M3 hierarchical dual-generator routing plus deterministic acquisition, M4 native Codex without domain Skill, and M5 the original Skill version. The native policy can select a legal exact CIF from shared inventory. M3 versus M1 includes generator access, not only reasoning.
+
+**V2.2 extension.** R-MG and R-CH draw uniformly over currently eligible CIFs of the two matched archived single-generator streams. Original candidate-pool identity is verified at the hash-multiset and ordered-attempt level. Their selected inputs can differ. R-CH happened to exhaust the same eligible set in different orders on these seeds. M7 is the locally adapted MADE-style DSPy ReAct policy using the private GPT route. M8 is native Codex with Skill v2.1. M7 and M8 use the same scientific rules. Their runtime interfaces, model access and tool accounting differ. The M7/M8 contrast is a system comparison.
+
+**Comparability.** The five live V2 seed IDs are paired units. Inputs need not match across general policy variants. Original V2 archives record repeated MatterGen settings that can generate different ordered CIF lists. M8 guidance was informed by V2, so its re-use of those seeds is a development evaluation. See ../data/paired_differences.csv for actual matches and ../data/random_pool_audit.csv for the two stricter selector contrasts.
