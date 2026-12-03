@@ -1,0 +1,27 @@
+scope,arm,group,attempts_all,group_attempts,valid,scored,novel,unique,stable,sun,sun_among_group,sun_per_100_attempts,status
+historical_unconditional,base,all,1024,1024,1024,960,43,935,886,31,0.0302734375,3.02734375,PUBLISHED_AGGREGATE
+historical_unconditional,grpo,all,1024,1024,1024,953,342,917,864,277,0.2705078125,27.05078125,PUBLISHED_AGGREGATE
+historical_unconditional,base,Unary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Binary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Ternary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Quaternary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Five or more,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Four or more,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Oxides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Nitrides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Carbides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Borides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Other,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,base,Unknown,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Unary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Binary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Ternary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Quaternary,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Five or more,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Four or more,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Oxides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Nitrides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Carbides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Borides,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Other,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES
+historical_unconditional,grpo,Unknown,1024,,,,,,,,,,UNAVAILABLE_NO_JOINED_NATIVE_SAMPLES

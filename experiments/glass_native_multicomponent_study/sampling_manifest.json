@@ -1,0 +1,76 @@
+{
+  "status_at_freeze": "BLOCKED_NO_IDLE_GPU",
+  "automatic_launch": false,
+  "historical_records": "1024 per arm published aggregate only; no joined native structures and scores found",
+  "gpu_audit_local": "2026-12-03T17:22:14+08:00",
+  "smoke": {
+    "seeds": [
+      94300
+    ],
+    "attempts_per_arm_seed": 64,
+    "max_physics_attempts": 128
+  },
+  "formal": {
+    "seeds": [
+      94301,
+      94302,
+      94303,
+      94304,
+      94305
+    ],
+    "attempts_per_arm_seed": 200,
+    "max_physics_attempts": 2000
+  },
+  "sampling": {
+    "unconditional": true,
+    "element_projection": false,
+    "steps": 32,
+    "solver": "midpoint",
+    "fp32": true,
+    "batch_size": "one batch per arm/seed, equal within a pair",
+    "paired_noise": "SHA-256 of identical FP32 Gaussian row per paired attempt",
+    "glass_commit": "279130c6666d5f15e6ebdf07f9a1e66691efd487"
+  },
+  "physics": {
+    "model": "MatterSim 1M",
+    "terms": "stable, novel, unique",
+    "eos": false,
+    "chgnet": false,
+    "max_relax_steps": 500,
+    "hull_threshold_ev_atom_inclusive": 0.1,
+    "matcher": "DefaultDisorderedStructureMatcher",
+    "novelty_reference": "Alex-MP MP2020-corrected",
+    "unique_population": "within each seed and arm scored population",
+    "seed_summary": "paired mean and 95% t interval across five seed contrasts; descriptive, unknown groups retained",
+    "historical_pool_comparability": "published uniqueness computed on one 1024-attempt pool per arm; formal seed-level run uses 200-attempt pools"
+  },
+  "checkpoints": {
+    "base": {
+      "path": "data/glass_m5_pair/checkpoints/flow_1m.pt",
+      "sha256": "b219e181a5b59b61901333f28ad2c0eda5edb89ff96bf5e7569c51720f5e7c8f"
+    },
+    "grpo": {
+      "path": "data/glass_m5_pair/checkpoints/glass-flow-grpo-5k.pt",
+      "sha256": "31b66dfb5418cb872ac398759027c27aa7a4f58f66da13a0d0b45f6ed2880a76"
+    }
+  },
+  "release_code": "experiments/glass_grpo_5k/reproduction",
+  "evaluator": "experiments/glass_grpo_5k/reproduction/evaluate.py",
+  "evaluation_mattergen_git_commit": "92423660a8bd70e83679086e88f88596d484dc16",
+  "reference_path": "data/glass_native_multicomponent/reference_MP2020correction.gz",
+  "reference_sha256": "c722f72c7d0cd398fc382870f0b731425b54bd4492b089ca36e3119e49f469b5",
+  "reference_bytes": 873410170,
+  "mattersim_path": "results/mattersim_assets/mattersim-v1.0.0-1M.pth",
+  "file_sha256": {
+    "experiments/glass_native_multicomponent_study/generate_native.py": "d619d5b1ff095d01f5637529a324b4149675e3e92ebf5cd35071679c08e08785",
+    "experiments/glass_native_multicomponent_study/run_study.py": "03f7a43fc7b4c65da006f77044f74b28b0807c5a1ddbe647824cac4b4e9aaead",
+    "experiments/glass_native_multicomponent_study/analyze_native.py": "bb1fcf56c6071c3de4b7a904aec9b8dcaebcea798501ee4f473c603a9de9d470",
+    "experiments/glass_grpo_5k/reproduction/evaluate.py": "b6e6e111457f9060d4f629f23f663733932344f1ec4923bddf69d6de82a02839",
+    "experiments/glass_grpo_5k/reproduction/adapters/sampling_output.py": "6e3588e517dec669338d9cdf1f2877d79c7636c5a490f8d03d5cb6fe6c2bec57",
+    "data/glass_m5_pair/upstream/glass/models.py": "744284bc9b04f92ca7038c33bdca2e63e5ea4534147db6086dfe0a2bb681e41a",
+    "data/glass_m5_pair/upstream/glass/data.py": "ce5fca6047b43b2029879aecd3ceca7e9528cc6dc23a1f71e6a79bdb61c77c5a",
+    "results/mattersim_assets/mattersim-v1.0.0-1M.pth": "28b0b0b0f13efefee06b47ea4c9105a26bd3e2c8396da193430da96b3b49a8be",
+    "data/glass_m5_pair/checkpoints/flow_1m.pt": "b219e181a5b59b61901333f28ad2c0eda5edb89ff96bf5e7569c51720f5e7c8f",
+    "data/glass_m5_pair/checkpoints/glass-flow-grpo-5k.pt": "31b66dfb5418cb872ac398759027c27aa7a4f58f66da13a0d0b45f6ed2880a76"
+  }
+}

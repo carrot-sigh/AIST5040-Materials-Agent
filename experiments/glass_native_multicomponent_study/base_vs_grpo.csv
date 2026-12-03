@@ -1,0 +1,5 @@
+scope,group,measure,seed,base_count,base_denominator,grpo_count,grpo_denominator,base_percent,grpo_percent,delta_pp
+historical_unconditional,all,N,not_independently_replicated,43,960,342,953,4.479166666666667,35.88667366211962,31.40750699545295
+historical_unconditional,all,S,not_independently_replicated,886,1024,864,1024,86.5234375,84.375,-2.1484375
+historical_unconditional,all,U,not_independently_replicated,935,960,917,953,97.39583333333333,96.22245540398741,-1.173377929345918
+historical_unconditional,all,SUN,not_independently_replicated,31,1024,277,1024,3.02734375,27.05078125,24.0234375
