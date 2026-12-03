@@ -1,0 +1,4 @@
+{
+  "task_id": "C0",
+  "text": "Assess support for system B-C-Nb. Allow elements B, C, Nb. Request relaxed signed local hull < 0.10 eV/atom and EOS bulk modulus > 0.2 TPa. Caps 64 generation, 16 CHGNet, 16 MatterSim. Use checkpoint chemical_system_energy_above_hull with generation hull target 0.05."
+}

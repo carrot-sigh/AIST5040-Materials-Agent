@@ -1,5 +1,7 @@
 # AIST5040 Materials Agent
 
+[Codex + Materials Skill workflow](materials_codex/experiment_scheduler_v2_2_terminal/README.md) · [Paper and slides evidence](results/final_research_paper_slides_package/v2_evidence/00_START_HERE.md)
+
 [GLASS Flow-GRPO 5k experiment results](experiments/glass_grpo_5k/README.md)
 
 Research software for budget-constrained, physics-guided crystal discovery. The project compares candidate search policies using a fixed MatterGen generation pool and explicit CHGNet scoring and relaxation budgets.

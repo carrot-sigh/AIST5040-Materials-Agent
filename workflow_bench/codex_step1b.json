@@ -1,0 +1,6 @@
+{
+  "model": "gpt-5.4",
+  "reasoning_effort": "medium",
+  "decision_timeout_seconds": 240,
+  "task_timeout_seconds": 900
+}

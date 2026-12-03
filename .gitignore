@@ -20,3 +20,6 @@ checkpoints/
 *.egg-info/
 build/
 dist/
+
+# Local credentials
+/.secrets/
