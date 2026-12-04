@@ -1,0 +1,78 @@
+{
+  ".agents/skills/materials-discovery-v2-1/SKILL.md": {
+    "archive": ".agents/skills/materials-discovery-v2-1/SKILL.md",
+    "sha256": "ac6d57076eafd64b78397a97d7cf31bf1c2eca0d592be5f7b142d04da2dc32c6"
+  },
+  "experiments/codex_made_plus_v2/acquisition.py": {
+    "archive": "materials_codex/made_plus_v2/acquisition.py",
+    "sha256": "138060f4778920ccdb44adef02eb59dcfb2baf740063bf96502d617372a3fc51"
+  },
+  "formal_at16.csv": {
+    "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/results.csv",
+    "sha256": "82246a2834dc54b1d97387e3087091086cfa77278ee855defa8c0d3dcf37de6f"
+  },
+  "formal_at50.csv": {
+    "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget50/results.csv",
+    "sha256": "37e9eea680688b5ec62aeb3eab52ede9386cc55694c71420a2d0ac85b350a2c5"
+  },
+  "react_followups_at50.csv": [
+    {
+      "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/supplement_m7_at50_79603_79605_dual/results.csv",
+      "sha256": "1eabbf91e6350fc46ebb8f5b2929167fd8c60be1313693cbbd0f25e7bd2baab0"
+    },
+    {
+      "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/m7_at50_79604_uncapped_v1/run/budget50/results.csv",
+      "sha256": "50b0052189551b4e383268a3be84256f75ebde5c95bec6b73c015193bc316fe8"
+    }
+  ],
+  "example_at16.json": [
+    {
+      "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/science/state.json",
+      "sha256": "1a03a6baaafca2b427fbbdcea0df100fd323906380d8fc93534c88afbb3df8a8"
+    },
+    {
+      "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/science/seal.json",
+      "sha256": "d6717c78b251f3e6759e35125312552ec74745133121c2f811fa605c1da572bd"
+    },
+    {
+      "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/budget16/M8-79601/verified.json",
+      "sha256": "2e2eb16f5c13f4ef44590f5d09b19aa406ace2be2df34dade9d421ffa3614e5d"
+    }
+  ],
+  "frozen_configuration": [
+    {
+      "archive": "results/codex_made_plus_v2_extension/terminal_medium_v22/prep_etvxjigu/scheduler_config.json",
+      "sha256": "d4db13b66dd9269827289f427d14d61d4bba18345a553c8d4fc74c44a188d7da"
+    },
+    {
+      "archive": "results/codex_made_plus_v2/run_5voKGNpX/protocol_frozen.json",
+      "sha256": "42a9f97c7a8d1e2d4c9d14b653bdf3df133ce0a55e8213bd2cfe338e000ed1e5"
+    }
+  ],
+  "original_skill.md": {
+    "archive": "materials_codex/made_plus_v2/skill/materials-discovery/SKILL.md",
+    "sha256": "ad02f7eb9139da8fb1c68130510f64b8394cd138bba56cd31c07e3d46daf61ac"
+  },
+  "tools.json": [
+    {
+      "archive": "materials_codex/baselines/made_react/tool_gateway.py",
+      "sha256": "62d5ced52b79359ec925bb3839bafe6d2b5efe78d5f8b48358cce4d766803a65"
+    },
+    {
+      "archive": "materials_codex/made_plus_v2/service.py",
+      "sha256": "b3c1e2d8b15172782030aa6ddc03154952c5e22d30efce2d19ce9a34b1694037"
+    },
+    {
+      "archive": "materials_codex/multigenerator/server.py",
+      "sha256": "2bc61de9b7e1d42d5ef9f454d1d89515ab83cea9d26c99893872c65da15c8f9a"
+    },
+    {
+      "archive": "materials_codex/multigenerator/contracts.py",
+      "sha256": "fb8eafbf8ee60e4a191fba006756547d40b947a1fa75eb92799f2f2a4cf6d91a"
+    },
+    {
+      "archive": "materials_codex/experiment_scheduler_v2_2_terminal/worker.py",
+      "sha256": "04017e7d364c46959cd6bedc71a07cf2f9044800c411e1fa8a46b556ab9122a4"
+    }
+  ]
+}

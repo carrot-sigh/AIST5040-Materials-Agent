@@ -1,0 +1,205 @@
+[
+  {
+    "name": "capabilities",
+    "description": "Inspect installed, checkpoint-verified or unavailable generation modes; budgets and constraints.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "Empty",
+      "type": "object"
+    }
+  },
+  {
+    "name": "generate",
+    "description": "Submit the declared number of bounded draws. MatterGen chemical_system; Chemeleon exact_composition or navigate. Defaults exact max_factor=1; n_samples per factor. Read actual retained CIFs.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "generator_id": {
+          "enum": [
+            "mattergen",
+            "chemeleon"
+          ],
+          "title": "Generator Id",
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "chemical_system",
+            "exact_composition",
+            "navigate"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "system": {
+          "title": "System",
+          "type": "string"
+        },
+        "formula": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Formula"
+        },
+        "num_attempts": {
+          "maximum": 64,
+          "minimum": 1,
+          "title": "Num Attempts",
+          "type": "integer"
+        },
+        "n_samples": {
+          "default": 1,
+          "maximum": 64,
+          "minimum": 1,
+          "title": "N Samples",
+          "type": "integer"
+        },
+        "max_factor": {
+          "default": 1,
+          "maximum": 13,
+          "minimum": 1,
+          "title": "Max Factor",
+          "type": "integer"
+        },
+        "max_natoms": {
+          "default": 40,
+          "maximum": 40,
+          "minimum": 1,
+          "title": "Max Natoms",
+          "type": "integer"
+        },
+        "max_stoich": {
+          "default": 1,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Max Stoich",
+          "type": "integer"
+        },
+        "target_hull": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Hull"
+        }
+      },
+      "required": [
+        "generator_id",
+        "mode",
+        "system",
+        "num_attempts"
+      ],
+      "title": "Generation",
+      "type": "object"
+    }
+  },
+  {
+    "name": "buffer",
+    "description": "Inspect all retained candidates and purchased research evidence across batches.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "backend": {
+          "anyOf": [
+            {
+              "enum": [
+                "chgnet",
+                "mattersim"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Backend"
+        }
+      },
+      "title": "Query",
+      "type": "object"
+    }
+  },
+  {
+    "name": "screen",
+    "description": "Buy single-point CHGNet for one candidate_id or a batch of 1–8 explicit candidate_ids. Each costs one slot.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Candidate Id"
+        },
+        "candidate_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 8,
+              "minItems": 1,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Candidate Ids"
+        }
+      },
+      "title": "Screen",
+      "type": "object"
+    }
+  },
+  {
+    "name": "evaluate",
+    "description": "Buy one full CHGNet relaxation, hull and EOS on this eligible original CIF. Direct evaluation is allowed.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "title": "Candidate Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "candidate_id"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    }
+  },
+  {
+    "name": "seal",
+    "description": "End search and independently validate the ordered CHGNet input identities with MatterSim.",
+    "inputSchema": {
+      "additionalProperties": false,
+      "properties": {},
+      "title": "Empty",
+      "type": "object"
+    }
+  }
+]

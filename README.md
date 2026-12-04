@@ -1,72 +1,48 @@
-# AIST5040 Materials Agent
+# Codex-MADE+ · Budgeted crystal discovery
 
-[GLASS Flow-GRPO 5k experiment results](experiments/glass_grpo_5k/README.md)
+**AIST5040 course project.** Given two crystal generators and a limited number of expensive evaluations, which structures should a materials agent test next? Our latest system, **Codex · revised skill**, uses MatterGen to explore chemical systems, Chemeleon to target compositions, and CHGNet feedback to choose which candidates to evaluate. Once Codex seals its selections, MatterSim independently scores the original structures in the order chosen.
 
-Research software for budget-constrained, physics-guided crystal discovery. The project compares candidate search policies using a fixed MatterGen generation pool and explicit CHGNet scoring and relaxation budgets.
+[Read the revised skill](.agents/skills/materials-discovery-v2-1/SKILL.md) · [Compare all nine methods](experiments/codex_made_plus_v2/README.md) · [Inspect one complete run](experiments/codex_made_plus_v2/example_at16.json)
 
-The current internal baseline is an **adapted MatterGen + Fixed CHGNet Ranking** workflow. It ranks valid, unique candidates by the maximum atomic-force norm from an unrelaxed CHGNet single-point calculation, then relaxes a fixed Top-K. This is not a full reproduction of MADE and the force score is not a thermodynamic stability metric.
+## What did the revised skill change?
 
-## Current status
+The original and revised skills give the same Codex harness different domain instructions. The revision tells Codex to inspect the candidate buffer before generating more, reconsider the split between Al–B–C and B–N–V after CHGNet feedback, and spend full evaluations in small batches. These were the observed outcomes over seeds 79601–79605. Hits and normalized discovery-curve area (nAUC) are means over five runs per cell.
 
-- MatterGen `mattergen_base` candidate generation with a recorded seed.
-- CIF validation, minimum periodic-distance screening, stable candidate IDs and `StructureMatcher` deduplication.
-- CHGNet single-point energy/force calculation and deterministic fixed ranking.
-- CHGNet structure and cell relaxation with independent final-force convergence checks.
-- CSV/JSON experiment records, a GPU smoke test, a 64-to-8 run, and Mock-based unit tests.
-- Agent integration, random-search comparisons, reference phase-diagram stability metrics and DFT validation remain future work.
+| Codex configuration | Hits @16 | nAUC @16 | Hits @50 | nAUC @50 |
+|---|---:|---:|---:|---:|
+| Codex · no skill | 2.0 | 0.1750 | 3.2 | 0.1048 |
+| Codex · original skill | 2.4 | 0.2162 | 3.0 | 0.0893 |
+| **Codex · revised skill** | **2.2** | **0.2191** | **3.2** | **0.1013** |
 
-## Repository layout
+At 16 slots, the revised skill had the largest mean discovery-curve area of the three Codex configurations, while the original skill found the most hits. The area rewards both finding more hits and finding them earlier. At 50 slots, the revised and no-skill configurations tied on final count. MatterGen · rule-ranked found 4.4 hits at that budget. Each hit is a MatterSim prediction meeting the study's stability, uniqueness, novelty and bulk-modulus criteria.
 
-Keep this repository and Microsoft's MatterGen repository independent:
+## Follow a real search
 
-```text
-~/gxq/5040/
-├── AIST5040-Materials-Agent/
-├── mattergen/
-└── .venvs/mattergen/
-```
+In the first scheduled 16-slot run, Codex requested 16 MatterGen structures from each chemical system, then eight Chemeleon structures each for V₃BN and V₂BN. Its final request returned to MatterGen for 16 more B–N–V draws. Across those 64 draws it used 49 CHGNet single-point screens and 16 full evaluations. MatterSim credited three of the 16 sealed inputs.
 
-The source packages are under `src/materials_agent/`. Experiment inputs live in `configs/`, documentation in `docs/`, and local generated data/results in the Git-ignored `results/` directory.
+The first credited structure, V₃BN, had a CHGNet relaxed signed local hull distance of +0.00153 eV/atom and an EOS bulk modulus of 249.2 GPa. For the same input CIF, MatterSim returned −0.01742 eV/atom and 273.7 GPa. All 16 slots, including the misses, are available in the example.
 
-## Environment
-
-The tested environment is Python 3.10.20, PyTorch 2.7.1+cu128, PyG 2.7.0, CHGNet 0.4.2 and an NVIDIA RTX 5090. The environment is isolated from Conda base at `~/gxq/5040/.venvs/mattergen`.
-
-Activate the existing environment and enter this repository:
+From a clone, either command runs with Python 3 and its standard library. The first reads the two formal score tables. The second reconstructs the example's final count and nAUC from its ordered MatterSim credits.
 
 ```bash
-cd ~/gxq/5040/AIST5040-Materials-Agent
-source ../.venvs/mattergen/bin/activate
+python3 scripts/show_course_results.py
+python3 scripts/show_course_results.py --example
 ```
 
-`configs/blackwell-overrides.txt` holds the PyTorch/PyG versions required by the tested RTX 5090 setup; `configs/mattergen-environment.freeze.txt` records installed packages. See [docs/smoke-test.md](docs/smoke-test.md) for the GPU checks. To provision a new environment, use `bash scripts/setup_mattergen.sh`; it installs to the project-local environment, not Conda base.
+## How to read the comparison
 
-## Run fixed screening
+| Methods, in comparison order | Question |
+|---|---|
+| MatterGen · random → MatterGen · rule-ranked | How much does ranking help on the same MatterGen draws? |
+| Chemeleon · random → Chemeleon · rule-ranked | Does the same selection comparison hold for Chemeleon? |
+| Rule-based dual-generator planner | How far can fixed routing and selection rules go with both generators? |
+| Codex · no skill → Codex · original skill → Codex · revised skill | How do domain instructions change discovery timing and final count in one harness? |
+| MADE-inspired ReAct (DSPy) | How does another agent orchestration perform under the same physics budgets? |
 
-Run the recorded formal configuration, generating 64 candidates and relaxing the ranked Top-8:
+The [experiment guide](experiments/codex_made_plus_v2/README.md) gives the nine-method scores, completion counts, screening rules, six tool schemas, per-seed data and separate follow-ups. The public release supports offline result inspection. Live generation and relaxation used the project's configured model checkpoints, reference sets and GPU services.
 
-```bash
-CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=4 materials-fixed-screening \
-  --candidate-dir results/fixed_v0/candidate_pool \
-  --output-dir results/fixed_v0 \
-  --generate-count 64 --generation-batch-size 4 --top-k 8 --seed 42 \
-  --checkpoint mattergen_base --device cuda:0 --fmax 0.05 --max-steps 500
-```
+## Related work in this repository
 
-The exact configuration and completed run are recorded in [configs/fixed_v0.json](configs/fixed_v0.json) and [docs/experiment-log.md](docs/experiment-log.md). To screen an existing candidate pool, omit `--generate-count` and provide its path with `--candidate-dir`. Generation is optional so different ranking policies can share one pool.
-
-The executable can also be run without relying on the installed console script:
-
-```bash
-PYTHONPATH=src python -m materials_agent.baselines.fixed_screening --help
-```
-
-## Tests and scientific scope
-
-Run CPU-side unit tests with:
-
-```bash
-PYTHONPATH=src python -m pytest -q
-```
-
-The initial-force heuristic is only a ranking proxy. Low force does not establish stability, novelty or uniqueness; raw CHGNet energies from different compositions are not compared as stability scores. Relaxation success and force convergence are reported separately. See [docs/fixed-screening.md](docs/fixed-screening.md) for the algorithm, output schema, experiment settings and limitations.
+- [GLASS Flow-GRPO 5k](experiments/glass_grpo_5k/README.md) documents the team's separate experiment on training a crystal generator.
+- The [early LLM agent prototype](docs/agent-phase1.md) records the project's first search workflow.
+- [Fixed screening](docs/fixed-screening.md) and the [GPU environment notes](docs/smoke-test.md) document the original materials pipeline.

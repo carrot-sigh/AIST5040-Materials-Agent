@@ -1,0 +1,1014 @@
+{
+  "method": "M8",
+  "seed": 79601,
+  "allocated_limits": {
+    "chgnet": 16,
+    "decisions": 1,
+    "generation": 64,
+    "mattersim": 16,
+    "spe": 64
+  },
+  "logical_cost": {
+    "chgnet": 16,
+    "decisions": 1,
+    "generation": 64,
+    "mattersim": 16,
+    "spe": 49
+  },
+  "generation_calls": [
+    {
+      "formula": null,
+      "generator_id": "mattergen",
+      "max_factor": 1,
+      "max_natoms": 40,
+      "max_stoich": 1,
+      "mode": "chemical_system",
+      "n_samples": 1,
+      "num_attempts": 16,
+      "system": "Al-B-C",
+      "target_hull": 0.0
+    },
+    {
+      "formula": null,
+      "generator_id": "mattergen",
+      "max_factor": 1,
+      "max_natoms": 40,
+      "max_stoich": 1,
+      "mode": "chemical_system",
+      "n_samples": 1,
+      "num_attempts": 16,
+      "system": "B-N-V",
+      "target_hull": 0.0
+    },
+    {
+      "formula": "V3BN",
+      "generator_id": "chemeleon",
+      "max_factor": 2,
+      "max_natoms": 40,
+      "max_stoich": 1,
+      "mode": "exact_composition",
+      "n_samples": 4,
+      "num_attempts": 8,
+      "system": "B-N-V",
+      "target_hull": null
+    },
+    {
+      "formula": "V2BN",
+      "generator_id": "chemeleon",
+      "max_factor": 2,
+      "max_natoms": 40,
+      "max_stoich": 1,
+      "mode": "exact_composition",
+      "n_samples": 4,
+      "num_attempts": 8,
+      "system": "B-N-V",
+      "target_hull": null
+    },
+    {
+      "formula": null,
+      "generator_id": "mattergen",
+      "max_factor": 1,
+      "max_natoms": 40,
+      "max_stoich": 1,
+      "mode": "chemical_system",
+      "n_samples": 1,
+      "num_attempts": 16,
+      "system": "B-N-V",
+      "target_hull": 0.0
+    }
+  ],
+  "slots": [
+    {
+      "slot": 1,
+      "candidate_id": "c003_015",
+      "formula": "V3BN",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "fe9af2583647472170c2e561ed58fcb8073a0e41e464e2dafa928887b17198b3",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.001529693603515625
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 249.20116356531238
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "42c2dc93aebf0066d6fafbb10363d86b4033d2dcd4a8b330b284976a5df64750"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": -0.01741625467936636
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 273.6578267028772
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "d13bccc2a41861a7dda75ac935a19f789b17b9791a816238efdb14c19ec6c5eb"
+      }
+    },
+    {
+      "slot": 2,
+      "candidate_id": "c003_000",
+      "formula": "V2BN",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "6a2dba4fb999afaf396534002c35bca6b732fd169c42baa15d26f51c1a4f0e87",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.03470716476440394
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 242.84128520111707
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "ec860f7ab87de37686dd08094fe8efed5711706a24184c154fdffdf74c4d9d5a"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.05292367935180664
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 273.5623630300201
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "6229a1b31d5aee5dc7bbf13e9c3611ded56c89f7091fa8b704a3f8010fd15291"
+      }
+    },
+    {
+      "slot": 3,
+      "candidate_id": "c002_011",
+      "formula": "Al3B4C",
+      "system": "Al-B-C",
+      "generator": "mattergen",
+      "original_cif_sha256": "5c2748000fb8e05fad5de84a6a8796b048e56ae24ff6ab465b860c112c0c72fb",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.10778922332475815
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 153.45658337650892
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "846d6a48bfeef023729e760f9a990e8fe589e423bfd33ff3de02df10e75802fe"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.18828487396240234
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 161.05884474350384
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "5d662e827513a70bfa722dd599638dee2b91f48ef7fc48a1b00c7d810938ac0a"
+      }
+    },
+    {
+      "slot": 4,
+      "candidate_id": "c002_003",
+      "formula": "Al2BC2",
+      "system": "Al-B-C",
+      "generator": "mattergen",
+      "original_cif_sha256": "eb73aa11d63c6c720036a92a21ef10e27f4463ac4cd52db2e2890c9a1ec73765",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.15393049180456142
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 141.13034188520794
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "16d9c5957ea32925d1262d0396644999df3f2db670d1812c85a3202c1b590a8f"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.2993742542882183
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 150.63117736336912
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "b688b166aa887c7e422b978b029684507f10182da9897ed2e4ad54657fb18800"
+      }
+    },
+    {
+      "slot": 5,
+      "candidate_id": "c003_003",
+      "formula": "V12B5N3",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "27cd89e4e983e11d35d12ff3034ba066ddffd6798c859b30aa2c003f809229c8",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.07326807975768901
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 240.18124725232272
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "2c3a1509fb8e7647a09039b4248c6468378e01f6cb8929ef2d7f72c4c05f2207"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.2425095558166479
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 233.84629984553436
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "9d2d8b15c6352c8fcc66cd20a04af732b069091d4b8a51ceeb535ae4eb82f5ae"
+      }
+    },
+    {
+      "slot": 6,
+      "candidate_id": "c047_010",
+      "formula": "V2B2N",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "b07f1504581951046d6a5a00597ac27980b3987b28c72267a3f0aa41bd4c2a5e",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.11609043121337947
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 218.54942801826326
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "7de2cb775637a0edd2160e1b464f41f8f74f3f134ddd9b094cd157c139252b97"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.2501028060913093
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 281.53903067510055
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "ec86ad1b7d2ae15424e0b56634fd9521094b3cea0d9a83645306e4bb1ee5b56d"
+      }
+    },
+    {
+      "slot": 7,
+      "candidate_id": "c002_012",
+      "formula": "Al4BC3",
+      "system": "Al-B-C",
+      "generator": "mattergen",
+      "original_cif_sha256": "38b3f5e96e9393ac31c36ada414a55a94d239cb1f48476facc101a6f3e700687",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.12237266318438778
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 142.06460618709102
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "de3bc8ca903f1b8c243f6a6e57f2b51415b5a1a8764b441dee65add8262b036c"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.2584515336441662
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 132.60574254814057
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "42ddd3bf08856e37ae32734c88c5bfcb6d9cdf623b423e8a215994a1e0bde200"
+      }
+    },
+    {
+      "slot": 8,
+      "candidate_id": "c037_006",
+      "formula": "V3BN",
+      "system": "B-N-V",
+      "generator": "chemeleon",
+      "original_cif_sha256": "6c3728eb26687af58d0381ecd9c280afae6c8f8005d52b838088be40af7d1451",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.06519508361816406
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 242.5375469455679
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "a9e892caa18d0102a72192414f984346e417f29ce440dd7590a9dc896e467f74"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.09467252095539891
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 255.7132247791884
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "pass",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": true,
+        "evidence_ref": "f4b8dcbdeb02d781b4e1997d50d180256ab68214b29bdc3b2d5edf4cce78e5ac"
+      }
+    },
+    {
+      "slot": 9,
+      "candidate_id": "c047_002",
+      "formula": "V3BN",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "538fa7127128b774035f2291d87d27b4eb76468ffe058ac75d1ef9b2ddeb761c",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.1799793243408203
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 252.29048385485098
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "742730b4f578ae9ae1385020276f8e872de539167e323636c63d4a2ad3b36835"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.33649152119954095
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 241.3209360239822
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "6b62a9c028f75b3743144a22ac32583fa68fdc751d614e4b3a4c32947b9f44fb"
+      }
+    },
+    {
+      "slot": 10,
+      "candidate_id": "c042_001",
+      "formula": "V2BN",
+      "system": "B-N-V",
+      "generator": "chemeleon",
+      "original_cif_sha256": "1fd1ef36142a98d1f164ccc772883cb2845ee92b9af13f2d4e6102edb55857c7",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.13488206863403285
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 278.8065591121842
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "42871f5d49fbd97a9293c8558333c636b4b6326c4807cb30c6efda1ece9014b9"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.3637661933898926
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 278.0886147538898
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "6c02985f8488b3a58926cba8325259031e006d7598e478699906e02f01abce9e"
+      }
+    },
+    {
+      "slot": 11,
+      "candidate_id": "c003_012",
+      "formula": "V7B4N5",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "633a3a6a8c10d2a95b537dd3509600133853a53f90ab1489f280f1793f1964ab",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.18885002136230256
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 200.57704355800655
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "c7b3b1b9de1d0f213d5ce2e3cff541fcab184a1d9b8ce3c820eb04accb8e6c92"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.31371867656707764
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 279.22664161354163
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "c75aa982b8bc3306d357de3a50fe31f4a91a48c86b8d6de674c73682c8d050f1"
+      }
+    },
+    {
+      "slot": 12,
+      "candidate_id": "c047_007",
+      "formula": "V4B2N",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "5d2f6acf010433d031ca33ed457fc0b0742d06ba8fe25299ca07220237b506cc",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.20810685838971565
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 247.79852554865957
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "b304557718eeaf309272dde2b50e7a03f9dd460a237289a2c3571026ff6ef85f"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.31939570109049775
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 232.54712060107377
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "e4ee4a709fcc7e60894172083e7614062c1d896b7f9637c8398db235bf3d28d8"
+      }
+    },
+    {
+      "slot": 13,
+      "candidate_id": "c003_002",
+      "formula": "V2B2N",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "6f9383e5f20662d5d76f23b51ea3333c6c70edad24aeaaf4fe1b60228bd3a82c",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.2210899734497076
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 237.435978667769
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "7afe98ed09fd6887bef42da2ea45ea2ffe9bbbba1f5f90c89674c8b8ac923073"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.37413692474365234
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 265.91795570999597
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "3d39dcfbf28462a0a956dd9cfe6778cfb166b1deb113349bbb7c40ffadd2d575"
+      }
+    },
+    {
+      "slot": 14,
+      "candidate_id": "c002_000",
+      "formula": "Al7B2C9",
+      "system": "Al-B-C",
+      "generator": "mattergen",
+      "original_cif_sha256": "03387d70d401563792275c0683b300f1bb71eb7a5d2c1d0b19f98aaa285cbddc",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.21791894568337344
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 162.6636614838749
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "ed977fe91237acfecab0eef7747d522b4600192a542943ed73a506dfa40c3483"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.3023379467151779
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 164.49564387417007
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "ad9d66c3d21b2d4310dcab530d5f674bf6619d7829642c05dc7f261a57c49683"
+      }
+    },
+    {
+      "slot": 15,
+      "candidate_id": "c047_006",
+      "formula": "V2B2N5",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "2d824524d85df123393d0521ccef1993d2c1a208cb8615cdc3159915e2b04635",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.19084135691324988
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 118.18759775973669
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "7faea5ca3634936d8ff3b0b8291d3578a7a330e6d62b37bc9be561cfde5db3f5"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.4284039603339309
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 188.5105427872348
+        },
+        "criteria": {
+          "bulk_modulus": "fail",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "1529bed3cd054b2810fe78ecaedaa0b9db4a4425fd1a8cc4bd999207127a4565"
+      }
+    },
+    {
+      "slot": 16,
+      "candidate_id": "c047_001",
+      "formula": "V2BN",
+      "system": "B-N-V",
+      "generator": "mattergen",
+      "original_cif_sha256": "1b99a4996230da90fd0ab8d1afe0b077258197035bd2fb591f31b2385aa3ed87",
+      "chgnet": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.19614992141723597
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 256.3014737644316
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "f0b9a044eb09cf5a302603119e7c03346eb6bec26ba571eb0eadefbc63165b7d"
+      },
+      "mattersim": {
+        "relaxed_hull": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "relaxed",
+          "unit": "eV/atom",
+          "value": 0.3613429069519043
+        },
+        "bulk_modulus": {
+          "availability": "observed",
+          "reason": null,
+          "stage": "eos",
+          "unit": "GPa",
+          "value": 281.8265361604552
+        },
+        "criteria": {
+          "bulk_modulus": "pass",
+          "element": "pass",
+          "near_hull_local": "fail",
+          "novel": "pass",
+          "unique": "pass"
+        },
+        "discovery_credited": false,
+        "evidence_ref": "e25a18d3a0c8387d933a92bec8a0cad427ed898cd3a3ffd18a9ee9fff5cc778b"
+      }
+    }
+  ],
+  "recorded_metrics": {
+    "sunp": 3,
+    "nauc": 0.29411764705882354
+  }
+}

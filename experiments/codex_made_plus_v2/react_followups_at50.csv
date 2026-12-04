@@ -1,0 +1,5 @@
+series,method,seed,state,reason,sunp,nauc
+supplement,M7,79603,COMPLETED,,6,0.17333333333333334
+supplement,M7,79604,FAILED,cumulative_token_stop,,
+supplement,M7,79605,COMPLETED,,3,0.10666666666666667
+uncapped,M7,79604,COMPLETED,,5,0.16784313725490196
