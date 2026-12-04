@@ -22,7 +22,7 @@ Each cell under Hits is the mean number of independently credited MatterSim stru
 
 **Routing and instructions.** The dual-generator rule can route a promising MatterGen composition to Chemeleon using already purchased CHGNet measurements. The Codex configurations can choose a generator, inspect a shared buffer, and request evaluations within one outer turn with multiple tool calls. The revised skill addresses allocation across chemical systems and how to respond to low generator yield. Its independent hit counts by seed were **3, 1, 2, 2, 3** at 16 slots and **1, 3, 3, 3, 6** at 50. These are separate allocations, so the @16 count need not be a prefix of @50.
 
-**Alternate orchestration.** The DSPy ReAct method had one scored formal run at 50 slots. The API tunnel failed for seed 79602 and the scheduler skipped seeds 79603–79605. The displayed 5.0 is one trajectory. Follow-up attempts are available separately below.
+**M7 @50 including follow-ups (paper Table 4).** Scored seeds **4/5**, mean SUNP **4.75**, mean nAUC **0.1573**. The four scores were 5 (79601), 6 (79603), 5 (79604) and 3 (79605), totaling 19 hits. Seed 79602 has no score after an API tunnel failure. The formal-only row above covers seed 79601 alone.
 
 [Formal @16 CSV](formal_at16.csv) · [Formal @50 CSV](formal_at50.csv) · [Follow-up CSV](react_followups_at50.csv)
 

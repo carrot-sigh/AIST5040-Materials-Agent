@@ -42,9 +42,13 @@ The two budgets were run independently. At 50 slots, no-skill and revised-skill 
 | Codex · no skill → Codex · original skill → Codex · revised skill | How do domain instructions change discovery timing and count in one harness? |
 | MADE-inspired ReAct (DSPy) | How does a different agent implementation perform under the same physics budgets? |
 
-For DSPy at 50 slots, paper Table 4 reports **4.75 hits / 0.1573 nAUC** across four scored seeds including follow-ups. The original formal batch scored **one of five** (5 hits / 0.1812 nAUC). The archive keeps each attempt and its status. [Formal comparison](experiments/codex_made_plus_v2/README.md) · [Follow-up records](experiments/codex_made_plus_v2/react_followups_at50.csv)
-
 </details>
+
+| Paper Table 4 · M7 @50 | Scored seeds | Mean SUNP | Mean nAUC |
+|---|---:|---:|---:|
+| MADE-inspired ReAct (DSPy), including follow-ups | **4/5** | **4.75** | 0.1573 |
+
+The mean includes four seeds: 79601 (5 hits), 79603 (6), 79604 (5) and 79605 (3). Seed 79602 has no score. Only seed 79601 completed in the original formal batch. [Formal comparison](experiments/codex_made_plus_v2/README.md) · [Follow-up records](experiments/codex_made_plus_v2/react_followups_at50.csv)
 
 <a name="generator"></a>
 ## GLASS · What changes when the generator is post-trained?
